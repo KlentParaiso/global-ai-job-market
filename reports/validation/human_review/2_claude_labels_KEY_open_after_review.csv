@@ -1,0 +1,31 @@
+﻿review_id,posting_id,case_type,sample_stratum,rule_classification,rule_match_basis,rule_ai_skills_found,claude_label,claude_note
+R01,58536,unmatched,not_ai_text_mention,not_ai,,,not_ai,Infrastructure for AI compute; no AI/ML skill
+R02,102686,matched,broad_only_matched,broad,other_ai_skill,AI Optimization [other_ai],broad,
+R03,47349,unmatched,not_ai_random,not_ai,,,not_ai,
+R04,112792,matched,broad_only_matched,broad,other_ai_skill,AI Automation [other_ai],broad,
+R05,102460,ambiguous,not_ai_text_mention,not_ai,,,broad,Uses AgentAI coding tools (broad miss)
+R06,63420,ambiguous,not_ai_text_mention,not_ai,,,broad,Compliance work covering the EU AI Act (broad miss)
+R07,85898,unmatched,not_ai_text_mention,not_ai,,,not_ai,AI chip verification; no AI/ML skill
+R08,102788,unmatched,not_ai_tech_titles,not_ai,,,not_ai,
+R09,38884,matched,core_matched,core,build_skill,Machine Learning [build]; Deep Learning [build]; LLM training [build]; TensorFlow [build]; PyTorch [build],core,
+R10,49043,ambiguous,core_matched,core,build_skill,AI/ML Data Pipelines [build],broad,Data architect supporting AI initiatives; not an AI role
+R11,38871,ambiguous,broad_only_matched,broad,other_ai_skill,AI Integration [other_ai],core,Leads team building AI-forward solutions (core miss)
+R12,26477,matched,broad_only_matched,broad,other_ai_skill,AI analytics [other_ai],broad,
+R13,58997,ambiguous,broad_only_matched,broad,other_ai_skill,AI [other_ai],core,Designs responsible AI solutions for clinical decisions (core miss)
+R14,49356,matched,core_matched,core,build_skill,Deep Learning Frameworks [build],core,
+R15,40747,matched,core_matched,core,title+other_ai_skill,AI Safety [other_ai],core,
+R16,106744,unmatched,not_ai_random,not_ai,,,not_ai,
+R17,100296,ambiguous,core_matched,core,build_skill,AI/ML [build],broad,Leads delivery across front-end/back-end/data/AI components; AI is one part
+R18,56790,ambiguous,core_matched,core,build_skill,GenAI integration [build],broad,Workfront architect integrating GenAI into content tools
+R19,10689,unmatched,not_ai_tech_titles,not_ai,,,not_ai,
+R20,40889,ambiguous,core_matched,core,build_skill,Machine Learning [build],broad,ML listed as skill but lab role has no ML in summary
+R21,44138,unmatched,not_ai_random,not_ai,,,not_ai,
+R22,112371,unmatched,not_ai_tech_titles,not_ai,,,not_ai,
+R23,5962,matched,broad_only_matched,broad,tool_use_skill,AI-assisted troubleshooting [use],broad,
+R24,89879,unmatched,not_ai_text_mention,not_ai,,,not_ai,
+R25,80034,unmatched,not_ai_random,not_ai,,,not_ai,
+R26,66469,ambiguous,not_ai_tech_titles,not_ai,,,broad,Summary: integrates AI tools (broad miss)
+R27,1746,matched,core_matched,core,title+build_skill,MLOps [build],core,
+R28,10951,matched,core_matched,core,build_skill,Deep Learning [build],core,
+R29,75643,matched,broad_only_matched,broad,tool_use_skill,AI adoption [use],broad,
+R30,102274,ambiguous,not_ai_tech_titles,not_ai,,,broad,Summary: uses AgentAI coding tools (broad miss)
