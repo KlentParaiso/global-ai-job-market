@@ -1,0 +1,19 @@
+role_family,segment,postings,work_model_known,remote_pct_of_known,level_known,entry_pct_of_known
+AI training & annotation,Broad AI (incl. core),21,19,100.0,11,81.8
+AI training & annotation,Not AI,54,44,4.5,34,32.4
+AI/ML engineering,Broad AI (incl. core),578,427,27.9,520,8.1
+AI/ML engineering,Not AI,8,6,0.0,8,0.0
+Data science & analytics,Broad AI (incl. core),325,263,16.3,303,5.0
+Data science & analytics,Not AI,2755,2124,13.0,2295,9.4
+Leadership & management,Broad AI (incl. core),490,398,20.6,463,0.0
+Leadership & management,Not AI,12013,9290,6.6,9391,6.0
+Other roles,Broad AI (incl. core),495,391,19.7,401,19.2
+Other roles,Not AI,67204,52607,3.7,37374,39.2
+"Product, program & project mgmt",Broad AI (incl. core),209,159,30.8,188,1.6
+"Product, program & project mgmt",Not AI,1229,936,14.6,1056,2.6
+Research & science,Broad AI (incl. core),85,67,13.4,76,9.2
+Research & science,Not AI,678,505,9.1,549,23.1
+"Sales, solutions & marketing",Broad AI (incl. core),441,353,34.3,384,4.7
+"Sales, solutions & marketing",Not AI,12443,9821,11.6,8111,27.6
+Software & data engineering,Broad AI (incl. core),570,448,35.0,508,3.7
+Software & data engineering,Not AI,6540,5047,14.9,5471,7.3

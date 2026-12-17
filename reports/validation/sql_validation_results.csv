@@ -1,0 +1,28 @@
+check,status,detail
+SQLite integrity_check,PASS,
+No foreign key violations,PASS,
+Row count fact_posting = Python,PASS,"112,816 vs 112,816"
+Row count bridge_posting_skill = Python,PASS,"566,186 vs 566,186"
+Row count dim_skill = Python,PASS,"53,319 vs 53,319"
+Row count dim_company = Python,PASS,"13,412 vs 13,412"
+Row count dim_country = Python,PASS,169 vs 169
+Every posting's company and country links resolve,PASS,
+"Flag totals identical (duplicates, salary corrections, AI, coordinates)",PASS,8 flags
+salary_status distribution identical,PASS,
+Row-level salary values identical,PASS,
+"Phase 2 totals reproduced (core 1,862; broad 3,512; distinct 106,138)",PASS,
+Join posting x skill reproduces skills_count for every posting,PASS,
+No skill counted twice for one posting (bridge PK unique),PASS,
+Skill counts never exceed segment size,PASS,
+v_job_demand = Python,PASS,3 rows; unmatched 0; value diffs 0
+v_geography = Python,PASS,170 rows; unmatched 0; value diffs 0
+v_company_ai_demand = Python,PASS,"1,455 rows; unmatched 0; value diffs 0"
+v_skill_demand = Python (every segment x skill),PASS,"114,734 rows; unmatched 0; value diffs 0"
+"v_salary_summary = Python (n, mean, p25, median, p75)",PASS,83 rows; unmatched 0; value diffs 0
+Annual and hourly salaries never in the same summary row,PASS,
+v_experience_mix = Python,PASS,65 rows; unmatched 0; value diffs 0
+v_remote_work = Python (counts and % of known),PASS,20 rows; unmatched 0; value diffs 0
+OWID table = cleaned CSV (published values unchanged),PASS,200 rows; unmatched 0; value diffs 0
+v_owid_panel_trend = Python,PASS,26 rows; unmatched 0; value diffs 0
+Panel trend has a fixed country count per panel,PASS,
+Databases are separate files (no OWID table in NextGig DB),PASS,

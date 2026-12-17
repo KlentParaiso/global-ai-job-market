@@ -1,0 +1,11 @@
+population,segment,postings,remote_pct_of_known,entry_pct_of_known,annual_salary_n,annual_median_usd
+All rows,All postings,112816,6.7,27.4,16873,104150.0
+All rows,Broad AI (incl. core),3512,26.2,6.7,1204,168000.0
+All rows,Broad AI only,1650,27.3,5.3,582,164840.0
+All rows,Core AI,1862,25.1,8.0,622,174700.0
+All rows,Not AI,109304,6.1,28.3,15669,100000.0
+Excluding possible duplicates,All postings,106138,6.7,27.4,16283,103429.5
+Excluding possible duplicates,Broad AI (incl. core),3214,26.8,6.7,1156,170000.0
+Excluding possible duplicates,Broad AI only,1551,28.2,5.5,574,163500.0
+Excluding possible duplicates,Core AI,1663,25.3,7.7,582,177350.0
+Excluding possible duplicates,Not AI,102924,6.1,28.4,15127,100000.0

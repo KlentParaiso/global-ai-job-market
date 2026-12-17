@@ -1,0 +1,53 @@
+# --- Raw data: never commit (re-download with src/01_download_data.py) ---
+data/raw/*
+# keep the manifest (source URLs, revision, SHA-256 hashes) so others can verify their download
+!data/raw/download_manifest.json
+
+# --- Processed data: decide per file before committing ---
+# NextGig is CC BY 4.0 (sharing allowed with attribution).
+# OWID/AI Index origin is CC BY-ND 4.0 (no sharing of modified versions) - do not commit derived OWID tables.
+data/processed/*
+!data/processed/.gitkeep
+
+# --- Python / tools ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+*.sqlite
+*.db
+
+# --- Power BI temp files ---
+*.pbix.bak
+~$*
+# PBIP local cache and per-user settings (Power BI Desktop recreates them)
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- OWID-derived outputs: private until the licence is confirmed ---
+reports/profiling/owid_*
+reports/profiling/profile_metrics.json
+reports/cleaning/owid_cleaning_log.csv
+# working reports contain OWID profile figures and local paths
+reports/phase1_profiling_report.md
+reports/phase2_cleaning_report.md
+# private source-selection notes
+research_notes/
+
+# --- Secrets, local and temporary files ---
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+*.log
+*.tmp
+*.bak
+.vscode/
+.idea/

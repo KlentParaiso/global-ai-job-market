@@ -1,0 +1,4 @@
+segment,n,p25,median,p75,small_sample,n_all,median_all
+Broad AI only,487,126475.0,167500.0,209500.0,False,574,163500.0
+Core AI,509,148000.0,180000.0,215790.0,False,582,177350.0
+Not AI,13701,72980.0,100000.0,142300.0,False,15127,100000.0

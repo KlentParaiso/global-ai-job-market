@@ -1,0 +1,33 @@
+table Companies
+	lineageTag: 07e8040d-3f18-59b8-9eec-bf7c9ce4fd84
+
+	column company_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: df91a10f-45d8-5074-9275-a4e87f476ec8
+		summarizeBy: none
+		sourceColumn: company_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column company_name
+		dataType: string
+		lineageTag: fbcdce66-393a-54f0-a9d7-52f4f08dae20
+		summarizeBy: none
+		sourceColumn: company_name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Companies = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "companies.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, { "company_id" } ),
+				    Typed = Table.TransformColumnTypes ( Blanks, { {"company_id", Int64.Type}, {"company_name", type text} }, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

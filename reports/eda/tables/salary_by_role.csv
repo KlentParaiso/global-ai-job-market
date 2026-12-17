@@ -1,0 +1,25 @@
+role_family,segment,n,p25,median,p75,small_sample
+AI training & annotation,Not AI,4,105207.0,122839.0,143621.0,True
+AI/ML engineering,Core AI,183,149083.0,182250.0,215895.0,False
+AI/ML engineering,Not AI,2,128000.0,131000.0,134000.0,True
+Data science & analytics,Broad AI only,47,98312.0,111000.0,140900.0,False
+Data science & analytics,Core AI,65,126800.0,162110.0,181299.0,False
+Data science & analytics,Not AI,890,80000.0,97620.0,120806.0,False
+Leadership & management,Broad AI only,160,137882.0,175000.0,219555.0,False
+Leadership & management,Core AI,64,174075.0,196500.0,237968.0,False
+Leadership & management,Not AI,3290,78625.0,110000.0,156000.0,False
+Other roles,Broad AI only,89,86750.0,133000.0,187500.0,False
+Other roles,Core AI,49,121350.0,172500.0,195000.0,False
+Other roles,Not AI,5729,61040.0,81300.0,109000.0,False
+"Product, program & project mgmt",Broad AI only,43,145375.0,170000.0,199000.0,False
+"Product, program & project mgmt",Core AI,49,165900.0,184500.0,214625.0,False
+"Product, program & project mgmt",Not AI,508,108000.0,134500.0,162768.0,False
+Research & science,Broad AI only,6,190000.0,193022.0,197136.0,True
+Research & science,Core AI,28,148900.0,176600.0,192888.0,True
+Research & science,Not AI,187,75935.0,110000.0,151038.0,False
+"Sales, solutions & marketing",Broad AI only,119,123076.0,162500.0,189275.0,False
+"Sales, solutions & marketing",Core AI,27,124162.0,183350.0,206875.0,True
+"Sales, solutions & marketing",Not AI,2385,70000.0,97900.0,148500.0,False
+Software & data engineering,Broad AI only,110,133571.0,174025.0,215375.0,False
+Software & data engineering,Core AI,117,125000.0,163500.0,212500.0,False
+Software & data engineering,Not AI,2132,113275.0,132575.0,167500.0,False

@@ -1,0 +1,151 @@
+skill_lowercase,ai_skill_type,mentions
+ai tools,use,403
+machine learning,build,261
+ai integration,other_ai,210
+generative ai,build,186
+ai,other_ai,162
+pytorch,build,159
+llm,build,158
+ai/ml,build,115
+mlops,build,113
+tensorflow,build,111
+rag,build,110
+ai automation,other_ai,109
+deep learning,build,105
+prompt engineering,build,96
+nlp,build,93
+llm integration,build,78
+genai,build,75
+ai strategy,other_ai,67
+langchain,build,55
+ai governance,other_ai,49
+ai agents,build,48
+computer vision,build,47
+ai tooling,use,47
+ai security,other_ai,41
+ai architecture,other_ai,40
+ai solutions,other_ai,34
+agentic workflows,build,33
+ml,build,32
+ai copilots,use,32
+vector databases,build,30
+llms,build,30
+agentic ai,build,28
+scikit-learn,build,27
+ai enablement,use,25
+ai adoption,use,25
+voice ai,other_ai,22
+ai analytics,other_ai,21
+ml ops,build,21
+ai workflows,other_ai,21
+responsible ai,other_ai,20
+cloud ai,other_ai,19
+reinforcement learning,build,18
+llm apis,build,17
+azure ai,build,16
+ai infrastructure,other_ai,15
+ai/ml integration,build,13
+ai tool utilization,use,13
+ai workflow automation,other_ai,13
+ai prototyping,other_ai,13
+ai fluency,use,13
+ai‑assisted development,use,12
+ai workflow,other_ai,12
+rag pipelines,build,12
+ai personalization,other_ai,12
+scikit‑learn,build,11
+ml pipelines,build,11
+ml infrastructure,build,11
+ai platform,other_ai,11
+gen ai,build,11
+ai tool integration,use,10
+ai‑assisted tools,use,9
+microsoft copilot,use,9
+large language models,build,9
+vertex ai,build,9
+neural networks,build,9
+ai apis,other_ai,8
+model training,build,8
+ai‑assisted workflows,use,8
+github copilot,use,8
+ai platforms,other_ai,7
+azure openai,build,7
+llm orchestration,build,7
+ai workflow integration,other_ai,7
+ai product,other_ai,7
+hugging face,build,7
+copilot,use,7
+ai transformation,other_ai,7
+agentic systems,build,7
+edge ai,other_ai,7
+core ml,build,7
+llamaindex,build,7
+ai engineering,other_ai,7
+keras,build,7
+ai scribe,use,7
+ai content,other_ai,6
+ai‑enabled tools,use,6
+ai ethics,other_ai,6
+ai systems,other_ai,6
+ai/llm,build,6
+ai concepts,other_ai,6
+ai recruiting tools,use,6
+ai testing,other_ai,6
+tensorflow lite,build,6
+ai coding tools,use,6
+ai safety,other_ai,6
+ai‑assisted coding,use,6
+ai/genai,build,6
+ai copilot,use,6
+ai recruiting,other_ai,6
+llm deployment,build,5
+ai prompt engineering,build,5
+ai training,other_ai,5
+ai‑enabled workflows,other_ai,5
+ai‑assisted design,use,5
+ai tool adoption,use,5
+ai product strategy,other_ai,5
+ai/ml solutions,build,5
+ai coding assistants,other_ai,5
+ai design,other_ai,5
+conversational ai,other_ai,5
+ai awareness,other_ai,5
+ai development,other_ai,5
+ai search,other_ai,5
+ai trends,other_ai,5
+llm development,build,5
+copilot studio,use,5
+genai integration,build,5
+llm fine‑tuning,build,5
+natural language processing,build,5
+llm architecture,build,5
+agentic automation,build,5
+llm frameworks,build,4
+aws sagemaker,build,4
+llm agents,build,4
+azure ml,build,4
+rag architecture,build,4
+ai innovation,other_ai,4
+llm prompting,build,4
+ai-enabled tools,use,4
+ml research,build,4
+ai deployment,other_ai,4
+cloud ai services,other_ai,4
+ai literacy,use,4
+ml/ai,build,4
+ai productivity tools,use,4
+enterprise ai,other_ai,4
+ml modeling,build,4
+ai‑tools,use,4
+ml lifecycle,build,4
+cloud ml,build,4
+ai/ml tools,build,4
+ml engineering,build,4
+ai insights,other_ai,4
+ai‑assisted research,use,4
+ai optimization,other_ai,4
+ai delivery,other_ai,4
+genesys cloud ai,other_ai,4
+agentic,build,4
+ai research,other_ai,4
+ai voice solutions,other_ai,4

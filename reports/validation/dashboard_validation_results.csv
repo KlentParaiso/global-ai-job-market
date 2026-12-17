@@ -1,0 +1,26 @@
+check,status,detail
+KPI distinct,PASS,Power BI 106138.0 vs SQL 106138.0
+KPI all_rows,PASS,Power BI 112816.0 vs SQL 112816.0
+KPI core,PASS,Power BI 1663.0 vs SQL 1663.0
+KPI broad,PASS,Power BI 1551.0 vs SQL 1551.0
+KPI notai,PASS,Power BI 102924.0 vs SQL 102924.0
+KPI core_dup,PASS,Power BI 1862.0 vs SQL 1862.0
+KPI employers,PASS,Power BI 757.0 vs SQL 757.0
+KPI core_share,PASS,Power BI 0.0156682809172963 vs SQL 0.01566828091729635
+KPI us_salary_share,PASS,Power BI 0.902597801387951 vs SQL 0.9025978013879506
+"Role family counts (core, broad-only)",PASS,9 rows; unmatched 0; value diffs 0
+"Country counts (core AI, all postings)",PASS,170 rows; unmatched 0; value diffs 0
+Top 10 employers identical,PASS,"Google 92, Accenture 44, JPMorgan Chase 35 ..."
+"Skill counts and % (every skill, core + broad-only)",PASS,5726 rows; unmatched 0; value diffs 0
+Skill combinations with Python (default anchor),PASS,1212 rows; unmatched 0; value diffs 0
+Core AI postings listing Python,PASS,Power BI 700 vs SQL 700 (v_skill_demand)
+Median annual salary and n by AI group x level,PASS,23 rows; unmatched 0; value diffs 0
+Median annual salary KPIs (all levels),PASS,"Broad AI only $163,500 (n=574); Core AI $177,350 (n=582); Not AI $100,000 (n=15127)"
+Core AI entry-level share,PASS,0.0769 vs 0.0769
+Core AI remote share,PASS,0.2528 vs 0.2528
+Broad AI only entry-level share,PASS,0.0554 vs 0.0554
+Broad AI only remote share,PASS,0.2824 vs 0.2824
+Not AI entry-level share,PASS,0.2836 vs 0.2836
+Not AI remote share,PASS,0.0611 vs 0.0611
+Years-of-experience mix (% of known),PASS,12 rows; unmatched 0; value diffs 0
+Eligibility label x work model (AI-related),PASS,12 rows; unmatched 0; value diffs 0

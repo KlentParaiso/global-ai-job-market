@@ -1,0 +1,31 @@
+table Countries
+	lineageTag: 968b219a-95c3-5ee4-8cb9-21efbb94a697
+
+	column country_iso3
+		dataType: string
+		lineageTag: 01539340-15a7-5e10-a6ad-13191fa5eaf9
+		summarizeBy: none
+		sourceColumn: country_iso3
+
+		annotation SummarizationSetBy = Automatic
+
+	column country_name
+		dataType: string
+		lineageTag: 968acf49-3bb5-5d80-964c-e9b55cc15023
+		summarizeBy: none
+		sourceColumn: country_name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Countries = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "countries.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {  } ),
+				    Typed = Table.TransformColumnTypes ( Blanks, { {"country_iso3", type text}, {"country_name", type text} }, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

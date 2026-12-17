@@ -1,0 +1,40 @@
+segment,dimension,value,postings,pct_of_all,pct_of_known
+Broad AI only,Job level,Intern,34,2.19,2.48
+Broad AI only,Job level,Entry,42,2.71,3.06
+Broad AI only,Job level,Mid,715,46.1,52.15
+Broad AI only,Job level,Senior,435,28.05,31.73
+Broad AI only,Job level,Lead/Staff/Principal,47,3.03,3.43
+Broad AI only,Job level,Manager/Director,81,5.22,5.91
+Broad AI only,Job level,Executive,17,1.1,1.24
+Broad AI only,Job level,Unknown,180,11.61,
+Broad AI only,Years of experience,0-1 years,55,3.55,4.37
+Broad AI only,Years of experience,2-4 years,376,24.24,29.89
+Broad AI only,Years of experience,5-9 years,583,37.59,46.34
+Broad AI only,Years of experience,10+ years,244,15.73,19.4
+Broad AI only,Years of experience,Unknown,293,18.89,
+Core AI,Job level,Intern,65,3.91,4.38
+Core AI,Job level,Entry,49,2.95,3.3
+Core AI,Job level,Mid,734,44.14,49.49
+Core AI,Job level,Senior,531,31.93,35.81
+Core AI,Job level,Lead/Staff/Principal,62,3.73,4.18
+Core AI,Job level,Manager/Director,36,2.16,2.43
+Core AI,Job level,Executive,6,0.36,0.4
+Core AI,Job level,Unknown,180,10.82,
+Core AI,Years of experience,0-1 years,53,3.19,4.11
+Core AI,Years of experience,2-4 years,314,18.88,24.38
+Core AI,Years of experience,5-9 years,684,41.13,53.11
+Core AI,Years of experience,10+ years,237,14.25,18.4
+Core AI,Years of experience,Unknown,375,22.55,
+Not AI,Job level,Intern,1309,1.27,2.04
+Not AI,Job level,Entry,16924,16.44,26.32
+Not AI,Job level,Mid,36613,35.57,56.95
+Not AI,Job level,Senior,7186,6.98,11.18
+Not AI,Job level,Lead/Staff/Principal,1127,1.09,1.75
+Not AI,Job level,Manager/Director,916,0.89,1.42
+Not AI,Job level,Executive,214,0.21,0.33
+Not AI,Job level,Unknown,38635,37.54,
+Not AI,Years of experience,0-1 years,11089,10.77,25.06
+Not AI,Years of experience,2-4 years,17875,17.37,40.39
+Not AI,Years of experience,5-9 years,11756,11.42,26.56
+Not AI,Years of experience,10+ years,3535,3.43,7.99
+Not AI,Years of experience,Unknown,58669,57.0,

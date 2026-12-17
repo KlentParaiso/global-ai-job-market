@@ -1,0 +1,21 @@
+skill_a,skill_b,postings,pct_of_core_with_skills,core_with_skills
+Python,SQL,206,13.6,1514
+Python,Machine Learning,176,11.6,1514
+Python,LLM,111,7.3,1514
+Python,AWS,96,6.3,1514
+Python,PyTorch,95,6.3,1514
+Python,Generative AI,94,6.2,1514
+Python,MLOps,87,5.7,1514
+SQL,Machine Learning,86,5.7,1514
+Python,Kubernetes,79,5.2,1514
+Python,CI/CD,77,5.1,1514
+Python,Java,73,4.8,1514
+PyTorch,TensorFlow,66,4.4,1514
+Python,TensorFlow,65,4.3,1514
+Python,Deep Learning,63,4.2,1514
+Python,C++,62,4.1,1514
+Python,NLP,56,3.7,1514
+Kubernetes,Docker,56,3.7,1514
+Python,RAG,54,3.6,1514
+Python,Docker,53,3.5,1514
+CI/CD,AWS,51,3.4,1514

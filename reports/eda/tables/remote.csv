@@ -1,0 +1,13 @@
+segment,work_model,postings,pct_of_all,pct_of_known
+Broad AI only,Hybrid,454,29.27,35.61
+Broad AI only,On-site,461,29.72,36.16
+Broad AI only,Remote,360,23.21,28.24
+Broad AI only,Unknown,276,17.79,
+Core AI,Hybrid,362,21.77,28.96
+Core AI,On-site,572,34.4,45.76
+Core AI,Remote,316,19.0,25.28
+Core AI,Unknown,413,24.83,
+Not AI,Hybrid,7871,7.65,9.79
+Not AI,On-site,67595,65.67,84.09
+Not AI,Remote,4914,4.77,6.11
+Not AI,Unknown,22544,21.9,

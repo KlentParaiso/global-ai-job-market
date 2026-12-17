@@ -1,0 +1,1456 @@
+company_name,postings,core_ai_postings,broad_ai_postings,core_pct_of_company_postings,cumulative_core_share_pct,companies_with_ai
+Google,349,92,116,26.4,5.5,1455
+Accenture,539,44,57,8.2,8.2,1455
+JPMorgan Chase,371,35,43,9.4,10.3,1455
+Bright Vision Technologies,249,34,36,13.7,12.3,1455
+Remote,45,26,33,57.8,13.9,1455
+ALTEN,176,20,24,11.4,15.1,1455
+Microsoft,115,20,38,17.4,16.3,1455
+Nvidia,73,19,23,26.0,17.4,1455
+Oracle,129,16,19,12.4,18.4,1455
+ServiceNow,43,16,27,37.2,19.4,1455
+Citigroup,234,15,25,6.4,20.3,1455
+EXL,93,13,14,14.0,21.0,1455
+Adobe,48,12,24,25.0,21.8,1455
+Toloka Annotators,12,12,12,100.0,22.5,1455
+AstraZeneca,86,11,16,12.8,23.2,1455
+Booz Allen Hamilton-TEAMS business,98,11,16,11.2,23.8,1455
+PricewaterhouseCoopers,135,11,17,8.1,24.5,1455
+Zipline,24,11,11,45.8,25.1,1455
+Kyndryl Holdings,45,10,10,22.2,25.7,1455
+TikTok,32,10,10,31.3,26.3,1455
+Wavestone,19,10,12,52.6,26.9,1455
+BPS OPS,85,9,9,10.6,27.5,1455
+Fireworksai,28,9,13,32.1,28.0,1455
+Walmart,727,9,16,1.2,28.6,1455
+Capital One,73,8,9,11.0,29.0,1455
+Caterpillar,151,8,8,5.3,29.5,1455
+Nanyang Technological University (NTU),28,8,9,28.6,30.0,1455
+Robert Bosch,151,8,11,5.3,30.5,1455
+Wells Fargo,337,8,13,2.4,31.0,1455
+GROUNDSWELL,14,7,7,50.0,31.4,1455
+Micron Technology,85,7,13,8.2,31.8,1455
+Openai,22,7,11,31.8,32.2,1455
+Output,8,7,8,87.5,32.7,1455
+PayPal,28,7,7,25.0,33.1,1455
+The Hartford,21,7,8,33.3,33.5,1455
+Wing Assistant,8,7,7,87.5,33.9,1455
+Audio Recording Project for Non-Native English Speakers ...,8,6,6,75.0,34.3,1455
+Bristol-Myers Squibb Company,49,6,10,12.2,34.6,1455
+Devoteam,24,6,8,25.0,35.0,1455
+Equinix,29,6,6,20.7,35.4,1455
+Instacart,9,6,7,66.7,35.7,1455
+Merck,135,6,7,4.4,36.1,1455
+Next Job Abroad,29,6,7,20.7,36.4,1455
+Pfizer,35,6,8,17.1,36.8,1455
+Royal Bank of Canada,113,6,10,5.3,37.2,1455
+CACI International,78,5,6,6.4,37.5,1455
+Experian,23,5,6,21.7,37.8,1455
+Goldman Sachs,47,5,8,10.6,38.1,1455
+Hewlett Packard Enterprise,46,5,6,10.9,38.4,1455
+INFUSE,6,5,5,83.3,38.7,1455
+KLA Corporation,22,5,7,22.7,39.0,1455
+NielsenIQ,88,5,6,5.7,39.3,1455
+Novartis,58,5,8,8.6,39.6,1455
+Peraton,85,5,8,5.9,39.9,1455
+SIA,36,5,19,13.9,40.2,1455
+Toast,38,5,11,13.2,40.5,1455
+Truelogic,11,5,5,45.5,40.8,1455
+Workato,6,5,5,83.3,41.1,1455
+9fin,7,4,4,57.1,41.3,1455
+Amgen,60,4,7,6.7,41.6,1455
+Arsiem,7,4,4,57.1,41.8,1455
+Cigna,49,4,6,8.2,42.0,1455
+Databricks,14,4,7,28.6,42.3,1455
+HP,68,4,11,5.9,42.5,1455
+Intel,43,4,4,9.3,42.8,1455
+Iron Mountain,27,4,4,14.8,43.0,1455
+Life360,6,4,4,66.7,43.2,1455
+RELX,48,4,11,8.3,43.5,1455
+Software Engineer II,4,4,4,100.0,43.7,1455
+State Street,58,4,6,6.9,44.0,1455
+Talan,39,4,4,10.3,44.2,1455
+Usa Vein Clinics,32,4,10,12.5,44.4,1455
+Version 1,20,4,4,20.0,44.7,1455
+AIA Group,46,3,3,6.5,44.9,1455
+Adaptyv Biosystems,13,3,3,23.1,45.0,1455
+Aera Technology,3,3,3,100.0,45.2,1455
+Anthropic,14,3,5,21.4,45.4,1455
+Assurant,11,3,3,27.3,45.6,1455
+Aurora Energy Research,5,3,3,60.0,45.8,1455
+Axiom,8,3,4,37.5,45.9,1455
+BIMM,3,3,3,100.0,46.1,1455
+BMO Bank of Montreal,103,3,3,2.9,46.3,1455
+"Campaign Marketing Manager, UK @ Sierra",10,3,5,30.0,46.5,1455
+Charlie Health,285,3,17,1.1,46.7,1455
+Circana,7,3,4,42.9,46.8,1455
+Code First Girls,4,3,3,75.0,47.0,1455
+CoreWeave,15,3,5,20.0,47.2,1455
+Cotiviti,7,3,3,42.9,47.4,1455
+Coupang,26,3,3,11.5,47.6,1455
+DataRobot,3,3,3,100.0,47.7,1455
+Disney,52,3,4,5.8,47.9,1455
+Dun & Bradstreet,9,3,3,33.3,48.1,1455
+Ecolab,73,3,3,4.1,48.3,1455
+Elsevier,11,3,3,27.3,48.5,1455
+Everience,20,3,3,15.0,48.6,1455
+Expedia Group,7,3,4,42.9,48.8,1455
+FICO (Fair Isaac),3,3,3,100.0,49.0,1455
+"Flagship Pioneering, Inc.",9,3,4,33.3,49.2,1455
+GE Vernova,95,3,4,3.2,49.4,1455
+GHD Group,25,3,3,12.0,49.5,1455
+Gartner,22,3,3,13.6,49.7,1455
+General Motors,81,3,5,3.7,49.9,1455
+Gilead Sciences,23,3,3,13.0,50.1,1455
+Happyrobot,5,3,5,60.0,50.3,1455
+Inetum,35,3,3,8.6,50.5,1455
+Johnson Controls,146,3,4,2.1,50.6,1455
+KPMG Assurance and Consulting Services LLP,79,3,3,3.8,50.8,1455
+Leidos,208,3,6,1.4,51.0,1455
+Lennar,38,3,7,7.9,51.2,1455
+Manulife Financial,43,3,7,7.0,51.4,1455
+McKesson,34,3,6,8.8,51.5,1455
+NEORIS,11,3,3,27.3,51.7,1455
+NICE,13,3,5,23.1,51.9,1455
+Nokia,33,3,4,9.1,52.1,1455
+Orion Innovation,10,3,3,30.0,52.3,1455
+Pearson,27,3,4,11.1,52.4,1455
+Salesforce,60,3,16,5.0,52.6,1455
+Sierra,10,3,5,30.0,52.8,1455
+Sopra Steria,70,3,5,4.3,53.0,1455
+Target,92,3,3,3.3,53.2,1455
+The Nielsen Company,20,3,4,15.0,53.3,1455
+The Wonderful Company,10,3,3,30.0,53.5,1455
+Thermo Fisher Scientific,194,3,5,1.5,53.7,1455
+Toronto-Dominion Bank,141,3,5,2.1,53.9,1455
+Trend Micro,9,3,3,33.3,54.1,1455
+Universal Music Group Careers,8,3,4,37.5,54.2,1455
+Vanguard Group,21,3,5,14.3,54.4,1455
+Writer,4,3,3,75.0,54.6,1455
+AIS,11,2,2,18.2,54.7,1455
+AbbVie,132,2,4,1.5,54.8,1455
+Adstronauts GmbH,8,2,2,25.0,55.0,1455
+Advian,2,2,2,100.0,55.1,1455
+Airwallex,12,2,3,16.7,55.2,1455
+Argonne National Laboratory,6,2,2,33.3,55.3,1455
+Arista Networks,33,2,5,6.1,55.4,1455
+Autodesk,17,2,4,11.8,55.6,1455
+Bill & Melinda Gates Foundation,3,2,2,66.7,55.7,1455
+Block,19,2,3,10.5,55.8,1455
+Bolt Technology,6,2,2,33.3,55.9,1455
+C Serv,3,2,2,66.7,56.0,1455
+CSC Leasing Co.,2,2,2,100.0,56.2,1455
+Capco,8,2,3,25.0,56.3,1455
+CarMax,21,2,2,9.5,56.4,1455
+"Ceribell, Inc",2,2,2,100.0,56.5,1455
+ChoicePoint,18,2,2,11.1,56.6,1455
+ClickHouse,6,2,2,33.3,56.8,1455
+Cohere Health,6,2,2,33.3,56.9,1455
+Concentrix,40,2,4,5.0,57.0,1455
+Coupang Internal,19,2,3,10.5,57.1,1455
+Cushman & Wakefield,197,2,3,1.0,57.2,1455
+DTU - Danmarks Tekniske Universitet,7,2,2,28.6,57.4,1455
+DXC Technology,49,2,2,4.1,57.5,1455
+"Data-Core System, Inc.",20,2,2,10.0,57.6,1455
+Datadog,9,2,6,22.2,57.7,1455
+Deeploy,2,2,2,100.0,57.8,1455
+Deutsche Bank,39,2,3,5.1,58.0,1455
+"ENSCO, Inc.",2,2,2,100.0,58.1,1455
+EarnIn,4,2,2,50.0,58.2,1455
+Economic Development Board,40,2,4,5.0,58.3,1455
+Ensono,5,2,2,40.0,58.4,1455
+Expleo,10,2,2,20.0,58.6,1455
+Faculty,2,2,2,100.0,58.7,1455
+Fidelity National Information Services,6,2,2,33.3,58.8,1455
+Fora Travel,4,2,4,50.0,58.9,1455
+GEICO,12,2,2,16.7,59.0,1455
+GSK,40,2,4,5.0,59.2,1455
+Gdms,16,2,6,12.5,59.3,1455
+Gehc,36,2,2,5.6,59.4,1455
+Gek Terna,40,2,2,5.0,59.5,1455
+Genesys,15,2,6,13.3,59.7,1455
+Grab,19,2,4,10.5,59.8,1455
+Heidi Health,9,2,2,22.2,59.9,1455
+Home Depot,138,2,2,1.4,60.0,1455
+Humana,27,2,4,7.4,60.1,1455
+IFS,14,2,2,14.3,60.3,1455
+ING,31,2,2,6.5,60.4,1455
+"JMP Statistical Discovery,",13,2,3,15.4,60.5,1455
+Jane Street,3,2,2,66.7,60.6,1455
+KBR,62,2,2,3.2,60.7,1455
+KeyCorp,55,2,2,3.6,60.9,1455
+LPL Financial,25,2,4,8.0,61.0,1455
+LeadDesk,2,2,2,100.0,61.1,1455
+LegionellaDossier,2,2,2,100.0,61.2,1455
+Libertymutual,9,2,2,22.2,61.3,1455
+LinkedIn,29,2,7,6.9,61.5,1455
+Lowe's,610,2,3,0.3,61.6,1455
+MSX International,39,2,2,5.1,61.7,1455
+Marss,5,2,2,40.0,61.8,1455
+Marvell Software Solutions Israel,25,2,6,8.0,61.9,1455
+Mastercard,62,2,4,3.2,62.1,1455
+May Mobility,2,2,2,100.0,62.2,1455
+McAfee,8,2,3,25.0,62.3,1455
+Meridianenergy1,6,2,2,33.3,62.4,1455
+Mitsubishi UFJ,21,2,4,9.5,62.5,1455
+Morgan Stanley,60,2,4,3.3,62.7,1455
+MultiPlan,6,2,2,33.3,62.8,1455
+NN Group,12,2,2,16.7,62.9,1455
+NXP Semiconductors,28,2,5,7.1,63.0,1455
+Northeastern University,18,2,2,11.1,63.1,1455
+Northern Trust,37,2,4,5.4,63.3,1455
+Northrop Grumman,192,2,3,1.0,63.4,1455
+Organon,6,2,2,33.3,63.5,1455
+Outfront Media,7,2,2,28.6,63.6,1455
+Paystone - Formerly Zomaron,2,2,2,100.0,63.7,1455
+Pgtek,2,2,2,100.0,63.9,1455
+Premier Tax Free,7,2,2,28.6,64.0,1455
+Proofpoint,7,2,2,28.6,64.1,1455
+Protegrity,6,2,3,33.3,64.2,1455
+Rappi,6,2,2,33.3,64.3,1455
+Razer,12,2,4,16.7,64.5,1455
+Rewire,4,2,2,50.0,64.6,1455
+Rippling,19,2,3,10.5,64.7,1455
+Rogo,4,2,3,50.0,64.8,1455
+Roku,7,2,3,28.6,64.9,1455
+SFEIR,2,2,2,100.0,65.1,1455
+SVKM’s NMIMS Deemed to be University,4,2,2,50.0,65.2,1455
+Sally Beauty Holdings,60,2,3,3.3,65.3,1455
+Scale AI,4,2,3,50.0,65.4,1455
+Shell,18,2,2,11.1,65.5,1455
+Sierra Nevada,13,2,2,15.4,65.7,1455
+Sixt,33,2,3,6.1,65.8,1455
+Skyscanner,4,2,2,50.0,65.9,1455
+Smadex,2,2,2,100.0,66.0,1455
+Snowflake,7,2,2,28.6,66.1,1455
+Sourcefit,3,2,2,66.7,66.3,1455
+Srijan,2,2,2,100.0,66.4,1455
+Steampunk,5,2,2,40.0,66.5,1455
+System,5,2,2,40.0,66.6,1455
+T-Mobile,138,2,2,1.4,66.7,1455
+TMS,6,2,3,33.3,66.9,1455
+Tempus,6,2,3,33.3,67.0,1455
+Tern,7,2,3,28.6,67.1,1455
+The Ohio State University,59,2,4,3.4,67.2,1455
+Thomson Financial,29,2,6,6.9,67.3,1455
+Tradeweb,3,2,2,66.7,67.5,1455
+Truist,77,2,2,2.6,67.6,1455
+U.S. Bancorp,99,2,5,2.0,67.7,1455
+University of Ottawa,53,2,2,3.8,67.8,1455
+Veepee,7,2,2,28.6,67.9,1455
+Vention,11,2,2,18.2,68.1,1455
+Veolia,152,2,3,1.3,68.2,1455
+Verizon Communications,75,2,2,2.7,68.3,1455
+Visionist,3,2,2,66.7,68.4,1455
+WIZELINE,4,2,2,50.0,68.6,1455
+Washington University,24,2,2,8.3,68.7,1455
+Workday,29,2,5,6.9,68.8,1455
+WorldQuant,4,2,2,50.0,68.9,1455
+XPENG,2,2,2,100.0,69.0,1455
+athenahealth,4,2,3,50.0,69.2,1455
+eBay,17,2,2,11.8,69.3,1455
+enercity,5,2,2,40.0,69.4,1455
+equans-france,54,2,2,3.7,69.5,1455
+qode.world,11,2,2,18.2,69.6,1455
+smava GmbH,4,2,2,50.0,69.8,1455
+66degrees,5,1,1,20.0,69.8,1455
+7-Eleven,67,1,1,1.5,69.9,1455
+99Xbrazil,1,1,1,100.0,69.9,1455
+A.P. Moller - Maersk,74,1,1,1.4,70.0,1455
+AECOM,216,1,3,0.5,70.1,1455
+AHEAD,4,1,1,25.0,70.1,1455
+ASML,20,1,1,5.0,70.2,1455
+AWC,1,1,1,100.0,70.2,1455
+AXON Networks,2,1,1,50.0,70.3,1455
+Abound,2,1,1,50.0,70.4,1455
+Accela,3,1,1,33.3,70.4,1455
+Accenture Federal Services,25,1,1,4.0,70.5,1455
+Accolite,3,1,1,33.3,70.5,1455
+Addepar,7,1,1,14.3,70.6,1455
+Advance Auto Parts,373,1,1,0.3,70.7,1455
+Advens,1,1,1,100.0,70.7,1455
+Adyen,7,1,1,14.3,70.8,1455
+Airbnb,7,1,2,14.3,70.8,1455
+Airbus,95,1,2,1.1,70.9,1455
+Akamai Technologies,12,1,2,8.3,71.0,1455
+Alaska Airlines,9,1,1,11.1,71.0,1455
+Alice Bob,2,1,1,50.0,71.1,1455
+AlixPartners,11,1,1,9.1,71.1,1455
+Aliz,2,1,2,50.0,71.2,1455
+Alkami Technology,6,1,1,16.7,71.3,1455
+Altamira Technologies,2,1,1,50.0,71.3,1455
+Analog Devices,20,1,1,5.0,71.4,1455
+Anaplan,14,1,1,7.1,71.4,1455
+And Digital,3,1,1,33.3,71.5,1455
+Anduril Industries,75,1,1,1.3,71.6,1455
+Anne Arundel Workforce Development Corporation (AAWDC),1,1,1,100.0,71.6,1455
+AnswerRocket,1,1,1,100.0,71.7,1455
+Appian Corporation,7,1,2,14.3,71.7,1455
+Applied Materials,53,1,2,1.9,71.8,1455
+Archer,7,1,1,14.3,71.9,1455
+Architus,3,1,1,33.3,71.9,1455
+Arevon,2,1,1,50.0,72.0,1455
+Argano,4,1,1,25.0,72.0,1455
+Arkham Technologies,1,1,1,100.0,72.1,1455
+Armis Security,2,1,1,50.0,72.2,1455
+Artelia,21,1,1,4.8,72.2,1455
+Asana,1,1,1,100.0,72.3,1455
+Astera Labs,7,1,1,14.3,72.3,1455
+Asurint,1,1,1,100.0,72.4,1455
+Atlas Systems,1,1,1,100.0,72.5,1455
+Axel Springer Corporate Solutions,3,1,1,33.3,72.5,1455
+BBVA,65,1,2,1.5,72.6,1455
+BDC,3,1,1,33.3,72.6,1455
+BDO Dunwoody,13,1,3,7.7,72.7,1455
+BPHC,6,1,1,16.7,72.8,1455
+BSI Group,6,1,1,16.7,72.8,1455
+BTG Pactual,9,1,1,11.1,72.9,1455
+Backblaze,2,1,2,50.0,72.9,1455
+Bank Of Internet,7,1,1,14.3,73.0,1455
+Bank of America USA,79,1,1,1.3,73.1,1455
+Barclays Capital Securities,53,1,3,1.9,73.1,1455
+Bart & Associates,2,1,1,50.0,73.2,1455
+Baystate Health,20,1,2,5.0,73.2,1455
+Beatdapp,1,1,1,100.0,73.3,1455
+Ben Fatto,1,1,1,100.0,73.4,1455
+Berenschot Groep B.V.,10,1,1,10.0,73.4,1455
+BetWarrior,1,1,1,100.0,73.5,1455
+BibliU - formerly Bibliotech,5,1,1,20.0,73.5,1455
+BizzyCar,1,1,1,100.0,73.6,1455
+"Black Duck Software, Inc.",4,1,1,25.0,73.7,1455
+BlackRock,10,1,2,10.0,73.7,1455
+BlackSky,2,1,1,50.0,73.8,1455
+Blackbaud,5,1,3,20.0,73.8,1455
+Bloom Search Marketing,2,1,1,50.0,73.9,1455
+Bloomreach,3,1,1,33.3,74.0,1455
+Blue River Technology,2,1,1,50.0,74.0,1455
+Blue Yonder,7,1,1,14.3,74.1,1455
+Bmo Capital Markets,2,1,1,50.0,74.1,1455
+Bot Auto,3,1,1,33.3,74.2,1455
+Boulanger Electroménager & Multimédia,18,1,1,5.6,74.3,1455
+Bounteous,1,1,1,100.0,74.3,1455
+Brembo N.V.,3,1,1,33.3,74.4,1455
+Brillio 2,3,1,1,33.3,74.4,1455
+British Gas,6,1,2,16.7,74.5,1455
+Burga,3,1,1,33.3,74.6,1455
+Business Development Operations Associate,16,1,2,6.3,74.6,1455
+CENTRALE LYON,2,1,1,50.0,74.7,1455
+CERN,11,1,1,9.1,74.7,1455
+CVS Health,1238,1,2,0.1,74.8,1455
+Cadent,4,1,1,25.0,74.9,1455
+Cambridge Spark,3,1,1,33.3,74.9,1455
+Canadian Natural Resources,4,1,1,25.0,75.0,1455
+Canva,4,1,2,25.0,75.0,1455
+Carnegie Mellon University,7,1,1,14.3,75.1,1455
+Carrier Global,47,1,1,2.1,75.2,1455
+Cathexis,2,1,1,50.0,75.2,1455
+Cerebras Systems,6,1,1,16.7,75.3,1455
+ChargePoint,2,1,1,50.0,75.3,1455
+Charlotte Tilbury,23,1,1,4.3,75.4,1455
+"Chatham, County of (NC)",2,1,1,50.0,75.5,1455
+Chubb,13,1,1,7.7,75.5,1455
+Ciandt,7,1,2,14.3,75.6,1455
+Ciena,5,1,1,20.0,75.6,1455
+Circle Cardiovascular Imaging,1,1,1,100.0,75.7,1455
+Citizens Financial Group,43,1,1,2.3,75.8,1455
+Clarity Innovations,3,1,1,33.3,75.8,1455
+Clarivate,8,1,1,12.5,75.9,1455
+Classet,14,1,1,7.1,75.9,1455
+Cloudera,5,1,1,20.0,76.0,1455
+Cloudfactory,1,1,1,100.0,76.1,1455
+Clutch,1,1,1,100.0,76.1,1455
+Commonwealth Bank of Australia,23,1,2,4.3,76.2,1455
+ComplyAdvantage,2,1,2,50.0,76.2,1455
+ConocoPhillips,6,1,1,16.7,76.3,1455
+Consolidated Edison,17,1,1,5.9,76.4,1455
+Constant Contact,2,1,1,50.0,76.4,1455
+Copia,2,1,1,50.0,76.5,1455
+Cornelis Networks,2,1,1,50.0,76.5,1455
+Cortica,7,1,1,14.3,76.6,1455
+Cortica - Neurodevelopmental,13,1,1,7.7,76.7,1455
+"Coupa Software, Inc.",3,1,2,33.3,76.7,1455
+Cox Communications,65,1,4,1.5,76.8,1455
+Crakmedia,2,1,1,50.0,76.8,1455
+Credera Experienced Hiring Job Board,8,1,6,12.5,76.9,1455
+Credit Acceptance,4,1,2,25.0,77.0,1455
+Creditorwatch,3,1,1,33.3,77.0,1455
+Cresta,2,1,1,50.0,77.1,1455
+Crisp Recruit,3,1,1,33.3,77.1,1455
+Croix Bleue,4,1,1,25.0,77.2,1455
+Crypto Finance,3,1,1,33.3,77.3,1455
+Cummins,46,1,1,2.2,77.3,1455
+DAC Group,4,1,2,25.0,77.4,1455
+DEPT®,25,1,3,4.0,77.5,1455
+DVT,5,1,1,20.0,77.5,1455
+DYWIDAG,1,1,1,100.0,77.6,1455
+Dacodes Mx,3,1,1,33.3,77.6,1455
+Darkroom,2,1,1,50.0,77.7,1455
+Datawow,1,1,1,100.0,77.8,1455
+Decathlon Digital FR,6,1,1,16.7,77.8,1455
+DeepIntent,1,1,1,100.0,77.9,1455
+Deeporigin,1,1,1,100.0,77.9,1455
+Deliverect,1,1,1,100.0,78.0,1455
+Delivery Hero,62,1,5,1.6,78.1,1455
+Dentsu,51,1,3,2.0,78.1,1455
+Digital Catapult,2,1,1,50.0,78.2,1455
+DocuSign,17,1,5,5.9,78.2,1455
+Douro Labs,1,1,1,100.0,78.3,1455
+Downtown Music,1,1,1,100.0,78.4,1455
+Dreamix Ltd,1,1,1,100.0,78.4,1455
+Dyson,26,1,2,3.8,78.5,1455
+ETAP,8,1,2,12.5,78.5,1455
+Early Warning,3,1,1,33.3,78.6,1455
+Echo Global Logistics,3,1,1,33.3,78.7,1455
+Electric Power Engineers,5,1,2,20.0,78.7,1455
+Elevation Capital 3,1,1,1,100.0,78.8,1455
+Emerson Electric,45,1,1,2.2,78.8,1455
+Enbridge,18,1,2,5.6,78.9,1455
+Energy Products and Services,23,1,1,4.3,79.0,1455
+Ennoble Care,30,1,1,3.3,79.0,1455
+"Entisys Solutions, Inc. / e360",1,1,1,100.0,79.1,1455
+Equifax,12,1,1,8.3,79.1,1455
+Eulerity,2,1,2,50.0,79.2,1455
+Eurofins Scientific,140,1,2,0.7,79.3,1455
+Evertz Microsystems,4,1,2,25.0,79.3,1455
+Evolution Gaming Group,16,1,1,6.3,79.4,1455
+Exadel,5,1,1,20.0,79.4,1455
+Exadel Inc (Website),7,1,4,14.3,79.5,1455
+Expleo Group,3,1,1,33.3,79.6,1455
+FIRST STOP HEALTH,1,1,1,100.0,79.6,1455
+Fannie Mae,2,1,1,50.0,79.7,1455
+Felix,1,1,1,100.0,79.7,1455
+Fieldmaterials,3,1,1,33.3,79.8,1455
+Figma,8,1,3,12.5,79.9,1455
+First Gen,4,1,1,25.0,79.9,1455
+First Student,23,1,2,4.3,80.0,1455
+Flywire,5,1,2,20.0,80.0,1455
+Fractal Analytics,4,1,3,25.0,80.1,1455
+Freeform,1,1,1,100.0,80.2,1455
+Fullstory,1,1,1,100.0,80.2,1455
+FunNow,1,1,1,100.0,80.3,1455
+G2IT,3,1,1,33.3,80.3,1455
+GLOBALFOUNDRIES,29,1,1,3.4,80.4,1455
+GTO Wizard,1,1,1,100.0,80.5,1455
+Gap Inc.,94,1,3,1.1,80.5,1455
+Gatik AI,1,1,1,100.0,80.6,1455
+Genentech,23,1,2,4.3,80.6,1455
+Geo Owl,3,1,1,33.3,80.7,1455
+Geocomply 2,1,1,1,100.0,80.8,1455
+Getolo,1,1,1,100.0,80.8,1455
+Globaldevgroup,6,1,2,16.7,80.9,1455
+Gojob,2,1,1,50.0,80.9,1455
+Goldstone Partners,1,1,1,100.0,81.0,1455
+Gormat,1,1,1,100.0,81.1,1455
+Gotphoto,1,1,1,100.0,81.1,1455
+Gradient Labs,1,1,1,100.0,81.2,1455
+Green Dot,4,1,2,25.0,81.2,1455
+Groww,1,1,1,100.0,81.3,1455
+GuidePoint Security,3,1,1,33.3,81.4,1455
+"Gusto, Inc.",7,1,5,14.3,81.4,1455
+Guy Carpenter,44,1,2,2.3,81.5,1455
+HERE Technologies,5,1,1,20.0,81.5,1455
+HERMES MAROQUINERIE-SELLERIE (HMS),18,1,1,5.6,81.6,1455
+Harvard Cleaning Services,5,1,1,20.0,81.7,1455
+Harvard Maintenance,20,1,1,5.0,81.7,1455
+Hawthorne Bridge,7,1,1,14.3,81.8,1455
+Healthmanagement,2,1,1,50.0,81.8,1455
+Hearst Magazines,6,1,3,16.7,81.9,1455
+Heartflow,2,1,1,50.0,82.0,1455
+HelloFresh,26,1,1,3.8,82.0,1455
+Helloprint,1,1,1,100.0,82.1,1455
+Hiflylabs,1,1,1,100.0,82.1,1455
+Highmark Health and Allegheny Health Network,70,1,2,1.4,82.2,1455
+Hippocratic AI,4,1,4,25.0,82.3,1455
+Huron Consulting Group,7,1,1,14.3,82.3,1455
+ICES Central,1,1,1,100.0,82.4,1455
+INCA Engineering,1,1,1,100.0,82.4,1455
+ImmunityBio,2,1,1,50.0,82.5,1455
+Impel,3,1,2,33.3,82.6,1455
+Impulse Space,13,1,1,7.7,82.6,1455
+Indian Institute of Management Bangalore (IIMB),1,1,1,100.0,82.7,1455
+InfoSec Intern @ Ontic,2,1,1,50.0,82.7,1455
+Informa,11,1,2,9.1,82.8,1455
+Institut Mines-Télécom,5,1,1,20.0,82.9,1455
+Intapp,3,1,1,33.3,82.9,1455
+Integrate,1,1,1,100.0,83.0,1455
+Intercom,6,1,3,16.7,83.0,1455
+InvoiceCloud,4,1,4,25.0,83.1,1455
+Inworld AI,2,1,2,50.0,83.2,1455
+JAGGAER,1,1,1,100.0,83.2,1455
+JazzX AI,1,1,1,100.0,83.3,1455
+Jobsforhumanity,7,1,1,14.3,83.3,1455
+Joby Aviation,9,1,1,11.1,83.4,1455
+Johnson Electric,8,1,2,12.5,83.5,1455
+Joinblink,2,1,1,50.0,83.5,1455
+Jones Lang LaSalle,213,1,4,0.5,83.6,1455
+Kalsec,2,1,1,50.0,83.6,1455
+Kindgeek,1,1,1,100.0,83.7,1455
+Klaviyo,3,1,2,33.3,83.8,1455
+Klue,1,1,1,100.0,83.8,1455
+Knightscope,1,1,1,100.0,83.9,1455
+KnowBe4,3,1,1,33.3,83.9,1455
+Kodex,1,1,1,100.0,84.0,1455
+Koho,4,1,3,25.0,84.1,1455
+Kore.ai,1,1,1,100.0,84.1,1455
+Kraken,3,1,2,33.3,84.2,1455
+Landytech,1,1,1,100.0,84.2,1455
+Lattice,1,1,1,100.0,84.3,1455
+Lendbuzz,1,1,1,100.0,84.4,1455
+Level AI,3,1,1,33.3,84.4,1455
+Levi Strauss & Co.,44,1,3,2.3,84.5,1455
+Liftoff,3,1,1,33.3,84.5,1455
+Light & Wonder,10,1,1,10.0,84.6,1455
+Lirvanalabs,1,1,1,100.0,84.7,1455
+Litera,5,1,2,20.0,84.7,1455
+Locinox,2,1,1,50.0,84.8,1455
+Logic20/20,1,1,1,100.0,84.8,1455
+Logifuture,1,1,1,100.0,84.9,1455
+London Stock Exchange Group (LSEG),34,1,3,2.9,85.0,1455
+Lonza Group,41,1,2,2.4,85.0,1455
+Lucid Motors,8,1,1,12.5,85.1,1455
+Lynx Analytics,5,1,1,20.0,85.1,1455
+M&G,19,1,1,5.3,85.2,1455
+M&T Securities,53,1,1,1.9,85.3,1455
+MATTE PROJECTS,1,1,1,100.0,85.3,1455
+MP0001-WM Logistics India Private Ltd,120,1,1,0.8,85.4,1455
+MV Transportation,21,1,1,4.8,85.4,1455
+Mackenzie Investments,4,1,2,25.0,85.5,1455
+Malt,4,1,1,25.0,85.6,1455
+Manatt Phelps & Phillips,4,1,1,25.0,85.6,1455
+Marsh,110,1,6,0.9,85.7,1455
+MatX,1,1,1,100.0,85.7,1455
+Maybern,1,1,1,100.0,85.8,1455
+Medtronic,145,1,6,0.7,85.9,1455
+Meesho,2,1,1,50.0,85.9,1455
+Meilleurtaux,3,1,1,33.3,86.0,1455
+Meter,2,1,1,50.0,86.0,1455
+Metropolis,4,1,2,25.0,86.1,1455
+Milliman,9,1,1,11.1,86.2,1455
+Milwaukee Electric Tool,10,1,1,10.0,86.2,1455
+MinIO,1,1,1,100.0,86.3,1455
+Mistral AI,5,1,1,20.0,86.3,1455
+Molina Enterprise,13,1,1,7.7,86.4,1455
+Mondelez International,149,1,2,0.7,86.5,1455
+Moniepoint,4,1,1,25.0,86.5,1455
+Monterail,2,1,1,50.0,86.6,1455
+Moonpig,1,1,1,100.0,86.7,1455
+Motional,1,1,1,100.0,86.7,1455
+Motive,3,1,1,33.3,86.8,1455
+Motorola Solutions,37,1,1,2.7,86.8,1455
+Movable Ink,2,1,1,50.0,86.9,1455
+Movers+Shakers,1,1,1,100.0,87.0,1455
+Multiview,1,1,1,100.0,87.0,1455
+Murmuration,2,1,1,50.0,87.1,1455
+NBCUniversal,41,1,3,2.4,87.1,1455
+NTT DATA,22,1,2,4.5,87.2,1455
+NVM,1,1,1,100.0,87.3,1455
+NYC Department of City Planning,126,1,1,0.8,87.3,1455
+NYU Abu Dhabi,3,1,2,33.3,87.4,1455
+Napier AI,2,1,1,50.0,87.4,1455
+Natera,4,1,1,25.0,87.5,1455
+Nationwide,31,1,1,3.2,87.6,1455
+Nazarbayevuniversity1,1,1,1,100.0,87.6,1455
+Nebius,9,1,3,11.1,87.7,1455
+Ness,8,1,1,12.5,87.7,1455
+Netskope,4,1,1,25.0,87.8,1455
+Netsmart,1,1,1,100.0,87.9,1455
+NeuraFlash,6,1,2,16.7,87.9,1455
+New Relic,4,1,1,25.0,88.0,1455
+News Corp Australia,5,1,1,20.0,88.0,1455
+Newsela,1,1,1,100.0,88.1,1455
+Nex,1,1,1,100.0,88.2,1455
+Nexperia,11,1,1,9.1,88.2,1455
+Nexthire,8,1,1,12.5,88.3,1455
+Nike,50,1,2,2.0,88.3,1455
+Nordcloud,1,1,1,100.0,88.4,1455
+Northwest Bank,34,1,2,2.9,88.5,1455
+Nubank,2,1,2,50.0,88.5,1455
+Nutanix,10,1,3,10.0,88.6,1455
+Octus,1,1,1,100.0,88.6,1455
+Okta,11,1,3,9.1,88.7,1455
+OneMagnify,3,1,1,33.3,88.8,1455
+OneMarketData,1,1,1,100.0,88.8,1455
+Onni Group,13,1,4,7.7,88.9,1455
+Onoshealth,2,1,1,50.0,88.9,1455
+Ontic,1,1,1,100.0,89.0,1455
+OpenGov,3,1,1,33.3,89.1,1455
+Oscar Health,12,1,2,8.3,89.1,1455
+Oshkosh Corporation,15,1,1,6.7,89.2,1455
+P&G Careers,23,1,1,4.3,89.2,1455
+PHINIA,4,1,1,25.0,89.3,1455
+PHMG Careers,1,1,1,100.0,89.4,1455
+PMAT,1,1,1,100.0,89.4,1455
+PNC Financial Services,184,1,3,0.5,89.5,1455
+Pairedrecruiting,5,1,4,20.0,89.5,1455
+Parallelz,2,1,2,50.0,89.6,1455
+Parsons,37,1,1,2.7,89.7,1455
+Patsnap,2,1,2,50.0,89.7,1455
+Penn State University,37,1,1,2.7,89.8,1455
+Penske Truck Leasing/Transportation Solutions,87,1,1,1.1,89.8,1455
+Pharo Management,1,1,1,100.0,89.9,1455
+Philips,48,1,2,2.1,90.0,1455
+Philips Lighting,18,1,3,5.6,90.0,1455
+Physicalintelligence,1,1,1,100.0,90.1,1455
+Pinterest,7,1,5,14.3,90.1,1455
+PlayStation Global,19,1,4,5.3,90.2,1455
+Plymouth Rock Assurance,3,1,1,33.3,90.3,1455
+Polymarket,5,1,1,20.0,90.3,1455
+Popmenu,3,1,1,33.3,90.4,1455
+Premera Blue Cross,5,1,2,20.0,90.4,1455
+Private Health Management,1,1,1,100.0,90.5,1455
+Privia Health,3,1,1,33.3,90.6,1455
+PrizePicks,2,1,1,50.0,90.6,1455
+Proarch 3,3,1,1,33.3,90.7,1455
+Prodigal,1,1,1,100.0,90.7,1455
+Professional Service Industries (PSI),16,1,1,6.3,90.8,1455
+Profluent,2,1,1,50.0,90.9,1455
+Progress Software,2,1,1,50.0,90.9,1455
+Progressive Leasing,3,1,1,33.3,91.0,1455
+Prologis,4,1,1,25.0,91.0,1455
+PropertyRadar.com,1,1,1,100.0,91.1,1455
+Provectus,1,1,1,100.0,91.2,1455
+Pyramid Systems,1,1,1,100.0,91.2,1455
+Pyrovio,1,1,1,100.0,91.3,1455
+Q4,1,1,1,100.0,91.3,1455
+QIMA,10,1,1,10.0,91.4,1455
+Qualys,1,1,1,100.0,91.5,1455
+Quantiphi,5,1,1,20.0,91.5,1455
+RAND,1,1,1,100.0,91.6,1455
+RD Station,2,1,1,50.0,91.6,1455
+REMOTESTAR,2,1,1,50.0,91.7,1455
+RESPEC,1,1,1,100.0,91.8,1455
+RGE (Royal Golden Eagle),22,1,1,4.5,91.8,1455
+RTX,198,1,1,0.5,91.9,1455
+Raintree Systems,1,1,1,100.0,91.9,1455
+Red Hat,14,1,4,7.1,92.0,1455
+Reddit,4,1,1,25.0,92.1,1455
+Referrals Only,8,1,1,12.5,92.1,1455
+Remitly,5,1,1,20.0,92.2,1455
+Render,2,1,1,50.0,92.2,1455
+RepRisk,1,1,1,100.0,92.3,1455
+Resourceful Talent Group,1,1,1,100.0,92.4,1455
+Resultant,2,1,1,50.0,92.4,1455
+Revance,4,1,1,25.0,92.5,1455
+Riot Games,7,1,1,14.3,92.5,1455
+Ripple,4,1,1,25.0,92.6,1455
+Riyadh Air,2,1,1,50.0,92.7,1455
+Roche,57,1,3,1.8,92.7,1455
+SEA LIFE Trust,6,1,1,16.7,92.8,1455
+SGI,3,1,1,33.3,92.8,1455
+SGS,102,1,1,1.0,92.9,1455
+SPARETECH,3,1,1,33.3,93.0,1455
+STRIDE BANK NA,3,1,1,33.3,93.0,1455
+Samsara,4,1,2,25.0,93.1,1455
+Satori Analytics 1,1,1,1,100.0,93.1,1455
+Schonfeld,2,1,2,50.0,93.2,1455
+Seaboard,14,1,1,7.1,93.3,1455
+Seaboard Foods,3,1,1,33.3,93.3,1455
+SecurityScorecard,2,1,1,50.0,93.4,1455
+Sentry,4,1,1,25.0,93.4,1455
+Serv Recruitment Agency,4,1,1,25.0,93.5,1455
+ServiceTitan,7,1,2,14.3,93.6,1455
+Seven Senders,1,1,1,100.0,93.6,1455
+Sevenai,1,1,1,100.0,93.7,1455
+Shipium,1,1,1,100.0,93.7,1455
+Siemens Healthineers,35,1,3,2.9,93.8,1455
+Signet Jewelers,3,1,1,33.3,93.9,1455
+Siigo,1,1,1,100.0,93.9,1455
+Skild AI,1,1,1,100.0,94.0,1455
+Skygig,1,1,1,100.0,94.0,1455
+SolutionHealth,20,1,1,5.0,94.1,1455
+Solventum,17,1,1,5.9,94.2,1455
+Sophos,5,1,3,20.0,94.2,1455
+Southgeeks,1,1,1,100.0,94.3,1455
+Sprig,1,1,1,100.0,94.3,1455
+Spring Health,1,1,1,100.0,94.4,1455
+Staples,91,1,1,1.1,94.5,1455
+Strukton Systems,4,1,1,25.0,94.5,1455
+Studyportals,1,1,1,100.0,94.6,1455
+Sun Life Financial,14,1,2,7.1,94.6,1455
+Sundt,18,1,1,5.6,94.7,1455
+Sunlighten,1,1,1,100.0,94.8,1455
+SurveyMonkey,1,1,1,100.0,94.8,1455
+Sutter Health,129,1,1,0.8,94.9,1455
+Sweetrush,1,1,1,100.0,94.9,1455
+Syngenta,34,1,1,2.9,95.0,1455
+T. Rowe Price,7,1,1,14.3,95.1,1455
+TIAA,12,1,1,8.3,95.1,1455
+Takeda,70,1,2,1.4,95.2,1455
+Talent,1,1,1,100.0,95.2,1455
+Tangent,1,1,1,100.0,95.3,1455
+Tatari,6,1,3,16.7,95.4,1455
+Tawantech,6,1,1,16.7,95.4,1455
+Teach For All,1,1,1,100.0,95.5,1455
+Tellent,1,1,1,100.0,95.6,1455
+Telnyx,2,1,1,50.0,95.6,1455
+Texas A&M University,13,1,1,7.7,95.7,1455
+Thales,94,1,2,1.1,95.7,1455
+The Allen Institute for Artificial Intelligence,1,1,1,100.0,95.8,1455
+The Francis Crick Institute,1,1,1,100.0,95.9,1455
+The Fusion Group,3,1,1,33.3,95.9,1455
+The New York Times,5,1,2,20.0,96.0,1455
+Tidal Basin Group,2,1,1,50.0,96.0,1455
+Tieto,1,1,1,100.0,96.1,1455
+Together AI,1,1,1,100.0,96.2,1455
+Togetherwork,2,1,2,50.0,96.2,1455
+Tower Research Capital,2,1,1,50.0,96.3,1455
+Trace3,3,1,1,33.3,96.3,1455
+TransPerfect,7,1,1,14.3,96.4,1455
+Travelers,17,1,3,5.9,96.5,1455
+Tripadvisor,6,1,3,16.7,96.5,1455
+Turner & Townsend,122,1,3,0.8,96.6,1455
+Turnitin,13,1,3,7.7,96.6,1455
+Two95 International Inc 3,6,1,1,16.7,96.7,1455
+UL Solutions,20,1,1,5.0,96.8,1455
+USA01 - USA Automotive,57,1,1,1.8,96.8,1455
+USANA,1,1,1,100.0,96.9,1455
+Uber Freight,4,1,1,25.0,96.9,1455
+Ubisoft,11,1,2,9.1,97.0,1455
+UiPath,3,1,1,33.3,97.1,1455
+Unanet,1,1,1,100.0,97.1,1455
+Unilever,31,1,1,3.2,97.2,1455
+Unit4,2,1,1,50.0,97.2,1455
+United Therapeutics,3,1,1,33.3,97.3,1455
+University of Birmingham,17,1,1,5.9,97.4,1455
+University of Nevada Reno,7,1,1,14.3,97.4,1455
+University of New Hampshire,12,1,1,8.3,97.5,1455
+University of Queensland,9,1,1,11.1,97.5,1455
+Unum Group,3,1,1,33.3,97.6,1455
+Urban Outfitters,10,1,2,10.0,97.7,1455
+VIMO INC,2,1,1,50.0,97.7,1455
+Valsight,1,1,1,100.0,97.8,1455
+Valsoft Corp,6,1,2,16.7,97.8,1455
+Vans,42,1,1,2.4,97.9,1455
+Velera,6,1,1,16.7,98.0,1455
+Veriff,2,1,1,50.0,98.0,1455
+Vertex Pharmaceuticals,11,1,1,9.1,98.1,1455
+Vertiv,44,1,1,2.3,98.1,1455
+Vizient,13,1,1,7.7,98.2,1455
+Vopak,11,1,1,9.1,98.3,1455
+Vortexa,1,1,1,100.0,98.3,1455
+Voya Financial,2,1,2,50.0,98.4,1455
+WGU,11,1,1,9.1,98.4,1455
+Warner Music Group,5,1,1,20.0,98.5,1455
+Wati Dot I O,2,1,1,50.0,98.6,1455
+Waymo,4,1,1,25.0,98.6,1455
+Wayve,4,1,1,25.0,98.7,1455
+Wellcome Sanger Institute,2,1,1,50.0,98.7,1455
+Welocalize,9,1,1,11.1,98.8,1455
+Western Digital,8,1,1,12.5,98.9,1455
+Westpac,14,1,1,7.1,98.9,1455
+Wheels,2,1,1,50.0,99.0,1455
+Windborne Systems,6,1,1,16.7,99.0,1455
+World Kinect Corporation,9,1,1,11.1,99.1,1455
+Xaira Therapeutics,1,1,1,100.0,99.2,1455
+Xora Innovation,1,1,1,100.0,99.2,1455
+Xtremax Pte Ltd,1,1,1,100.0,99.3,1455
+Yum Restaurant Services Group,4,1,1,25.0,99.3,1455
+Zendesk,2,1,1,50.0,99.4,1455
+Zensar Technologies,27,1,4,3.7,99.5,1455
+Zifo,1,1,1,100.0,99.5,1455
+Zopa,1,1,1,100.0,99.6,1455
+Zscaler,13,1,1,7.7,99.6,1455
+Zynga,2,1,1,50.0,99.7,1455
+dunnhumby,2,1,1,50.0,99.8,1455
+flutter-uk-ireland,6,1,1,16.7,99.8,1455
+iHerb,4,1,1,25.0,99.9,1455
+indie,1,1,1,100.0,99.9,1455
+phData,1,1,1,100.0,100.0,1455
+1021 Creative,1,0,1,0.0,100.0,1455
+2020 Companies,176,0,1,0.0,100.0,1455
+3M,30,0,1,0.0,100.0,1455
+3Play Media,2,0,1,0.0,100.0,1455
+4flow,4,0,1,0.0,100.0,1455
+A11,2,0,1,0.0,100.0,1455
+ACI Worldwide,1,0,1,0.0,100.0,1455
+ADT,66,0,3,0.0,100.0,1455
+AJ Bell,4,0,1,0.0,100.0,1455
+AKQA,7,0,1,0.0,100.0,1455
+APA Group,1,0,1,0.0,100.0,1455
+APEX Analytix,1,0,1,0.0,100.0,1455
+AT&T,60,0,1,0.0,100.0,1455
+Acceleration Partners,2,0,1,0.0,100.0,1455
+Accurx,1,0,1,0.0,100.0,1455
+Acrisure,12,0,3,0.0,100.0,1455
+Addi,1,0,1,0.0,100.0,1455
+Adventist HealthCare,23,0,1,0.0,100.0,1455
+Advocate Aurora Health,267,0,1,0.0,100.0,1455
+Affiniuscapital,2,0,1,0.0,100.0,1455
+Afresh,1,0,1,0.0,100.0,1455
+Agiloft,1,0,1,0.0,100.0,1455
+Air Liquide,41,0,2,0.0,100.0,1455
+Airs Medical Inc,11,0,2,0.0,100.0,1455
+Aiven,1,0,1,0.0,100.0,1455
+Alasco,2,0,2,0.0,100.0,1455
+Aleph,6,0,3,0.0,100.0,1455
+AlertMedia,3,0,2,0.0,100.0,1455
+Allspace,2,0,1,0.0,100.0,1455
+Allstate,32,0,2,0.0,100.0,1455
+Altaml,1,0,1,0.0,100.0,1455
+Altana,1,0,1,0.0,100.0,1455
+Alternativepayments,3,0,1,0.0,100.0,1455
+Altium Packaging,32,0,1,0.0,100.0,1455
+Altus Group,2,0,1,0.0,100.0,1455
+Amentum,84,0,1,0.0,100.0,1455
+American Heart Association,5,0,1,0.0,100.0,1455
+American University,10,0,1,0.0,100.0,1455
+Anaconda Copper,1,0,1,0.0,100.0,1455
+Anchanto,3,0,1,0.0,100.0,1455
+Apogee Enterprises,6,0,1,0.0,100.0,1455
+AppDirect,2,0,1,0.0,100.0,1455
+Appier,1,0,1,0.0,100.0,1455
+Applaudo,4,0,1,0.0,100.0,1455
+Appspace,2,0,1,0.0,100.0,1455
+April Housing,1,0,1,0.0,100.0,1455
+Arc Institute,2,0,1,0.0,100.0,1455
+Arizona State University,17,0,1,0.0,100.0,1455
+Array,1,0,1,0.0,100.0,1455
+Artera 2,2,0,2,0.0,100.0,1455
+Ascent Bulgaria,1,0,1,0.0,100.0,1455
+Aspen Dental,59,0,2,0.0,100.0,1455
+Aspire Technology,1,0,1,0.0,100.0,1455
+Assent,1,0,1,0.0,100.0,1455
+Assort Health,3,0,1,0.0,100.0,1455
+Asurion,23,0,1,0.0,100.0,1455
+Athens Services,7,0,1,0.0,100.0,1455
+Atlan,1,0,1,0.0,100.0,1455
+AustralianSuper,2,0,1,0.0,100.0,1455
+Automattic Careers,1,0,1,0.0,100.0,1455
+Avante,1,0,1,0.0,100.0,1455
+Aventia,1,0,1,0.0,100.0,1455
+Axon,37,0,17,0.0,100.0,1455
+Ayvens,15,0,1,0.0,100.0,1455
+B12,1,0,1,0.0,100.0,1455
+BCI,1,0,1,0.0,100.0,1455
+BILL,4,0,2,0.0,100.0,1455
+BNY Mellon,33,0,4,0.0,100.0,1455
+BNZ,7,0,2,0.0,100.0,1455
+BTIG,2,0,2,0.0,100.0,1455
+Babylist,1,0,1,0.0,100.0,1455
+Bank of America India,6,0,2,0.0,100.0,1455
+Bear Robotics,2,0,1,0.0,100.0,1455
+Bestow,2,0,1,0.0,100.0,1455
+Binance,6,0,2,0.0,100.0,1455
+BioMarin Pharmaceutical Inc.,8,0,1,0.0,100.0,1455
+Biomerics LLC,4,0,1,0.0,100.0,1455
+Bisnow,3,0,1,0.0,100.0,1455
+Bits In Glass,1,0,1,0.0,100.0,1455
+Blend,4,0,2,0.0,100.0,1455
+Blenders Eyewear,2,0,1,0.0,100.0,1455
+Blink Health,1,0,1,0.0,100.0,1455
+Bloom & Wild Group jobs,1,0,1,0.0,100.0,1455
+Blue Cross and Blue Shield of Nebraska,4,0,1,0.0,100.0,1455
+Blue Shield of California,11,0,1,0.0,100.0,1455
+BlueOptima,4,0,3,0.0,100.0,1455
+Bluecatnetworks,6,0,2,0.0,100.0,1455
+Boeing,154,0,5,0.0,100.0,1455
+Boldr 1,16,0,3,0.0,100.0,1455
+Boll & Branch,1,0,1,0.0,100.0,1455
+Box,6,0,1,0.0,100.0,1455
+Bradfordexchange,1,0,1,0.0,100.0,1455
+Brex,8,0,1,0.0,100.0,1455
+BridgeFund,1,0,1,0.0,100.0,1455
+Broadcom,10,0,2,0.0,100.0,1455
+Brown Brothers Harriman,5,0,2,0.0,100.0,1455
+Brown and Caldwell,7,0,1,0.0,100.0,1455
+Brunswick Group,2,0,1,0.0,100.0,1455
+BuildOps,6,0,1,0.0,100.0,1455
+Bullseye Strategy,1,0,1,0.0,100.0,1455
+BuzzClan,1,0,1,0.0,100.0,1455
+C3 AI,5,0,5,0.0,100.0,1455
+CAE,8,0,1,0.0,100.0,1455
+CDFH,14,0,1,0.0,100.0,1455
+CDK Global,5,0,1,0.0,100.0,1455
+CEE,1,0,1,0.0,100.0,1455
+CF2i,2,0,1,0.0,100.0,1455
+CHANEL,39,0,1,0.0,100.0,1455
+CNA Financial,7,0,2,0.0,100.0,1455
+CRC Insurance Services,8,0,1,0.0,100.0,1455
+CSC,16,0,1,0.0,100.0,1455
+Cambium Learning Group,2,0,1,0.0,100.0,1455
+Campminder,2,0,1,0.0,100.0,1455
+CaptivateIQ,1,0,1,0.0,100.0,1455
+Cardinal Health,83,0,1,0.0,100.0,1455
+CareScout,1,0,1,0.0,100.0,1455
+Careers at KKR,9,0,1,0.0,100.0,1455
+Carter Lumber,17,0,1,0.0,100.0,1455
+Catalate,1,0,1,0.0,100.0,1455
+Celonis,9,0,5,0.0,100.0,1455
+Cengage Learning,6,0,1,0.0,100.0,1455
+Centific,3,0,1,0.0,100.0,1455
+Cerebral Palsy Alliance,5,0,1,0.0,100.0,1455
+Charles & Keith,3,0,1,0.0,100.0,1455
+Cherokee Nation Red Wing,15,0,1,0.0,100.0,1455
+Cherry,3,0,1,0.0,100.0,1455
+Chime,3,0,1,0.0,100.0,1455
+Cin7,1,0,1,0.0,100.0,1455
+Civis Analytics,1,0,1,0.0,100.0,1455
+Clarios,11,0,1,0.0,100.0,1455
+Claylabs,2,0,1,0.0,100.0,1455
+Clearstory,3,0,2,0.0,100.0,1455
+Cleerly,6,0,2,0.0,100.0,1455
+Clio,6,0,2,0.0,100.0,1455
+Cloudflare,12,0,5,0.0,100.0,1455
+Co-op Food,96,0,1,0.0,100.0,1455
+CoStar Group,11,0,2,0.0,100.0,1455
+Coca-Cola,17,0,1,0.0,100.0,1455
+CodePath,2,0,1,0.0,100.0,1455
+Comcast,59,0,1,0.0,100.0,1455
+CommandLink,1,0,1,0.0,100.0,1455
+CompanyCam,1,0,1,0.0,100.0,1455
+Compass,14,0,1,0.0,100.0,1455
+Compassus,37,0,2,0.0,100.0,1455
+Computershare,5,0,1,0.0,100.0,1455
+Construction Resources,3,0,1,0.0,100.0,1455
+Constructor TECH,2,0,1,0.0,100.0,1455
+Convergentresearch,1,0,1,0.0,100.0,1455
+Convr,1,0,1,0.0,100.0,1455
+Cornspring,1,0,1,0.0,100.0,1455
+Cozen O'Connor,5,0,1,0.0,100.0,1455
+Craftdocs,3,0,3,0.0,100.0,1455
+Creative (Motion Design),1,0,1,0.0,100.0,1455
+Creatoriq,4,0,1,0.0,100.0,1455
+Credibly,1,0,1,0.0,100.0,1455
+Crewbloom,2,0,1,0.0,100.0,1455
+Crosslaketech,1,0,1,0.0,100.0,1455
+Crossmedia Inc,4,0,1,0.0,100.0,1455
+Crowe,2,0,1,0.0,100.0,1455
+Cscgeneration 2,9,0,1,0.0,100.0,1455
+Culina Group,18,0,1,0.0,100.0,1455
+Curology,1,0,1,0.0,100.0,1455
+Cyara,2,0,1,0.0,100.0,1455
+D Fendsolutions,1,0,1,0.0,100.0,1455
+Damen,4,0,1,0.0,100.0,1455
+DataDome,2,0,1,0.0,100.0,1455
+Datacom1,13,0,3,0.0,100.0,1455
+Dataiku,4,0,3,0.0,100.0,1455
+Dataline nv,7,0,1,0.0,100.0,1455
+Dataminr,2,0,1,0.0,100.0,1455
+Datavant,5,0,1,0.0,100.0,1455
+Datawords Japan,3,0,1,0.0,100.0,1455
+Dechert,1,0,1,0.0,100.0,1455
+Dedalus CandG,3,0,1,0.0,100.0,1455
+Definity,4,0,1,0.0,100.0,1455
+Delmar International Inc,3,0,1,0.0,100.0,1455
+Deloitte Österreich,1,0,1,0.0,100.0,1455
+Department of Computer Science HKBU,5,0,1,0.0,100.0,1455
+Depository Trust Company,13,0,1,0.0,100.0,1455
+Despegar,7,0,2,0.0,100.0,1455
+Deutsche Telekom IT Solutions HU,9,0,1,0.0,100.0,1455
+Dexis Consulting Group,1,0,1,0.0,100.0,1455
+Dialpad,2,0,2,0.0,100.0,1455
+Diebold Nixdorf,8,0,1,0.0,100.0,1455
+Diligent Corporation,4,0,1,0.0,100.0,1455
+Discovery,22,0,1,0.0,100.0,1455
+Dnigov,9,0,1,0.0,100.0,1455
+Docker,1,0,1,0.0,100.0,1455
+Domino Data Lab,1,0,1,0.0,100.0,1455
+DoorDash USA,23,0,3,0.0,100.0,1455
+Downer,40,0,1,0.0,100.0,1455
+DrFirst.com,1,0,1,0.0,100.0,1455
+DraftKings,11,0,1,0.0,100.0,1455
+Dura Vermeer,8,0,1,0.0,100.0,1455
+Dust,1,0,1,0.0,100.0,1455
+EPIC Brokers,6,0,1,0.0,100.0,1455
+Easygo Gaming,2,0,1,0.0,100.0,1455
+Ecovadis,1,0,1,0.0,100.0,1455
+Edwards Lifesciences,18,0,2,0.0,100.0,1455
+Egis,44,0,1,0.0,100.0,1455
+Elation Health,1,0,1,0.0,100.0,1455
+Element Fleet Management,4,0,1,0.0,100.0,1455
+Elephas,1,0,1,0.0,100.0,1455
+ElevenLabs,5,0,1,0.0,100.0,1455
+Emory University,19,0,1,0.0,100.0,1455
+Endava,12,0,1,0.0,100.0,1455
+Engine,2,0,1,0.0,100.0,1455
+Ensemble Health Partners,21,0,5,0.0,100.0,1455
+Ensodata,3,0,1,0.0,100.0,1455
+Entain,17,0,1,0.0,100.0,1455
+Epiktet,19,0,1,0.0,100.0,1455
+Epredia,1,0,1,0.0,100.0,1455
+"Escalon Services, LLC.",1,0,1,0.0,100.0,1455
+Ethena,1,0,1,0.0,100.0,1455
+Ethos Life,1,0,1,0.0,100.0,1455
+Euronext,3,0,1,0.0,100.0,1455
+EvenUp,2,0,1,0.0,100.0,1455
+Ever.Ag,1,0,1,0.0,100.0,1455
+EverQuote,2,0,1,0.0,100.0,1455
+Exiger,1,0,1,0.0,100.0,1455
+Explore Learning,7,0,1,0.0,100.0,1455
+Extendicare,27,0,1,0.0,100.0,1455
+F5,18,0,1,0.0,100.0,1455
+FIFA,1,0,1,0.0,100.0,1455
+FOX Careers,2,0,1,0.0,100.0,1455
+FWD Group,5,0,1,0.0,100.0,1455
+Facetwealth,2,0,2,0.0,100.0,1455
+Faire,2,0,1,0.0,100.0,1455
+Famous Supply,6,0,1,0.0,100.0,1455
+Fanatics,3,0,1,0.0,100.0,1455
+Faropoint,1,0,1,0.0,100.0,1455
+FeverUp,22,0,2,0.0,100.0,1455
+Fi,1,0,1,0.0,100.0,1455
+Fictiv,2,0,1,0.0,100.0,1455
+Fidelity,45,0,2,0.0,100.0,1455
+Fieldnation,3,0,1,0.0,100.0,1455
+Figfinancial,1,0,1,0.0,100.0,1455
+Financial Conduct Authority (FCA),3,0,1,0.0,100.0,1455
+Fingerprint,1,0,1,0.0,100.0,1455
+First American,19,0,1,0.0,100.0,1455
+Five9,9,0,1,0.0,100.0,1455
+Fivetran,3,0,3,0.0,100.0,1455
+Fleetio,1,0,1,0.0,100.0,1455
+Flipp,1,0,1,0.0,100.0,1455
+Flora Food Group,7,0,1,0.0,100.0,1455
+FourKites,3,0,1,0.0,100.0,1455
+Fox Broadcasting,21,0,1,0.0,100.0,1455
+Freddie Mac,9,0,1,0.0,100.0,1455
+Freshworks CRM,10,0,1,0.0,100.0,1455
+Frontcareers,1,0,1,0.0,100.0,1455
+Frontify,3,0,2,0.0,100.0,1455
+Fugro,5,0,1,0.0,100.0,1455
+Full Steam,3,0,1,0.0,100.0,1455
+Fullscript,3,0,1,0.0,100.0,1455
+Fundraise Up,9,0,7,0.0,100.0,1455
+Futureof Life,1,0,1,0.0,100.0,1455
+GE Aerospace,36,0,1,0.0,100.0,1455
+GM Financial,6,0,1,0.0,100.0,1455
+GTY Technology Holdings,7,0,4,0.0,100.0,1455
+GWI,2,0,1,0.0,100.0,1455
+Gamechanger,2,0,2,0.0,100.0,1455
+Garner Health,2,0,1,0.0,100.0,1455
+Gecko Robotics,1,0,1,0.0,100.0,1455
+Generac Holdings,25,0,1,0.0,100.0,1455
+Genesis,3,0,1,0.0,100.0,1455
+Genius Sports,6,0,1,0.0,100.0,1455
+Genworth Financial,1,0,1,0.0,100.0,1455
+Getmaple,3,0,1,0.0,100.0,1455
+Glean,3,0,2,0.0,100.0,1455
+Go Auto,25,0,1,0.0,100.0,1455
+Golftec1,1,0,1,0.0,100.0,1455
+Gong.io,5,0,1,0.0,100.0,1455
+GoodShip,2,0,2,0.0,100.0,1455
+Goodlord,3,0,1,0.0,100.0,1455
+Gorgias,3,0,3,0.0,100.0,1455
+Grafana Labs,1,0,1,0.0,100.0,1455
+Grailbio,1,0,1,0.0,100.0,1455
+Greystar,128,0,1,0.0,100.0,1455
+Guidewire Software,1,0,1,0.0,100.0,1455
+HITRUST Services LLC,2,0,1,0.0,100.0,1455
+HackerOne,1,0,1,0.0,100.0,1455
+Hadley Designs,4,0,1,0.0,100.0,1455
+HarbourVest Partners,1,0,1,0.0,100.0,1455
+Harnham,1,0,1,0.0,100.0,1455
+Harvey,11,0,5,0.0,100.0,1455
+Havas,14,0,2,0.0,100.0,1455
+Health Link,1,0,1,0.0,100.0,1455
+Healthy Back Institute,1,0,1,0.0,100.0,1455
+Hello Heart,2,0,1,0.0,100.0,1455
+Hide and Seek Recovery,6,0,1,0.0,100.0,1455
+Hillwood,3,0,2,0.0,100.0,1455
+Hirehawk,10,0,1,0.0,100.0,1455
+Hitachi Energy,61,0,1,0.0,100.0,1455
+Homebase,1,0,1,0.0,100.0,1455
+Homebound,1,0,1,0.0,100.0,1455
+Homey,1,0,1,0.0,100.0,1455
+HopSkipDrive,2,0,2,0.0,100.0,1455
+Horizon Credit Union,2,0,1,0.0,100.0,1455
+Hubstaff,1,0,1,0.0,100.0,1455
+Hudl,1,0,1,0.0,100.0,1455
+HugeInc,1,0,1,0.0,100.0,1455
+Hunt St,10,0,1,0.0,100.0,1455
+Huzzle,11,0,3,0.0,100.0,1455
+IE School of Human Sciences and Technology,3,0,1,0.0,100.0,1455
+ISC2,1,0,1,0.0,100.0,1455
+ISHIR,1,0,1,0.0,100.0,1455
+ISS | Institutional Shareholder Services,5,0,1,0.0,100.0,1455
+Idea Peddler,4,0,1,0.0,100.0,1455
+Impinj,1,0,1,0.0,100.0,1455
+Infinitive,2,0,1,0.0,100.0,1455
+Infoblox,6,0,3,0.0,100.0,1455
+Infopro Learning,2,0,1,0.0,100.0,1455
+Inizio Evoke,1,0,1,0.0,100.0,1455
+Inovalon,6,0,1,0.0,100.0,1455
+Insify,3,0,1,0.0,100.0,1455
+Inspira Health Network,41,0,1,0.0,100.0,1455
+Inspire Brands,7,0,1,0.0,100.0,1455
+Intact Financial,19,0,2,0.0,100.0,1455
+Integrant,1,0,1,0.0,100.0,1455
+InterPayments,1,0,1,0.0,100.0,1455
+Interdigital Communications,2,0,1,0.0,100.0,1455
+International Monetary Fund,1,0,1,0.0,100.0,1455
+Internet Brands,2,0,1,0.0,100.0,1455
+Intus,1,0,1,0.0,100.0,1455
+Invoca,2,0,1,0.0,100.0,1455
+Jefferies Financial Group,6,0,1,0.0,100.0,1455
+Job Mobz,6,0,1,0.0,100.0,1455
+Julius Baer,1,0,1,0.0,100.0,1455
+Jump,2,0,2,0.0,100.0,1455
+Jumpcloud,10,0,1,0.0,100.0,1455
+Junipersquare,3,0,1,0.0,100.0,1455
+JustAnswer,1,0,1,0.0,100.0,1455
+Justworks,4,0,1,0.0,100.0,1455
+K Health,2,0,2,0.0,100.0,1455
+K2United,1,0,1,0.0,100.0,1455
+KBRA,2,0,1,0.0,100.0,1455
+KMS Technology,6,0,1,0.0,100.0,1455
+KPMG Australia,8,0,1,0.0,100.0,1455
+KPMG Nederland,9,0,3,0.0,100.0,1455
+KRAFTON Americas,5,0,1,0.0,100.0,1455
+Kabam,1,0,1,0.0,100.0,1455
+Kalepa,1,0,1,0.0,100.0,1455
+Kanadevia Inova,32,0,1,0.0,100.0,1455
+Kantox,1,0,1,0.0,100.0,1455
+Kepler Group,1,0,1,0.0,100.0,1455
+Kin,2,0,1,0.0,100.0,1455
+Koalafi,1,0,1,0.0,100.0,1455
+Konrad,11,0,7,0.0,100.0,1455
+Kovo,1,0,1,0.0,100.0,1455
+LEGO,47,0,1,0.0,100.0,1455
+LGI Healthcare Solutions Santé Inc.,16,0,2,0.0,100.0,1455
+LVT,3,0,1,0.0,100.0,1455
+LabCorp,247,0,1,0.0,100.0,1455
+Labelium,4,0,1,0.0,100.0,1455
+Lago 1,3,0,2,0.0,100.0,1455
+Lancia Consult,1,0,1,0.0,100.0,1455
+Landmark Properties,14,0,1,0.0,100.0,1455
+Language Line,1,0,1,0.0,100.0,1455
+Lattice Semiconductor,1,0,1,0.0,100.0,1455
+Lean Tech,1,0,1,0.0,100.0,1455
+Leantaas,1,0,1,0.0,100.0,1455
+"Legacy Healthcare Services, Inc.",21,0,1,0.0,100.0,1455
+Legion Intelligence,1,0,1,0.0,100.0,1455
+Lendi Group,12,0,3,0.0,100.0,1455
+LendingClub,2,0,1,0.0,100.0,1455
+Lenmar Consulting,1,0,1,0.0,100.0,1455
+Lewisham Council,8,0,1,0.0,100.0,1455
+LexisNexis,17,0,3,0.0,100.0,1455
+Lifemdcareers,2,0,2,0.0,100.0,1455
+Lincoln International,8,0,4,0.0,100.0,1455
+Linda Werner & Associates,1,0,1,0.0,100.0,1455
+Litmos,1,0,1,0.0,100.0,1455
+LiveRamp,2,0,1,0.0,100.0,1455
+LogicGate,1,0,1,0.0,100.0,1455
+Lovevery,1,0,1,0.0,100.0,1455
+Lower,2,0,1,0.0,100.0,1455
+Lucid Dream,1,0,1,0.0,100.0,1455
+Luxasia,7,0,1,0.0,100.0,1455
+Luxurypresence,3,0,1,0.0,100.0,1455
+Lyra Health,28,0,1,0.0,100.0,1455
+MACU,13,0,1,0.0,100.0,1455
+MFS,2,0,1,0.0,100.0,1455
+MIT Group Inc,1,0,1,0.0,100.0,1455
+MOIA,5,0,1,0.0,100.0,1455
+MRI Software,16,0,1,0.0,100.0,1455
+Majesco Software and Solutions India Private Limited,1,0,1,0.0,100.0,1455
+Major League Soccer,2,0,1,0.0,100.0,1455
+Man Group,2,0,1,0.0,100.0,1455
+Mark Anthony Group Inc.,5,0,1,0.0,100.0,1455
+Mark Spain Real Estate,6,0,3,0.0,100.0,1455
+Mars Wrigley,41,0,3,0.0,100.0,1455
+Masterborn 2,2,0,1,0.0,100.0,1455
+Material,1,0,1,0.0,100.0,1455
+Maxor,4,0,1,0.0,100.0,1455
+McDermott Will & Emery,3,0,1,0.0,100.0,1455
+Meadowmemorials,2,0,1,0.0,100.0,1455
+Mechanics Bank,15,0,1,0.0,100.0,1455
+MetroStar,5,0,1,0.0,100.0,1455
+Microchip Technology,25,0,1,0.0,100.0,1455
+MillerKnoll,13,0,1,0.0,100.0,1455
+Mindtickle,1,0,1,0.0,100.0,1455
+Miro,1,0,1,0.0,100.0,1455
+Mixpanel,2,0,1,0.0,100.0,1455
+Monogram Health,7,0,2,0.0,100.0,1455
+Monotype,2,0,1,0.0,100.0,1455
+Mozilla,3,0,1,0.0,100.0,1455
+Muck Rack,3,0,1,0.0,100.0,1455
+Muon Space,2,0,1,0.0,100.0,1455
+NMRK-Appraisal-Valuation,14,0,1,0.0,100.0,1455
+Na Ali'i,8,0,1,0.0,100.0,1455
+Nasdaq,8,0,1,0.0,100.0,1455
+NatWest Group,25,0,1,0.0,100.0,1455
+Naughty Dog,4,0,1,0.0,100.0,1455
+Navigant,42,0,1,0.0,100.0,1455
+Nectar Social,1,0,1,0.0,100.0,1455
+Neighborly Brands,4,0,1,0.0,100.0,1455
+NetDocuments,3,0,2,0.0,100.0,1455
+Neuberger Berman,6,0,2,0.0,100.0,1455
+NextEnergy BV,2,0,2,0.0,100.0,1455
+NextGen Healthcare Information Systems,4,0,1,0.0,100.0,1455
+Nextiva,2,0,2,0.0,100.0,1455
+Nium,3,0,1,0.0,100.0,1455
+Nogood,1,0,1,0.0,100.0,1455
+Nordstrom,172,0,1,0.0,100.0,1455
+Northgate Information Solutions,9,0,1,0.0,100.0,1455
+Novibet,5,0,1,0.0,100.0,1455
+Numeric,2,0,1,0.0,100.0,1455
+Nvent,27,0,2,0.0,100.0,1455
+OCLC,2,0,2,0.0,100.0,1455
+OLIVER Agency,3,0,1,0.0,100.0,1455
+OLIVER Agency - APAC,2,0,1,0.0,100.0,1455
+OLIVER Agency - North America,2,0,2,0.0,100.0,1455
+Obsidian Security,1,0,1,0.0,100.0,1455
+Occidental Petroleum,1,0,1,0.0,100.0,1455
+Oceansxyz,3,0,1,0.0,100.0,1455
+Ochsner Health System,78,0,1,0.0,100.0,1455
+OfferUp,2,0,2,0.0,100.0,1455
+Ogilvy,4,0,1,0.0,100.0,1455
+Ogilvy Health US,1,0,1,0.0,100.0,1455
+Omegahires,4,0,1,0.0,100.0,1455
+Onceuponafarm,1,0,1,0.0,100.0,1455
+Onlogic Inc,1,0,1,0.0,100.0,1455
+Ontario Teachers' Pension Plan,1,0,1,0.0,100.0,1455
+Ooma,1,0,1,0.0,100.0,1455
+Oscilar,1,0,1,0.0,100.0,1455
+Otter,2,0,1,0.0,100.0,1455
+Otter.ai,1,0,1,0.0,100.0,1455
+Oyster,2,0,2,0.0,100.0,1455
+PEXA Group,2,0,1,0.0,100.0,1455
+PHP4 Manila - W City Center,12,0,1,0.0,100.0,1455
+PIMCO,4,0,1,0.0,100.0,1455
+Pactiv,26,0,1,0.0,100.0,1455
+Pagaya Israel,1,0,1,0.0,100.0,1455
+Pager Health,1,0,1,0.0,100.0,1455
+Paidy Inc/株式会社Paidy,1,0,1,0.0,100.0,1455
+Palmetto Clean Technology,9,0,1,0.0,100.0,1455
+PandaDoc,2,0,1,0.0,100.0,1455
+Parkade,6,0,3,0.0,100.0,1455
+Parloa,1,0,1,0.0,100.0,1455
+Partner One Capital,6,0,1,0.0,100.0,1455
+PayPay Card,1,0,1,0.0,100.0,1455
+Pearltalent,6,0,1,0.0,100.0,1455
+Peek,1,0,1,0.0,100.0,1455
+Peoplegrove,1,0,1,0.0,100.0,1455
+Perficient,3,0,2,0.0,100.0,1455
+Perryhomes,5,0,1,0.0,100.0,1455
+"Personalis, Inc",1,0,1,0.0,100.0,1455
+Phoenix Home Care And Hospice,121,0,3,0.0,100.0,1455
+Pilot.com,10,0,5,0.0,100.0,1455
+Pinsent Masons,3,0,1,0.0,100.0,1455
+Pitt Community College,4,0,1,0.0,100.0,1455
+Planet,3,0,1,0.0,100.0,1455
+Planit Solutions,3,0,1,0.0,100.0,1455
+Point72,4,0,1,0.0,100.0,1455
+PolyAI,1,0,1,0.0,100.0,1455
+Pool Corporation,19,0,1,0.0,100.0,1455
+Power Digital,1,0,1,0.0,100.0,1455
+Precisely International Jobs,1,0,1,0.0,100.0,1455
+Prevail,1,0,1,0.0,100.0,1455
+Probst Electric,11,0,1,0.0,100.0,1455
+Proof,2,0,1,0.0,100.0,1455
+Purdue Research Foundation,2,0,1,0.0,100.0,1455
+Q2 Software,1,0,1,0.0,100.0,1455
+Qonto,5,0,2,0.0,100.0,1455
+Qsic,1,0,1,0.0,100.0,1455
+Quarks Tech,1,0,1,0.0,100.0,1455
+QuickNode!,1,0,1,0.0,100.0,1455
+Quince,8,0,2,0.0,100.0,1455
+R1 Rcm,12,0,1,0.0,100.0,1455
+REPA,2,0,1,0.0,100.0,1455
+Radar,2,0,1,0.0,100.0,1455
+Ramp,3,0,1,0.0,100.0,1455
+Raytheon|Websense,4,0,1,0.0,100.0,1455
+Razorpay Software Private Limited,3,0,1,0.0,100.0,1455
+Realtor.com Careers,7,0,4,0.0,100.0,1455
+Red Cell Partners,2,0,1,0.0,100.0,1455
+Red Nucleus,1,0,1,0.0,100.0,1455
+Red Ventures,3,0,1,0.0,100.0,1455
+Redcare Pharmacy,71,0,4,0.0,100.0,1455
+Reddogmedia,1,0,1,0.0,100.0,1455
+Reflection AI,6,0,1,0.0,100.0,1455
+Regeneron Pharmaceuticals,103,0,1,0.0,100.0,1455
+Relativity,2,0,1,0.0,100.0,1455
+Remote - Referral Board,3,0,2,0.0,100.0,1455
+Remote Va,24,0,2,0.0,100.0,1455
+Renault,5,0,1,0.0,100.0,1455
+Replit,4,0,4,0.0,100.0,1455
+Resident,1,0,1,0.0,100.0,1455
+Restaurant Brands International,11,0,1,0.0,100.0,1455
+Revalize,1,0,1,0.0,100.0,1455
+Rewst,1,0,1,0.0,100.0,1455
+Rho,2,0,1,0.0,100.0,1455
+Rice University,6,0,1,0.0,100.0,1455
+RingCentral,1,0,1,0.0,100.0,1455
+Rituals,22,0,1,0.0,100.0,1455
+Riverside Research Institute,8,0,1,0.0,100.0,1455
+Ro,1,0,1,0.0,100.0,1455
+Roblox,5,0,3,0.0,100.0,1455
+Rocket Software,5,0,1,0.0,100.0,1455
+Rockwell Automation,16,0,1,0.0,100.0,1455
+Ron Turley Associates Inc,1,0,1,0.0,100.0,1455
+Ropes & Gray,2,0,1,0.0,100.0,1455
+Roquette,7,0,1,0.0,100.0,1455
+Rover,1,0,1,0.0,100.0,1455
+Russell Investments,3,0,1,0.0,100.0,1455
+SAS,8,0,1,0.0,100.0,1455
+SOCOTEC,20,0,1,0.0,100.0,1455
+SS&C Technologies,14,0,1,0.0,100.0,1455
+Safeguard Global,5,0,1,0.0,100.0,1455
+Salesape Ai,1,0,1,0.0,100.0,1455
+Salomon,4,0,1,0.0,100.0,1455
+Saltbox,2,0,1,0.0,100.0,1455
+Samsung Electronics,8,0,1,0.0,100.0,1455
+Sand Cherry Associates 1,4,0,1,0.0,100.0,1455
+Saputo,20,0,1,0.0,100.0,1455
+Save the Children International,16,0,1,0.0,100.0,1455
+ScalePad,2,0,2,0.0,100.0,1455
+Scan-Group,14,0,4,0.0,100.0,1455
+Scopely,5,0,1,0.0,100.0,1455
+SeQura,2,0,2,0.0,100.0,1455
+Sellsy,2,0,1,0.0,100.0,1455
+Senseye,1,0,1,0.0,100.0,1455
+ServiceTrade,1,0,1,0.0,100.0,1455
+SharkNinja,3,0,2,0.0,100.0,1455
+Shepherd,3,0,1,0.0,100.0,1455
+Shiftkey,3,0,2,0.0,100.0,1455
+Shinola,2,0,2,0.0,100.0,1455
+Siege Media,3,0,1,0.0,100.0,1455
+Sika,27,0,1,0.0,100.0,1455
+Silver.dev,1,0,1,0.0,100.0,1455
+Sims Global Solutions LLC,2,0,1,0.0,100.0,1455
+Skadden Arps Slate Meagher & Flom,5,0,1,0.0,100.0,1455
+SkyCell,2,0,1,0.0,100.0,1455
+Slice,2,0,1,0.0,100.0,1455
+Smartbuyglasses,2,0,1,0.0,100.0,1455
+Smartphonehoesjes.nl,2,0,1,0.0,100.0,1455
+Snap,7,0,1,0.0,100.0,1455
+Snorkel AI,3,0,1,0.0,100.0,1455
+SoFi,1,0,1,0.0,100.0,1455
+Sociabble,1,0,1,0.0,100.0,1455
+Sodexo,156,0,1,0.0,100.0,1455
+Softwaremind,6,0,2,0.0,100.0,1455
+Solace,3,0,1,0.0,100.0,1455
+Solutions Petal Inc.,2,0,1,0.0,100.0,1455
+Sompo International,4,0,1,0.0,100.0,1455
+Sonatype,2,0,1,0.0,100.0,1455
+Sonida Senior Living,26,0,2,0.0,100.0,1455
+Soros Fund Management,2,0,1,0.0,100.0,1455
+Sovrn,2,0,1,0.0,100.0,1455
+SpaceX,53,0,1,0.0,100.0,1455
+Speechify,43,0,39,0.0,100.0,1455
+"Splash, Inc.",1,0,1,0.0,100.0,1455
+SpotHero,2,0,1,0.0,100.0,1455
+Spotware Systems,4,0,1,0.0,100.0,1455
+Sprinklr,3,0,1,0.0,100.0,1455
+Sprypointservices,2,0,1,0.0,100.0,1455
+SquareTrade,3,0,1,0.0,100.0,1455
+Squarespace,3,0,1,0.0,100.0,1455
+Ssc Hr,2,0,2,0.0,100.0,1455
+St Vincent's Health Australia,6,0,1,0.0,100.0,1455
+Standard Bank,21,0,1,0.0,100.0,1455
+Standtogether,3,0,1,0.0,100.0,1455
+Stanley Black & Decker,35,0,1,0.0,100.0,1455
+Statista,2,0,1,0.0,100.0,1455
+Steer,1,0,1,0.0,100.0,1455
+Stewart Information Services,6,0,1,0.0,100.0,1455
+Stio,1,0,1,0.0,100.0,1455
+StoneX,5,0,1,0.0,100.0,1455
+Stream,1,0,1,0.0,100.0,1455
+Stripe,16,0,2,0.0,100.0,1455
+Strive Health,3,0,1,0.0,100.0,1455
+Suitsupply,3,0,1,0.0,100.0,1455
+Summer,1,0,1,0.0,100.0,1455
+Superannuation and Investments Management Pty,2,0,1,0.0,100.0,1455
+Syddansk Universitet (University Of Southern Denmark),12,0,1,0.0,100.0,1455
+Syndio,1,0,1,0.0,100.0,1455
+Sysco,91,0,1,0.0,100.0,1455
+TAG - The Aspen Group,4,0,1,0.0,100.0,1455
+TBC Bank,12,0,4,0.0,100.0,1455
+TD Synnex,17,0,1,0.0,100.0,1455
+TELUS,14,0,1,0.0,100.0,1455
+THE HELPER BEES INC,2,0,1,0.0,100.0,1455
+TMX Group,5,0,1,0.0,100.0,1455
+Taboola,1,0,1,0.0,100.0,1455
+Tailor,1,0,1,0.0,100.0,1455
+Taktile,1,0,1,0.0,100.0,1455
+Tanium,4,0,1,0.0,100.0,1455
+Taxfix,2,0,1,0.0,100.0,1455
+Team Architects,2,0,1,0.0,100.0,1455
+Tech Holding,4,0,2,0.0,100.0,1455
+Techo-Bloc,32,0,3,0.0,100.0,1455
+Tennr,1,0,1,0.0,100.0,1455
+Tether Operations Limited,8,0,1,0.0,100.0,1455
+Texas A&M International University,7,0,1,0.0,100.0,1455
+The Economist Group,3,0,3,0.0,100.0,1455
+The Guardian Life Insurance Company of America,4,0,1,0.0,100.0,1455
+ThinkHuman,1,0,1,0.0,100.0,1455
+ThinkMarkets,1,0,1,0.0,100.0,1455
+ThoughtSpot,2,0,1,0.0,100.0,1455
+Thriveworks,14,0,1,0.0,100.0,1455
+Timex Group,1,0,1,0.0,100.0,1455
+Tintri,2,0,2,0.0,100.0,1455
+Tinuiti,5,0,1,0.0,100.0,1455
+Too Good To Go,10,0,1,0.0,100.0,1455
+Transcend,1,0,1,0.0,100.0,1455
+Tricentis,7,0,2,0.0,100.0,1455
+Trimble,13,0,2,0.0,100.0,1455
+Trolley,2,0,1,0.0,100.0,1455
+Trustly,3,0,1,0.0,100.0,1455
+Tryalma,1,0,1,0.0,100.0,1455
+Twilio,10,0,1,0.0,100.0,1455
+Twin Health,3,0,1,0.0,100.0,1455
+UKTV,2,0,2,0.0,100.0,1455
+US Venture,18,0,1,0.0,100.0,1455
+USAA,16,0,1,0.0,100.0,1455
+Uline,95,0,1,0.0,100.0,1455
+Unite Us,1,0,1,0.0,100.0,1455
+United Nations Development Programme (UNDP),38,0,2,0.0,100.0,1455
+Unity Technologies,8,0,2,0.0,100.0,1455
+University of Pennsylvania (Penn),22,0,1,0.0,100.0,1455
+University of South Florida,23,0,1,0.0,100.0,1455
+Unlearn,1,0,1,0.0,100.0,1455
+Upside,1,0,1,0.0,100.0,1455
+Upstart,5,0,1,0.0,100.0,1455
+VC3,3,0,2,0.0,100.0,1455
+Valeo,25,0,2,0.0,100.0,1455
+Valley,12,0,4,0.0,100.0,1455
+Valutico 2,3,0,1,0.0,100.0,1455
+Vanta,4,0,1,0.0,100.0,1455
+Vasco,1,0,1,0.0,100.0,1455
+Venture Solar,5,0,2,0.0,100.0,1455
+Vericast,8,0,1,0.0,100.0,1455
+Veriday,1,0,1,0.0,100.0,1455
+Verisk Analytics,10,0,1,0.0,100.0,1455
+Verisure Securitas Direct,20,0,1,0.0,100.0,1455
+Verkada,4,0,1,0.0,100.0,1455
+Vertex Education,2,0,1,0.0,100.0,1455
+Veson Nautical,5,0,1,0.0,100.0,1455
+Victoria's Secret Fashion Show,488,0,1,0.0,100.0,1455
+Virtuhire,5,0,1,0.0,100.0,1455
+Voices,2,0,2,0.0,100.0,1455
+W.R. Berkley,10,0,2,0.0,100.0,1455
+WEX,6,0,1,0.0,100.0,1455
+Waystone Governance Ltd.,4,0,1,0.0,100.0,1455
+Webflow,3,0,2,0.0,100.0,1455
+WellSky,5,0,1,0.0,100.0,1455
+Wellington Management,11,0,2,0.0,100.0,1455
+Wesco Aircraft Holdings,4,0,2,0.0,100.0,1455
+"Williams-Sonoma, Inc.",40,0,1,0.0,100.0,1455
+Wings Ii,1,0,1,0.0,100.0,1455
+Witnessai,1,0,1,0.0,100.0,1455
+Wolt - English,15,0,2,0.0,100.0,1455
+Wolverine Group,1,0,1,0.0,100.0,1455
+Wood Mackenzie,6,0,1,0.0,100.0,1455
+Workstream,2,0,2,0.0,100.0,1455
+Worthington Armstrong Venture,3,0,1,0.0,100.0,1455
+Wrike,1,0,1,0.0,100.0,1455
+Xceptor,1,0,1,0.0,100.0,1455
+Xebia Group,5,0,2,0.0,100.0,1455
+Xometry,7,0,4,0.0,100.0,1455
+Zalando,5,0,1,0.0,100.0,1455
+Zelis,5,0,2,0.0,100.0,1455
+Ziff Davis,4,0,1,0.0,100.0,1455
+Zillow,8,0,1,0.0,100.0,1455
+Zinc,2,0,1,0.0,100.0,1455
+Zocdoc,1,0,1,0.0,100.0,1455
+Zones,5,0,1,0.0,100.0,1455
+ZoomInfo Technologies LLC,7,0,1,0.0,100.0,1455
+Zoro,3,0,1,0.0,100.0,1455
+banco-internacional-del-peru---interbank,13,0,2,0.0,100.0,1455
+emnify,2,0,1,0.0,100.0,1455
+iFood,2,0,1,0.0,100.0,1455
+iPipeline,3,0,1,0.0,100.0,1455
+iwoca,3,0,3,0.0,100.0,1455
+onsemi,13,0,1,0.0,100.0,1455
+project44,3,0,1,0.0,100.0,1455
+takealot.com,6,0,1,0.0,100.0,1455
+valuecom,2,0,1,0.0,100.0,1455

@@ -1,0 +1,48 @@
+column,dtype,non_null,null,null_pct,distinct,example
+title,str,112816,0,0.0,71808,Implementation Manager
+normalized_title,str,112815,1,0.0,58171,Implementation Manager
+company_name,str,112816,0,0.0,13412,North American Bancard
+ats_name,str,104263,8553,7.6,23,Workday
+industry,str,7358,105458,93.5,1176,Retail
+function,str,7682,105134,93.2,1548,Customer Service
+occupational_category,str,2183,110633,98.1,780,Healthcare
+employment_type,str,111344,1472,1.3,52,Full-time
+work_model,str,87117,25699,22.8,8,Remote
+schedule,str,33157,79659,70.6,5952,Overnight
+shift,str,13381,99435,88.1,579,7:00pm-7:30am
+experience_level,str,65095,47721,42.3,55,Mid
+job_level_normalized,str,57410,55406,49.1,15,Mid
+years_experience_numeric,float64,245,112571,99.8,12,0.0
+education_level,str,10087,102729,91.1,3561,BSN or AD or Diploma
+skills_required,str,80412,32404,28.7,78098,"[""Project Management"", ""Payment Processing"", ""Merchant Onboarding"", ""ISV Integration"", ""ERP Integration"", ""Compliance Re"
+minimum_qualifications,str,87906,24910,22.1,80258,"[""4+ years implementation in merchant payment processing"", ""Experience with payment processing, banking, credit card, AC"
+preferred_qualifications,str,28480,84336,74.8,26115,"[""No prior experience required""]"
+responsibilities,str,90771,22045,19.5,89338,"[""Primary point of contact for merchant implementations from sales handover to go‑live"", ""Intake and onboard new merchan"
+certifications,str,6564,106252,94.2,4225,"[""RN license"", ""CPR""]"
+languages_required,str,8079,104737,92.8,377,"[""English""]"
+salary_min,float64,51829,60987,54.1,8000,67000.0
+salary_max,float64,47162,65654,58.2,8805,77000.0
+salary_currency,str,53909,58907,52.2,40,USD
+salary_rate_unit,str,52307,60509,53.6,52,year
+salary_type,str,3343,109473,97.0,831,Program Management
+pay_frequency,str,765,112051,99.3,683,"[""Free Telemedicine"", ""Free Prescription Discount Program"", ""Free Employee Assistance Programs"", ""PNC EarnedIt Financial"
+bonus,str,5585,107231,95.0,3565,"Medical Dental Vision,Flexible PTO,401k Match,Mental Health Support,Paid Maternity & Paternity Leave"
+equity,str,2138,110678,98.1,1837,"[""carousel"", ""pyxis"", ""EPIC""]"
+on_target_earnings,str,1212,111604,98.9,1175,240000-250000
+benefits,str,73485,39331,34.9,56624,"[""Medical Dental Vision"", ""Flexible PTO"", ""401k Match"", ""Mental Health Support"", ""Paid Maternity & Paternity Leave""]"
+city,str,106582,6234,5.5,14474,Saskatoon
+country,str,103467,9349,8.3,540,Canada
+location_resolved,str,106582,6234,5.5,34118,"Saskatoon,SK,Canada"
+locations,str,106815,6001,5.3,37695,"[""Saskatoon,SK,Canada""]"
+remote_eligibility_regions,str,36060,76756,68.0,205,CA
+latitude,float64,106582,6234,5.5,19376,52.131802
+longitude,float64,106582,6234,5.5,19378,-106.660767
+visa_sponsorship_available,str,4492,108324,96.0,338,No sponsorship
+work_authorization_requirements,str,1271,111545,98.9,231,Travel to other Endeavor Health locations required
+security_clearance,str,2144,110672,98.1,1023,"[""Follow PPE and safety guidelines"", ""Adhere to food safety and cleaning expectations""]"
+relocation_assistance,str,108615,4201,3.7,99,False
+travel_required,str,108777,4039,3.6,772,False
+travel_percentage,float64,107803,5013,4.4,19,0.0
+date_posted,str,21828,90988,80.7,482,06/06/2026
+closing_date,str,16658,96158,85.2,561,06/11/2026
+job_description,str,112816,0,0.0,112816,PayTrace by North - Merchant Operations team transforms B2B payments through advanced gateway solutions. The Implementat

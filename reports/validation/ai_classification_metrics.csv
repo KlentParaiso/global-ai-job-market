@@ -1,0 +1,9 @@
+metric,agree,reviewed,rate,ci95_low,ci95_high,population,note,estimated_rows
+Core AI precision (labelled core / classified core),49.0,57.0,0.86,0.747,0.927,1862.0,,1601.0
+Broad AI precision (labelled broad / classified broad),110.0,110.0,1.0,0.966,1.0,3512.0,,3512.0
+Broad-only rows that are really core (core misses),3.0,53.0,0.057,0.019,0.154,1650.0,,94.0
+Not-AI rows mentioning AI in summary: really core,4.0,40.0,0.1,0.04,0.231,1754.0,,175.0
+Not-AI rows mentioning AI in summary: really broad,13.0,40.0,0.325,0.201,0.48,1754.0,,570.0
+Not-AI rows with no AI mention anywhere: really broad,0.0,132.0,0.0,0.0,0.028,107550.0,random + tech-title rows; 0 found means misses are rare but the upper bound is shown,0.0
+Estimated recall - core,,,0.856,,,,"~1601 true core captured, ~269 missed (excl. rows with no AI mention)",
+Estimated recall - broad,,,0.86,,,,"~3512 true broad captured, ~570 missed (excl. rows with no AI mention)",

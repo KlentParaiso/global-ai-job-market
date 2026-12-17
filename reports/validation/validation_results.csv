@@ -1,0 +1,49 @@
+check,status,detail
+raw file unchanged: data/raw/nextgig/nextgig_jobs_2026-06.parquet,PASS,b80c4d541eec
+raw file unchanged: data/raw/nextgig/README.md,PASS,a690e52ec4f5
+raw file unchanged: data/raw/owid/share-artificial-intelligence-job-postings.csv,PASS,27333689e209
+raw file unchanged: data/raw/owid/share-artificial-intelligence-job-postings.metadata.json,PASS,d094b3c07510
+raw file unchanged: data/raw/owid/indicator_1227955.full_metadata.json,PASS,92340643fa8a
+NextGig: clean rows == raw rows (nothing deleted),PASS,"112,816 -> 112,816"
+NextGig: posting_id unique and equals raw row position,PASS,
+NextGig: CSV copy has same row count,PASS,"112,816 lines"
+Skills: every posting_id exists in postings,PASS,
+Skills: no duplicate skill within a posting,PASS,
+Skills: dictionary covers every skill key,PASS,"53,319 keys"
+Skills: skills_count matches long table,PASS,
+Raw values copied exactly into *_raw columns,PASS,20 columns
+Allowed values: work_model_clean,PASS,3 values
+Allowed values: employment_type_clean,PASS,8 values
+Allowed values: job_level_clean,PASS,7 values
+Allowed values: education_level_clean,PASS,8 values
+Allowed values: years_experience_band,PASS,4 values
+Allowed values: salary_period_clean,PASS,6 values
+Allowed values: salary_status,PASS,8 values
+Allowed values: salary_type_clean,PASS,3 values
+Allowed values: pay_frequency_clean,PASS,3 values
+Allowed values: visa_sponsorship_clean,PASS,2 values
+Allowed values: ai_category,PASS,3 values
+Allowed values: country_iso3,PASS,169 values
+years_experience_min between 0 and 30,PASS,
+No date_posted after snapshot 2026-06-06,PASS,
+Every missing country has an 'unresolved' source,PASS,
+"Valid annual rows: period=year, USD, bounds in 15k-1M",PASS,"17,314 rows"
+"Valid hourly rows: period=hour, USD, bounds in 7.25-200",PASS,"26,832 rows"
+Annual and hourly never mixed in one row,PASS,
+Cleaned min <= max,PASS,
+salary_mid only when both bounds exist,PASS,
+No salary amount invented (every cleaned amount exists in the raw row),PASS,0 invented
+No currency invented,PASS,
+No pay period invented,PASS,
+Pay period changed only when flagged,PASS,
+Core AI is a subset of Broad AI,PASS,
+ai_category consistent with flags,PASS,
+Core AI rows have an AI title or AI-building skill,PASS,
+Each duplicate group keeps exactly one unflagged (first) row,PASS,
+Duplicates are flagged only (row count unchanged),PASS,"6,678 flagged"
+OWID: clean rows == raw rows,PASS,200 -> 200
+OWID: every published value unchanged,PASS,
+OWID: no duplicate country-year,PASS,
+OWID: 2020-2025 panel complete (22 countries x 6 years),PASS,
+Datasets kept separate (no NextGig columns in OWID file and vice versa),PASS,
+Every sampled posting has a manual label,PASS,290 labels

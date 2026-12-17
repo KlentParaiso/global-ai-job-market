@@ -1,0 +1,9 @@
+definition,postings,pct_of_all_postings,pct_of_postings_with_skills
+A_ai_title,1095,0.97,1.17
+B_ai_build_skill,1380,1.22,1.72
+C_ai_title_or_build_skill,1855,1.64,2.12
+D_any_ai_skill_incl_tool_use,3225,2.86,4.02
+E_any_ai_skill_or_title,3494,3.1,4.16
+F_ai_mention_anywhere_upper_bound,5165,4.58,5.49
+adjacent_data_science_title,191,0.17,0.22
+ai_tool_use_skill_only,732,0.65,0.91

@@ -1,0 +1,49 @@
+[
+  {
+    "dataset": "nextgig_job_postings",
+    "file": "data/raw/nextgig/nextgig_jobs_2026-06.parquet",
+    "source_url": "https://huggingface.co/datasets/NextGig-Rocks/global-job-postings-multi-ats/resolve/fc9787e07b2a9b5f11a470c503c36e854abd6378/nextgig_jobs_2026-06.parquet",
+    "repo_revision": "fc9787e07b2a9b5f11a470c503c36e854abd6378",
+    "method": "direct_https",
+    "downloaded_at_utc": "2026-12-17T09:48:57+00:00",
+    "bytes": 39789167,
+    "sha256": "b80c4d541eec3649c5b8d0143a11ddbc9a60691e1c27f6d574b501d4c9ff3f14"
+  },
+  {
+    "dataset": "nextgig_job_postings",
+    "file": "data/raw/nextgig/README.md",
+    "source_url": "https://huggingface.co/datasets/NextGig-Rocks/global-job-postings-multi-ats/resolve/fc9787e07b2a9b5f11a470c503c36e854abd6378/README.md",
+    "repo_revision": "fc9787e07b2a9b5f11a470c503c36e854abd6378",
+    "method": "direct_https",
+    "downloaded_at_utc": "2026-12-17T09:48:57+00:00",
+    "bytes": 2354,
+    "sha256": "a690e52ec4f5dab3e2f69b418c7a0cd3d8805edf83b99374070dfd4d853358b6"
+  },
+  {
+    "dataset": "owid_ai_job_postings_share",
+    "file": "data/raw/owid/share-artificial-intelligence-job-postings.csv",
+    "source_url": "https://ourworldindata.org/grapher/share-artificial-intelligence-job-postings.csv?v=1&csvType=full&useColumnShortNames=false",
+    "method": "direct_https",
+    "downloaded_at_utc": "2026-12-17T09:48:57+00:00",
+    "bytes": 5778,
+    "sha256": "27333689e20916bf0986bc1610091fa69e75626c5436c76292620e940bbe4497"
+  },
+  {
+    "dataset": "owid_ai_job_postings_share",
+    "file": "data/raw/owid/share-artificial-intelligence-job-postings.metadata.json",
+    "source_url": "https://ourworldindata.org/grapher/share-artificial-intelligence-job-postings.metadata.json?v=1&csvType=full&useColumnShortNames=false",
+    "method": "direct_https",
+    "downloaded_at_utc": "2026-12-17T09:48:57+00:00",
+    "bytes": 1846,
+    "sha256": "d094b3c075108b4a926c3f9dfae5595758506360b004358a0469be89c94879c5"
+  },
+  {
+    "dataset": "owid_ai_job_postings_share",
+    "file": "data/raw/owid/indicator_1227955.full_metadata.json",
+    "source_url": "https://api.ourworldindata.org/v1/indicators/1227955.metadata.json",
+    "method": "direct_https",
+    "downloaded_at_utc": "2026-12-17T09:48:57+00:00",
+    "bytes": 3994,
+    "sha256": "92340643fa8a1dd7ef71476793484a23d79211e2e66ab7a23606fc986b0716e9"
+  }
+]

@@ -1,0 +1,17 @@
+segment,role_family,postings,pct_of_segment,small_sample
+Broad AI only,Data science & analytics,120,7.7,0
+Broad AI only,Leadership & management,317,20.4,0
+Broad AI only,Other roles,321,20.7,0
+Broad AI only,"Product, program & project mgmt",102,6.6,0
+Broad AI only,Research & science,14,0.9,1
+Broad AI only,"Sales, solutions & marketing",359,23.1,0
+Broad AI only,Software & data engineering,318,20.5,0
+Core AI,AI training & annotation,21,1.3,1
+Core AI,AI/ML engineering,578,34.8,0
+Core AI,Data science & analytics,205,12.3,0
+Core AI,Leadership & management,173,10.4,0
+Core AI,Other roles,174,10.5,0
+Core AI,"Product, program & project mgmt",107,6.4,0
+Core AI,Research & science,71,4.3,0
+Core AI,"Sales, solutions & marketing",82,4.9,0
+Core AI,Software & data engineering,252,15.2,0

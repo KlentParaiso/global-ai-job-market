@@ -1,0 +1,15 @@
+relationship 3f1f2f22-af24-5a7f-91ab-dc7bafe0b62c
+	fromColumn: Postings.company_id
+	toColumn: Companies.company_id
+
+relationship e92e6310-7df2-5816-93e7-1e85189c069f
+	fromColumn: Postings.country_iso3
+	toColumn: Countries.country_iso3
+
+relationship 98a658d0-b734-5c7a-9a8e-8d520d04b656
+	fromColumn: PostingSkill.posting_id
+	toColumn: Postings.posting_id
+
+relationship a518bb7c-5a5b-5224-8697-5079328d6f15
+	fromColumn: PostingSkill.skill_id
+	toColumn: Skills.skill_id

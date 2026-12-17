@@ -1,0 +1,14 @@
+segment,role_family,entry_postings,remote,work_model_known
+Broad AI only,Other roles,42,5.0,31
+Broad AI only,"Sales, solutions & marketing",17,2.0,13
+Broad AI only,Software & data engineering,10,1.0,6
+Broad AI only,Data science & analytics,5,0.0,5
+Broad AI only,Research & science,2,0.0,1
+Core AI,AI/ML engineering,42,4.0,23
+Core AI,Other roles,35,0.0,21
+Core AI,Data science & analytics,10,2.0,7
+Core AI,Software & data engineering,9,0.0,5
+Core AI,AI training & annotation,9,8.0,8
+Core AI,Research & science,5,0.0,4
+Core AI,"Product, program & project mgmt",3,1.0,3
+Core AI,"Sales, solutions & marketing",1,,0

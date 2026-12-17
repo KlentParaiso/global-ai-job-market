@@ -1,0 +1,18 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DataFolder", "Postings", "Companies", "Countries", "Skills", "PostingSkill", "AnchorSkill"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table Postings
+ref table Companies
+ref table Countries
+ref table Skills
+ref table PostingSkill
+ref table AnchorSkill

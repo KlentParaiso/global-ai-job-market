@@ -1,0 +1,4 @@
+expression DataFolder = "C:\Users\MYPC\Downloads\global-ai-job-market\data\processed\powerbi\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: b85dfc34-4792-51e3-b9d2-2ffd150f878c
+
+	annotation PBI_ResultType = Text
