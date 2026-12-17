@@ -20,7 +20,7 @@ How much of the job market is AI work, what skills it asks for, what it pays, an
 
 ## Key findings
 1. **AI is a specialist niche in this snapshot.** 1.6% of postings are core AI. AI/ML engineering titles make up 35% of them.
-2. **AI-tool skills have spread into business roles.** Broad-AI-only postings sit mainly in sales, leadership and engineering, and ask for AI tools next to stakeholder and project management.
+2. **AI-tool skills appear in business roles.** Broad-AI-only postings sit mainly in sales, leadership and engineering, and ask for AI tools next to stakeholder and project management.
 3. **Python plus production skills.** Python is listed in 46% of core AI postings that list skills. Python + SQL is the top pair (13.6%), and AWS, CI/CD, Kubernetes and MLOps each appear in 8–10%.
 4. **Higher advertised pay, even at the same level.** At mid level, core AI postings advertise $168,000 vs $97,500 for non-AI postings. 90% of usable annual salaries come from US postings (88% for core AI).
 5. **Few entry-level openings, more remote work.** Only 4% of core AI postings that state years of experience ask for 0–1 years. AI postings are about four times as likely as non-AI ones to be fully remote.
@@ -28,7 +28,7 @@ How much of the job market is AI work, what skills it asks for, what it pays, an
 The full write-up, with recommendations, is in the **[case study](reports/case_study.md)**. Detailed results with sample sizes are in **[EDA findings](reports/eda_findings.md)**.
 
 ## Dashboard
-Four Power BI pages, saved in PBIP format in [`dashboard/`](dashboard/): Market Overview, Skills Intelligence, Salary Intelligence and Career Opportunities. Each page has synced Country and Role family filters. Groups with fewer than 30 postings are hidden or marked ⚠. All 25 dashboard KPIs match the SQL results ([validation](reports/validation/dashboard_validation_results.csv)).
+Four Power BI pages, saved in PBIP format in [`dashboard/`](dashboard/): Market Overview, Skills Intelligence, Salary Intelligence and Career Opportunities. Each page has synced Country and Role family filters. Groups with fewer than 30 postings are hidden or marked ⚠. All 25 dashboard validation checks against SQL pass ([validation](reports/validation/dashboard_validation_results.csv)).
 
 | Skills Intelligence | Salary Intelligence | Career Opportunities |
 |---|---|---|
@@ -41,7 +41,7 @@ Four Power BI pages, saved in PBIP format in [`dashboard/`](dashboard/): Market 
 4. **Model in SQLite.** A posting fact table, dimension tables, and a posting–skill bridge so each skill counts once per posting.
 5. **Analyse in SQL and Python, then build Power BI.** The dashboard reuses the same tables and rules.
 
-**Validation:** 48 cleaning checks, 27 SQL-vs-Python checks and 25 dashboard-vs-SQL checks, all passing ([`reports/validation/`](reports/validation/)). Column definitions are in the [data dictionary](reports/data_dictionary.md).
+**Validation:** 48 data validation checks, 27 SQL-vs-Python checks and 25 dashboard-vs-SQL checks, all passing ([`reports/validation/`](reports/validation/)). Column definitions are in the [data dictionary](reports/data_dictionary.md).
 
 ## Limitations
 - **One snapshot.** Nothing here shows growth or decline over time.
@@ -65,14 +65,14 @@ python src/07_build_database.py     # builds data/processed/nextgig.sqlite
 python src/08_validate_sql.py
 python src/09_eda.py
 python src/10_export_powerbi.py     # writes data/processed/powerbi/*.csv
-python src/11_build_pbip.py         # regenerates the PBIP with the data folder on your machine
+python src/11_build_pbip.py         # sets DataFolder to this clone's data\processed\powerbi\ folder
 ```
-Then open `dashboard/AIJobMarket.pbip` in Power BI Desktop and select **Refresh**. If you skip step 11, set the `DataFolder` parameter (Transform data → Edit parameters) to your `data\processed\powerbi\` folder. To check the dashboard against SQL, run `python src/12_validate_dashboard.py` while the report is open.
+The published PBIP has a placeholder `DataFolder` path (`C:\path\to\global-ai-job-market\data\processed\powerbi\`). Step 11 replaces it with your local path; to use a different folder, edit the parameter in Power BI (Transform data → Edit parameters). Then open `dashboard/AIJobMarket.pbip` in Power BI Desktop and select **Refresh**. To check the dashboard against SQL, run `python src/12_validate_dashboard.py` while the report is open.
 
 ## Data and licensing
 - **Source:** "Multi-ATS Job Postings Snapshot (June 2026)" by **NextGig** (https://www.nextgig.rocks), via [Hugging Face](https://huggingface.co/datasets/NextGig-Rocks/global-job-postings-multi-ats), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Changes:** cleaned and standardised, AI classification and role families added, and possible duplicates flagged.
-- **What this repo publishes:** only aggregated results, charts and code. The raw data, cleaned row-level files and databases are not redistributed; run the scripts to rebuild them.
+- **What this repo publishes:** code, charts and aggregated results, plus two small row-level samples of the NextGig data used to check the AI classification: 290 postings with their review labels (`reports/validation/`) and 60 job titles (`reports/profiling/`). CC BY 4.0 permits sharing these with the attribution and change note above. The full raw data, cleaned files and databases are not redistributed; run the scripts to rebuild them.
 - **OWID data:** a second source (Our World in Data / AI Index, origin licence CC BY-ND 4.0) was downloaded and profiled during the project. It is **not used** in the findings or dashboard, and its data and derived outputs are kept out of this repository until its licence is confirmed.
 
 ## AI assistance
