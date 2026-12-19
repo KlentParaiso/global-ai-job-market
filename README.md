@@ -1,47 +1,88 @@
 # Global AI Job Market & Skills Intelligence
 
-How much of the job market is AI work, what skills it asks for, what it pays, and how open it is to newcomers. The analysis covers **106,138 estimated distinct job postings** from a June 2026 multi-ATS snapshot.
+## Overview
+This project measures how much of today's job market is AI work, which skills those jobs ask for, what they advertise in pay, and how open they are to newcomers. It analyses **106,138 estimated distinct job postings** from a June 2026 snapshot collected from employers' hiring systems. The results are presented in a written case study and a four-page Power BI dashboard.
 
-**Tools:** Python (pandas) · SQL (SQLite) · Power BI (DAX, PBIP) · Git
+**Tools:** Python (pandas), SQL (SQLite), Power BI (DAX, PBIP), Git
 
-![Market Overview](dashboard/screenshots/1_market_overview.png)
+![Market Overview dashboard page](dashboard/screenshots/1_market_overview.png)
 
-## Headline KPIs
+## Business problem and objectives
+Career changers, training providers and career advisers need to know where AI jobs are, what skills they require, what they pay and how accessible they are. Much public commentary mixes AI engineering roles with ordinary jobs that only mention AI tools, which inflates demand and blurs the skills picture.
+
+This project keeps those two groups apart and answers four questions:
+1. How much of the market is AI work, and in which roles, countries and employers?
+2. Which skills and skill combinations do AI postings ask for?
+3. What do AI postings advertise in salary, by role and level?
+4. How open are AI roles to entry-level candidates, and how often are they remote?
+
+## Headline results
 | Metric | Value |
 |---|---|
 | Distinct postings (estimated, possible duplicates excluded) | 106,138 |
 | Core AI postings | 1,663 (1.6%) |
 | Broad AI only postings | 1,551 (1.5%) |
-| Median advertised annual salary: core AI / broad AI only / not AI | $177K / $164K / $100K |
+| Median advertised annual salary: core AI / broad AI only / not AI | $177,350 (n=582) / $163,500 (n=574) / $100,000 (n=15,127) |
 | Core AI postings that are intern or entry-level (known level) | 7.7% (not AI: 28.4%) |
 | Core AI postings that are fully remote (known work model) | 25% (not AI: 6%) |
 
-**Core AI** postings build AI: the title names AI, or the posting asks for AI-building skills. **Broad AI only** postings ask only for AI use or adjacent AI skills. The two groups never overlap.
+**Core AI** postings build AI: the title names AI, or the posting asks for AI-building skills. **Broad AI only** postings ask only for AI use or adjacent AI skills. The two groups never overlap. *n* is the number of postings behind a figure.
 
 ## Key findings
-1. **AI is a specialist niche in this snapshot.** 1.6% of postings are core AI. AI/ML engineering titles make up 35% of them.
-2. **AI-tool skills appear in business roles.** Broad-AI-only postings sit mainly in sales, leadership and engineering, and ask for AI tools next to stakeholder and project management.
-3. **Python plus production skills.** Python is listed in 46% of core AI postings that list skills. Python + SQL is the top pair (13.6%), and AWS, CI/CD, Kubernetes and MLOps each appear in 8–10%.
-4. **Higher advertised pay, even at the same level.** At mid level, core AI postings advertise $168,000 vs $97,500 for non-AI postings. 90% of usable annual salaries come from US postings (88% for core AI).
-5. **Few entry-level openings, more remote work.** Only 4% of core AI postings that state years of experience ask for 0–1 years. AI postings are about four times as likely as non-AI ones to be fully remote.
+**1. AI is a specialist niche in this snapshot.** 1.6% of postings are core AI, and AI/ML engineering titles make up 35% of them.
+*Implication:* demand for people who build AI is real but small; most postings that mention AI are not AI engineering jobs.
 
-The full write-up, with recommendations, is in the **[case study](reports/case_study.md)**. Detailed results with sample sizes are in **[EDA findings](reports/eda_findings.md)**.
+**2. AI-tool skills appear in business roles.** Broad-AI-only postings sit mainly in sales (23%), engineering (21%) and leadership (20%), and ask for AI tools next to stakeholder and project management.
+*Implication:* applied AI skills add value inside existing business careers, not only in technical ones.
+
+**3. Demand is concentrated.** The US holds 50% of core AI postings with a known country. Ten employers hold 19% of core AI postings (Google 92, Accenture 44).
+*Implication:* a few markets and employers shape the picture, so country and employer shares reflect this collection's employer mix.
+
+**4. Python plus production skills.** Python is listed in 46% of core AI postings that list skills. Python + SQL is the top pair (13.6%), and AWS, CI/CD, Kubernetes and MLOps each appear in 8–10%.
+*Implication:* employers want people who can put models into production, not only train them.
+
+**5. Higher advertised pay, even at the same level.** At mid level, core AI postings advertise a median of $168,000 vs $97,500 for non-AI postings. 90% of usable annual salaries come from US postings (88% for core AI).
+*Implication:* the premium is large, but the figures are US-centred advertised ranges, not actual pay.
+
+**6. Few entry-level openings.** 7.7% of core AI postings with a known level are intern or entry-level, vs 28.4% of non-AI postings. Only 4% of core AI postings that state years of experience ask for 0–1 years.
+*Implication:* newcomers should expect an experience gap before landing a core AI role.
+
+**7. More remote work.** AI postings are about four times as likely as non-AI ones to be fully remote (25% vs 6% of postings with a known work model).
+*Implication:* AI roles offer more location flexibility, especially in North America.
+
+## Recommendations
+These follow the [case study](reports/case_study.md#5-recommendations) and apply only to this snapshot.
+
+| Who | What to do | Based on |
+|---|---|---|
+| Learners and career changers | Build a Python + SQL + one deployment tool foundation (Docker, CI/CD or AWS) before specialising. | Finding 4 |
+| Non-technical professionals | Show applied AI-tool skills inside your current role rather than switching tracks. | Finding 2 |
+| Core AI candidates | Plan for the experience gap: use internships, adjacent entry roles (data analyst, software engineer) or annotation and evaluation work, then move into AI. | Finding 6 |
+| Remote-first job seekers | Focus on North American AI postings, where about a quarter to a third are fully remote, compared with 8% in India. | Finding 7 |
+| Training providers and career advisers | Treat salary figures as US-centred and senior-weighted. Use level-specific medians, and don't quote entry-level AI pay from this data, because n < 30. | Finding 5 |
 
 ## Dashboard
-Four Power BI pages, saved in PBIP format in [`dashboard/`](dashboard/): Market Overview, Skills Intelligence, Salary Intelligence and Career Opportunities. Each page has synced Country and Role family filters. Groups with fewer than 30 postings are hidden or marked ⚠. All 25 dashboard validation checks against SQL pass ([validation](reports/validation/dashboard_validation_results.csv)).
+Four Power BI pages, saved in PBIP format (a text-based Power BI project) in [`dashboard/`](dashboard/): Market Overview, Skills Intelligence, Salary Intelligence and Career Opportunities. Each page has synced Country and Role family filters. Groups with fewer than 30 postings are hidden or marked ⚠. All 25 dashboard validation checks against SQL pass ([validation results](reports/validation/dashboard_validation_results.csv)).
 
 | Skills Intelligence | Salary Intelligence | Career Opportunities |
 |---|---|---|
-| ![Skills](dashboard/screenshots/2_skills_intelligence.png) | ![Salary](dashboard/screenshots/3_salary_intelligence.png) | ![Career](dashboard/screenshots/4_career_opportunities.png) |
+| ![Skills Intelligence page](dashboard/screenshots/2_skills_intelligence.png) | ![Salary Intelligence page](dashboard/screenshots/3_salary_intelligence.png) | ![Career Opportunities page](dashboard/screenshots/4_career_opportunities.png) |
 
-## Method
-1. **Download and profile.** The data is pinned to a Hugging Face revision, and SHA-256 hashes are kept in [`data/raw/download_manifest.json`](data/raw/download_manifest.json).
-2. **Clean.** Country, work model, job level, experience, salary and skills are standardised; the original values stay next to the clean ones. Salaries are never imputed, and annual and hourly pay are kept apart.
-3. **Classify and deduplicate.** AI postings are classified with keyword rules. Possible duplicates (same employer, title and location) are flagged rather than deleted, and results were compared both with and without them.
-4. **Model in SQLite.** A posting fact table, dimension tables, and a posting–skill bridge so each skill counts once per posting.
-5. **Analyse in SQL and Python, then build Power BI.** The dashboard reuses the same tables and rules.
+## Methodology and technology
+- **Source data:** job postings that NextGig collected from employers' applicant tracking systems (ATS), the software companies use to publish jobs and manage applicants.
+- **Cleaning (Python):** country, work model, job level, experience, salary and skills were standardised, keeping the original values alongside. Salaries are never filled in where missing.
+- **AI classification:** keyword rules sort each posting into core AI, broad AI only or not AI.
+- **Deduplication:** the same job is sometimes posted more than once. Postings with the same employer, title and location are flagged as possible duplicates and excluded from counts, but not deleted, and results were compared with and without them.
+- **Database and analysis (SQL, SQLite, Python):** a small database where each skill counts once per posting, queried for every figure.
+- **Dashboard (Power BI):** built from the same tables and rules.
+- **Validation:** 48 data checks, 27 SQL-vs-Python checks and 25 dashboard-vs-SQL checks, all passing.
 
-**Validation:** 48 data validation checks, 27 SQL-vs-Python checks and 25 dashboard-vs-SQL checks, all passing ([`reports/validation/`](reports/validation/)). Column definitions are in the [data dictionary](reports/data_dictionary.md).
+## Documentation and reproduction
+- [Case study](reports/case_study.md): full write-up with recommendations
+- [EDA findings](reports/eda_findings.md): detailed results with sample sizes
+- [Data dictionary](reports/data_dictionary.md): column definitions
+- [Validation results](reports/validation/): [data checks](reports/validation/validation_results.csv), [SQL checks](reports/validation/sql_validation_results.csv), [dashboard checks](reports/validation/dashboard_validation_results.csv)
+- [Reproduction guide](docs/reproduction.md): pipeline overview, setup steps and Power BI data-path configuration
 
 ## Limitations
 - **One snapshot.** Nothing here shows growth or decline over time.
@@ -49,25 +90,8 @@ Four Power BI pages, saved in PBIP format in [`dashboard/`](dashboard/): Market 
 - **Estimated counts.** Distinct-posting counts are estimates after excluding possible duplicates.
 - **Language-model fields.** NextGig extracted its fields with a language model. Role families come from title keywords and are approximate.
 - **Salaries.** Advertised USD ranges (midpoints), not actual pay. Salary is missing for most postings, and the figures are US-centred.
+- **Small groups.** Groups with fewer than 30 postings are flagged and should not be compared.
 - **Associations only.** Findings show associations, not causes.
-
-## Reproduce
-Requires Python 3.12 and Power BI Desktop (Windows) for the dashboard.
-```powershell
-pip install -r requirements.txt
-python src/01_download_data.py      # downloads raw data into data/raw/ (not stored in this repo)
-python src/02_profile_data.py
-python src/03_clean_nextgig.py
-python src/04_clean_owid.py         # OWID stays local (gitignored); later validation steps expect it
-python src/05_sample_ai_review.py
-python src/06_validate.py
-python src/07_build_database.py     # builds data/processed/nextgig.sqlite
-python src/08_validate_sql.py
-python src/09_eda.py
-python src/10_export_powerbi.py     # writes data/processed/powerbi/*.csv
-python src/11_build_pbip.py         # sets DataFolder to this clone's data\processed\powerbi\ folder
-```
-The published PBIP has a placeholder `DataFolder` path (`C:\path\to\global-ai-job-market\data\processed\powerbi\`). Step 11 replaces it with your local path; to use a different folder, edit the parameter in Power BI (Transform data → Edit parameters). Then open `dashboard/AIJobMarket.pbip` in Power BI Desktop and select **Refresh**. To check the dashboard against SQL, run `python src/12_validate_dashboard.py` while the report is open.
 
 ## Data and licensing
 - **Source:** "Multi-ATS Job Postings Snapshot (June 2026)" by **NextGig** (https://www.nextgig.rocks), via [Hugging Face](https://huggingface.co/datasets/NextGig-Rocks/global-job-postings-multi-ats), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
