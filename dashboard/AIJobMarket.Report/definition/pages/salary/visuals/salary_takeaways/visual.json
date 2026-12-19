@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "salary_takeaways",
   "position": {
-    "x": 24,
-    "y": 628,
-    "z": 21000,
-    "height": 66,
-    "width": 760,
-    "tabOrder": 21000
+    "x": 226,
+    "y": 632,
+    "z": 22000,
+    "height": 78,
+    "width": 674,
+    "tabOrder": 22000
   },
   "visual": {
     "visualType": "textbox",
@@ -23,7 +23,7 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "9pt",
-                      "color": "#087F8C"
+                      "color": "#0F5499"
                     }
                   }
                 ]
@@ -34,8 +34,8 @@
                     "value": "–  Median advertised annual pay: core AI $177K, broad AI only $164K, not AI $100K.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "9pt",
-                      "color": "#182230"
+                      "fontSize": "8.5pt",
+                      "color": "#33302E"
                     }
                   }
                 ]
@@ -46,8 +46,8 @@
                     "value": "–  The gap holds within level: mid $168K vs $98K; senior $185K vs $150K. These are associations, not causes.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "9pt",
-                      "color": "#182230"
+                      "fontSize": "8.5pt",
+                      "color": "#33302E"
                     }
                   }
                 ]
@@ -58,8 +58,8 @@
                     "value": "–  90% of annual salaries (88% for core AI) are US postings; employer mix and US pay-transparency laws shape the figures.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "9pt",
-                      "color": "#182230"
+                      "fontSize": "8.5pt",
+                      "color": "#33302E"
                     }
                   }
                 ]

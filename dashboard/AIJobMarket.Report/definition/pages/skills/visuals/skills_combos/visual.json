@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "skills_combos",
   "position": {
-    "x": 856,
-    "y": 296,
-    "z": 20000,
-    "height": 316,
-    "width": 400,
-    "tabOrder": 20000
+    "x": 922,
+    "y": 276,
+    "z": 23000,
+    "height": 330,
+    "width": 330,
+    "tabOrder": 23000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -79,7 +79,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#087F8C'"
+                      "Value": "'#0F5499'"
                     }
                   }
                 }
@@ -106,7 +106,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6573'"
+                      "Value": "'#66605C'"
                     }
                   }
                 }
@@ -172,7 +172,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6573'"
+                      "Value": "'#66605C'"
                     }
                   }
                 }
@@ -217,7 +217,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#182230'"
+                      "Value": "'#33302E'"
                     }
                   }
                 }
@@ -291,7 +291,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#182230'"
+                      "Value": "'#33302E'"
                     }
                   }
                 }
@@ -348,7 +348,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6573'"
+                      "Value": "'#66605C'"
                     }
                   }
                 }
@@ -372,6 +372,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'left'"
+                }
+              }
+            },
+            "titleWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             },

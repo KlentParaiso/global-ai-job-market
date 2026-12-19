@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "career_purpose",
   "position": {
-    "x": 24,
-    "y": 68,
-    "z": 2000,
-    "height": 24,
-    "width": 700,
-    "tabOrder": 2000
+    "x": 216,
+    "y": 52,
+    "z": 10000,
+    "height": 42,
+    "width": 565,
+    "tabOrder": 10000
   },
   "visual": {
     "visualType": "textbox",
@@ -23,7 +23,7 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",
-                      "color": "#5B6573"
+                      "color": "#66605C"
                     }
                   }
                 ]

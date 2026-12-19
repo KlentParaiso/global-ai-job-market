@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "salary_note",
   "position": {
-    "x": 808,
-    "y": 646,
-    "z": 23000,
-    "height": 52,
-    "width": 448,
-    "tabOrder": 23000
+    "x": 931,
+    "y": 650,
+    "z": 25000,
+    "height": 62,
+    "width": 323,
+    "tabOrder": 25000
   },
   "visual": {
     "visualType": "card",
@@ -42,7 +42,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6573'"
+                      "Value": "'#66605C'"
                     }
                   }
                 }
@@ -108,7 +108,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#182230'"
+                      "Value": "'#33302E'"
                     }
                   }
                 }

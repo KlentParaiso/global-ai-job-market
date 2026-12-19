@@ -30,10 +30,14 @@ ap.add_argument("--active-page", default="market", help="page shown when the rep
 ARGS = ap.parse_args()
 DATA_FOLDER = ARGS.data_folder
 
-# Design system: white page, charcoal text, teal / muted blue series, grey context, hairline separators.
-# Teal and blue sit close for colour-blind readers, so every chart also direct-labels its values and has a legend.
-NAVY, INK2, LINE = "#182230", "#5B6573", "#E2E8F0"   # charcoal text, secondary text, separators
-CORE, BROAD, NOTAI = "#087F8C", "#456A91", "#A8B2BF"  # core AI (teal), broad AI only (muted blue), not AI (grey)
+# Design system "Salmon paper" (financial-newspaper style): salmon page, white panels, warm charcoal text,
+# charcoal sidebar with page navigation, serif page titles. Oxford blue and claret differ in hue and lightness
+# for colour-blind readers; every chart also direct-labels its values and has a legend.
+PAPER, PANEL = "#FFF1E5", "#FFFFFF"                   # page, panels
+SIDE, SIDE2, SIDE_INK = "#33302E", "#4A4542", "#CCC1B7"  # sidebar, active page, sidebar text
+INK, INK2, LINE = "#33302E", "#66605C", "#EBD9C8"     # text, secondary text, panel borders
+CORE, BROAD, NOTAI = "#0F5499", "#990F3D", "#C2B8AE"  # core AI (oxford blue), broad AI only (claret), not AI (warm grey)
+SERIF = "Georgia"
 
 
 def tag(*parts) -> str:
@@ -362,7 +366,7 @@ def props(**kw):
 
 
 def title(text, size=10.5, show=True):
-    t = {"show": lit(show), "fontColor": color(NAVY), "fontSize": lit(size), "fontFamily": lit("Segoe UI Semibold"),
+    t = {"show": lit(show), "fontColor": color(INK), "fontSize": lit(size), "fontFamily": lit("Segoe UI Semibold"),
          "alignment": lit("left")}
     if isinstance(text, dict):
         t["text"] = {"expr": text}
@@ -373,7 +377,7 @@ def title(text, size=10.5, show=True):
 
 def subtitle(text):
     t = {"show": lit(True), "fontColor": color(INK2), "fontSize": lit(9), "fontFamily": lit("Segoe UI"),
-         "alignment": lit("left")}
+         "alignment": lit("left"), "titleWrap": lit(True)}
     t["text"] = {"expr": text} if isinstance(text, dict) else lit(text)
     return [{"properties": t}]
 
@@ -397,6 +401,52 @@ def flat(vco=None):
     return vco
 
 
+def panel(vco=None):
+    """White panel on the salmon page: thin warm border, small radius, inner padding."""
+    vco = vco or {}
+    vco.setdefault("background", props(show=True, color=color(PANEL), transparency=0))
+    vco.setdefault("border", props(show=True, color=color(LINE), radius=4))
+    vco.setdefault("dropShadow", props(show=False))
+    vco.setdefault("padding", props(top=8, bottom=8, left=10, right=10))
+    return vco
+
+
+def panel_bg():
+    """Empty white panel placed behind a group of flat visuals (footer text, skill explorer)."""
+    return {"visualType": "textbox", "objects": {"general": [{"properties": {"paragraphs": []}}]},
+            "visualContainerObjects": panel({"title": title(None, show=False)})}
+
+
+def shape(fill):
+    d = {"id": "default"}
+    return {"visualType": "shape",
+            "objects": {"shape": [{"properties": {"tileShape": lit("rectangle")}}],
+                        "fill": [{"properties": {"show": lit(True)}},
+                                 {"properties": {"fillColor": color(fill), "transparency": lit(0)}, "selector": d}],
+                        "outline": [{"properties": {"show": lit(False)}}]},
+            "visualContainerObjects": flat({"title": title(None, show=False)})}
+
+
+def nav_button(label, target, active):
+    """Sidebar page link (Ctrl+click in Desktop, plain click in the service)."""
+    d = {"id": "default"}
+    return {"visualType": "actionButton",
+            "objects": {"icon": [{"properties": {"show": lit(False)}}],
+                        "text": [{"properties": {"show": lit(True)}},
+                                 {"properties": {"text": lit(label), "fontColor": color(PAPER if active else SIDE_INK),
+                                                 "fontSize": lit(10),
+                                                 "fontFamily": lit("Segoe UI Semibold" if active else "Segoe UI"),
+                                                 "horizontalAlignment": lit("left"), "verticalAlignment": lit("middle"),
+                                                 "leftMargin": lit(16)}, "selector": d}],
+                        "fill": [{"properties": {"show": lit(True)}},
+                                 {"properties": {"fillColor": color(SIDE2 if active else SIDE), "transparency": lit(0)},
+                                  "selector": d}],
+                        "outline": [{"properties": {"show": lit(False)}}]},
+            "visualContainerObjects": flat({"visualLink": props(show=True, type="PageNavigation", navigationSection=target),
+                                            "title": title(None, show=False)}),
+            "drillFilterOtherVisuals": True}
+
+
 def textbox(runs_by_para):
     paras = [{"textRuns": [{"value": v, "textStyle": {"fontFamily": f, "fontSize": f"{s}pt", "color": c}}
                            for v, f, s, c in para]} for para in runs_by_para]
@@ -404,20 +454,16 @@ def textbox(runs_by_para):
             "visualContainerObjects": flat()}
 
 
-def rule():
-    """Hairline separator: an empty textbox filled with the separator colour."""
-    return {"visualType": "textbox", "objects": {"general": [{"properties": {"paragraphs": []}}]},
-            "visualContainerObjects": flat({"background": props(show=True, color=color(LINE), transparency=0)})}
-
-
 def kpi_card(measure, label):
     """Flat KPI: text value ("No data" when empty) over a small grey label."""
     return {"visualType": "card",
             "query": {"queryState": {"Values": {"projections": [proj(meas(f"KPI · {measure}"), label)]}}},
-            "objects": {"labels": props(color=color(NAVY), fontSize=20, fontFamily="Segoe UI Semibold"),
+            "objects": {"labels": props(color=color(INK), fontSize=20, fontFamily="Segoe UI Semibold"),
                         "categoryLabels": props(show=True, color=color(INK2), fontSize=9, fontFamily="Segoe UI"),
                         "wordWrap": props(show=True)},
-            "visualContainerObjects": flat({"title": title(None, show=False)}), "drillFilterOtherVisuals": True}
+            "visualContainerObjects": panel({"title": title(None, show=False),
+                                             "padding": props(top=4, bottom=4, left=10, right=10)}),
+            "drillFilterOtherVisuals": True}
 
 
 def note(measure):
@@ -429,14 +475,14 @@ def note(measure):
             "visualContainerObjects": flat({"title": title(None, show=False)}), "drillFilterOtherVisuals": True}
 
 
-def slicer(field, header, group, single=False):
+def slicer(field, header, group, single=False, boxed=True):
     return {"visualType": "slicer",
             "query": {"queryState": {"Values": {"projections": [proj(field)]}}},
             "objects": {"data": props(mode="Dropdown"),
                         "selection": props(singleSelect=single, selectAllCheckboxEnabled=not single),
                         "header": props(show=True, text=header, fontColor=color(INK2), textSize=9, fontFamily="Segoe UI"),
-                        "items": props(fontColor=color(NAVY), textSize=9, fontFamily="Segoe UI")},
-            "visualContainerObjects": flat({"title": title(None, show=False)}),
+                        "items": props(fontColor=color(INK), textSize=9, fontFamily="Segoe UI")},
+            "visualContainerObjects": (panel if boxed else flat)({"title": title(None, show=False)}),
             "syncGroup": {"groupName": group, "fieldChanges": True, "filterChanges": True},
             "drillFilterOtherVisuals": True}
 
@@ -449,14 +495,14 @@ def clear_button():
                                                  "fontSize": lit(9), "fontFamily": lit("Segoe UI Semibold")}, "selector": d}],
                         "fill": [{"properties": {"show": lit(True), "fillColor": color("#FFFFFF")}, "selector": d}],
                         "outline": [{"properties": {"show": lit(True), "lineColor": color(LINE), "weight": lit(1),
-                                                    "roundEdge": lit(0)}, "selector": d}]},
+                                                    "roundEdge": lit(4)}, "selector": d}]},
             "visualContainerObjects": {"visualLink": props(show=True, type="ClearAllSlicers"),
                                        "title": title(None, show=False)},
             "drillFilterOtherVisuals": True}
 
 
 def bar(vtype, category, measures, colors, chart_title, sub=None, sort_measure=None, legend=True, label_units=0,
-        sort_category=False, category_field=None, names=None, margin=50, legend_pos="Top"):
+        sort_category=False, category_field=None, names=None, margin=50, legend_pos="Top", boxed=True):
     cat_field = category_field or col(*category)
     names = names or [None] * len(measures)
     qs = {"Category": {"projections": [dict(proj(cat_field), active=True)]},
@@ -473,7 +519,7 @@ def bar(vtype, category, measures, colors, chart_title, sub=None, sort_measure=N
                         labelDisplayUnits=label_units, labelPrecision=0),
         "legend": props(show=legend and len(measures) > 1, position=legend_pos, fontSize=8.5, labelColor=color(INK2),
                         showTitle=False, fontFamily="Segoe UI"),
-        "categoryAxis": props(showAxisTitle=False, fontSize=9, labelColor=color(NAVY), fontFamily="Segoe UI",
+        "categoryAxis": props(showAxisTitle=False, fontSize=9, labelColor=color(INK), fontFamily="Segoe UI",
                               maxMarginFactor=margin, gridlineShow=False),
         "valueAxis": props(show=False, showAxisTitle=False, gridlineShow=False),
     }
@@ -481,7 +527,7 @@ def bar(vtype, category, measures, colors, chart_title, sub=None, sort_measure=N
     if sub:
         vco["subTitle"] = subtitle(sub)
     return {"visualType": vtype, "query": query, "objects": objects,
-            "visualContainerObjects": flat(vco), "drillFilterOtherVisuals": True}
+            "visualContainerObjects": (panel if boxed else flat)(vco), "drillFilterOtherVisuals": True}
 
 
 def topn(name, entity, prop, measure, n):
@@ -505,15 +551,15 @@ def table_visual(fields, chart_title, names, sub=None):
         vco["subTitle"] = subtitle(sub)
     return {"visualType": "tableEx",
             "query": {"queryState": {"Values": {"projections": [proj(f, n) for f, n in zip(fields, names)]}}},
-            "objects": {"columnHeaders": props(fontColor=color(NAVY), fontSize=9, fontFamily="Segoe UI Semibold",
+            "objects": {"columnHeaders": props(fontColor=color(INK), fontSize=9, fontFamily="Segoe UI Semibold",
                                                backColor=color("#FFFFFF"), wordWrap=True),
-                        "values": props(fontColor=color(NAVY), fontSize=9, fontFamily="Segoe UI",
+                        "values": props(fontColor=color(INK), fontSize=9, fontFamily="Segoe UI",
                                         backColorPrimary=color("#FFFFFF"), backColorSecondary=color("#FFFFFF")),
-                        "total": props(fontColor=color(NAVY), fontSize=9, fontFamily="Segoe UI Semibold",
+                        "total": props(fontColor=color(INK), fontSize=9, fontFamily="Segoe UI Semibold",
                                        backColor=color("#FFFFFF")),
                         "grid": props(gridHorizontal=True, gridHorizontalColor=color(LINE), gridHorizontalWeight=1,
                                       gridVertical=False, outlineColor=color(LINE), rowPadding=4)},
-            "visualContainerObjects": flat(vco), "drillFilterOtherVisuals": True}
+            "visualContainerObjects": panel(vco), "drillFilterOtherVisuals": True}
 
 
 def series_value(entity, prop, value):
@@ -523,46 +569,70 @@ def series_value(entity, prop, value):
 
 
 # ---- page scaffolding (1280 x 720): header 0-100, KPI strip 108-184, body 204-612, footer 624-716
-EYEBROW = "Global AI Job Market & Skills Intelligence"
-SNAP = ("June 2026 snapshot · one point in time, not a trend · counts exclude possible duplicates · "
-        "NextGig multi-ATS postings (CC BY 4.0), not a labour-market census · OWID data not used")
-X0, X1, BODY_Y, BODY_H = 24, 1256, 204, 408
+X0, X1, BODY_Y, BODY_H = 24, 1256, 180, 434
 
 
 def header(page_title, purpose):
     return [
-        ("eyebrow", X0, 12, 700, 20, textbox([[(EYEBROW, "Segoe UI", 9, CORE)]])),
-        ("title", X0, 30, 700, 38, textbox([[(page_title, "Segoe UI Semibold", 20, NAVY)]])),
-        ("purpose", X0, 68, 700, 24, textbox([[(purpose, "Segoe UI", 10, INK2)]])),
-        ("slicer_country", 744, 18, 196, 60, slicer(col("Countries", "country_name"), "Country", "country")),
-        ("slicer_role", 956, 18, 196, 60, slicer(col("Postings", "role_family"), "Role family (from job title)", "role")),
+        ("title", X0, 10, 664, 40, textbox([[(page_title, SERIF, 20, INK)]])),
+        ("purpose", X0, 52, 664, 42, textbox([[(purpose, "Segoe UI", 10, INK2)]])),
+        ("slicer_country", 704, 18, 170, 60, slicer(col("Countries", "country_name"), "Country", "country")),
+        ("slicer_role", 886, 18, 266, 60, slicer(col("Postings", "role_family"), "Role family (from job title)", "role")),
         ("clear", 1168, 46, 88, 28, clear_button()),
-        ("rule_top", X0, 100, X1 - X0, 1, rule()),
     ]
 
 
 def kpis(items):
-    """Flat KPI strip with hairline dividers between values and a rule underneath."""
-    w = (X1 - X0) / len(items)
+    """One white KPI panel per value, 12 px apart."""
+    gap = 12
+    w = (X1 - X0 - gap * (len(items) - 1)) / len(items)
     out = []
     for i, (m, lbl) in enumerate(items):
         assert m in KPI_KIND, m
-        out.append((f"kpi{i}", round(X0 + i * w), 110, round(w), 72, kpi_card(m, lbl)))
-        if i:
-            out.append((f"kpi_div{i}", round(X0 + i * w), 122, 1, 48, rule()))
-    return out + [("rule_kpi", X0, 190, X1 - X0, 1, rule())]
+        out.append((f"kpi{i}", round(X0 + i * (w + gap)), 100, round(w), 70, kpi_card(m, lbl)))
+    return out
 
 
 def footer(takeaways, note_measure):
     paras = [[("Unfiltered insights · full snapshot", "Segoe UI Semibold", 9, CORE)]]
-    paras += [[("–  " + t, "Segoe UI", 9, NAVY)] for t in takeaways]
+    paras += [[("–  " + t, "Segoe UI", 8.5, INK)] for t in takeaways]
     return [
-        ("rule_foot", X0, 622, X1 - X0, 1, rule()),
-        ("takeaways", X0, 628, 760, 66, textbox(paras)),
-        ("note_head", 808, 628, 448, 18, textbox([[("Sample and limitations · follows the filters", "Segoe UI Semibold", 9, CORE)]])),
-        ("note", 808, 646, 448, 52, note(note_measure)),
-        ("snapshot", X0, 700, X1 - X0, 16, textbox([[(SNAP, "Segoe UI", 8, INK2)]])),
+        ("foot_bg1", X0, 626, 816, 88, panel_bg()),
+        ("takeaways", X0 + 12, 632, 792, 78, textbox(paras)),
+        ("foot_bg2", 852, 626, X1 - 852, 88, panel_bg()),
+        ("note_head", 864, 632, X1 - 876, 18, textbox([[("Sample and limitations · follows the filters", "Segoe UI Semibold", 9, CORE)]])),
+        ("note", 864, 650, X1 - 876, 62, note(note_measure)),
     ]
+
+
+# ---- sidebar (fixed, 0-200 px) and the content area it leaves (216-1264 px)
+SIDEBAR_W, CX0, CX1 = 200, 216, 1264
+NAV = [("market", "Market Overview"), ("skills", "Skills Intelligence"), ("salary", "Salary Intelligence"),
+       ("career", "Career Opportunities")]
+
+
+def sidebar(active):
+    out = [("nav_bg", 0, 0, SIDEBAR_W, 720, shape(SIDE)),
+           ("nav_brand", 16, 14, 176, 70, textbox([[("GLOBAL AI JOB MARKET", "Segoe UI Semibold", 8, SIDE_INK)],
+                                                    [("Skills Intelligence", SERIF, 16, PAPER)]])),
+           ("nav_label", 16, 96, 176, 20, textbox([[("REPORT PAGES", "Segoe UI Semibold", 8, SIDE_INK)]]))]
+    for i, (pid, label) in enumerate(NAV):
+        y = 120 + i * 46
+        out.append((f"nav_{i}", 8, y, 184, 38, nav_button(label, pid, pid == active)))
+        if pid == active:
+            out.append((f"nav_active_{i}", 8, y, 4, 38, shape(PAPER)))
+    out.append(("nav_footer", 16, 576, 176, 136, textbox(
+        [[("June 2026 snapshot · one point in time, not a trend", "Segoe UI", 8, SIDE_INK)],
+         [("Counts exclude possible duplicates", "Segoe UI", 8, SIDE_INK)],
+         [("Source: NextGig multi-ATS postings (CC BY 4.0), not a labour-market census", "Segoe UI", 8, SIDE_INK)],
+         [("OWID data not used", "Segoe UI", 8, SIDE_INK)]])))
+    return out
+
+
+def to_content(x, w):
+    """Pages are laid out on the original 24-1256 grid; squeeze that grid into the area right of the sidebar."""
+    k = (CX1 - CX0) / (X1 - X0)
+    return round(CX0 + (x - X0) * k), round(w * k)
 
 
 SEG3 = ["Core AI", "Broad AI only", "Not AI"]
@@ -581,14 +651,14 @@ PAGES.append(("market", "Market Overview", header(
     ("Broad AI only postings", "Broad AI only postings"),
     ("Employers with core AI postings", "Employers with core AI postings"),
 ]) + [
-    ("roles", X0, BODY_Y, X1 - X0, 148, bar("clusteredColumnChart", ("Postings", "role_family"),
+    ("roles", X0, BODY_Y, X1 - X0, 156, bar("clusteredColumnChart", ("Postings", "role_family"),
                                             ["Core AI postings", "Broad AI only postings"], [CORE, BROAD],
                                             "AI postings by role family (assigned from the job title)", None,
                                             sort_measure="Core AI postings", names=SEG3[:2], legend_pos="Right")),
-    ("countries", X0, 362, 592, 250, bar("clusteredBarChart", ("Countries", "country_name"),
+    ("countries", X0, BODY_Y + 168, 592, BODY_H - 168, bar("clusteredBarChart", ("Countries", "country_name"),
                                          ["Core AI postings (known country)"], [CORE],
                                          "Top 10 countries · core AI postings", sort_measure="Core AI postings (known country)")),
-    ("employers", 664, 362, 592, 250, bar("clusteredBarChart", ("Companies", "company_name"),
+    ("employers", 664, BODY_Y + 168, 592, BODY_H - 168, bar("clusteredBarChart", ("Companies", "company_name"),
                                           ["Core AI postings"], [CORE],
                                           "Top 10 employers · core AI postings", sort_measure="Core AI postings")),
 ] + footer([
@@ -614,12 +684,13 @@ PAGES.append(("skills", "Skills Intelligence", header(
     ("broad_skills", 420, BODY_Y, 380, BODY_H, bar("clusteredBarChart", ("Skills", "skill_name"), ["Broad AI only skill %"], [BROAD],
                                                    "Top 15 skills · broad AI only", meas("Broad skills subtitle"),
                                                    sort_measure="Broad AI only skill %")),
-    ("explorer_rule", 828, BODY_Y, 1, BODY_H, rule()),
-    ("explorer_head", 856, BODY_Y, 400, 22, textbox([[("Skill combination explorer", "Segoe UI Semibold", 10.5, NAVY)]])),
-    ("anchor", 856, 228, 400, 56, slicer(col("AnchorSkill", "anchor_skill"), "Pick a skill (default Python)",
-                                         "anchor", single=True)),
-    ("combos", 856, 296, 400, 316, bar("clusteredBarChart", ("Skills", "skill_name"), ["Co-listed %"], [CORE],
-                                       meas("Combination title"), meas("Combination subtitle"), sort_measure="Co-listed %")),
+    ("explorer_bg", 840, BODY_Y, X1 - 840, BODY_H, panel_bg()),
+    ("explorer_head", 854, BODY_Y + 8, X1 - 868, 22, textbox([[("Skill combination explorer", "Segoe UI Semibold", 10.5, INK)]])),
+    ("anchor", 854, BODY_Y + 32, X1 - 868, 56, slicer(col("AnchorSkill", "anchor_skill"), "Pick a skill (default Python)",
+                                                    "anchor", single=True, boxed=False)),
+    ("combos", 854, BODY_Y + 96, X1 - 868, BODY_H - 104, bar("clusteredBarChart", ("Skills", "skill_name"), ["Co-listed %"], [CORE],
+                                       meas("Combination title"), meas("Combination subtitle"), sort_measure="Co-listed %",
+                                       boxed=False)),
 ] + footer([
     "Python is listed in 46% of core AI postings that list skills (15× the snapshot rate); Python + SQL is the top pair (13.6%).",
     "Deployment skills (AWS, CI/CD, Kubernetes, MLOps) appear about as often as modelling frameworks.",
@@ -633,18 +704,17 @@ PAGES.append(("salary", "Salary Intelligence", header(
     "Salary Intelligence",
     "Median advertised annual salary (USD range midpoint). US-heavy coverage; advertised ranges, not actual pay."
 ) + kpis([
-    ("Core AI median salary", "Core AI · median annual (USD)"),
-    ("Broad AI only median salary", "Broad AI only · median annual (USD)"),
-    ("Not AI median salary", "Not AI · median annual (USD)"),
-    ("Core AI salary coverage", "Core AI postings with a usable salary"),
+    ("Core AI median salary", "Core AI · median annual"),
+    ("Broad AI only median salary", "Broad AI only · median annual"),
+    ("Not AI median salary", "Not AI · median annual"),
+    ("Core AI salary coverage", "Core AI with a usable salary"),
     ("US share of annual salaries", "Annual salaries from US postings"),
 ]) + [
-    ("by_level", X0, BODY_Y, 456, BODY_H, bar("clusteredBarChart", ("Postings", "job_level"),
+    ("by_level", X0, BODY_Y, 376, BODY_H, bar("clusteredBarChart", ("Postings", "job_level"),
                                               [f"{s} median salary (n≥30)" for s in SEG3], C3,
                                               "Median annual salary by job level", "Groups with n ≥ 30 only; smaller groups are hidden",
                                               sort_category=True, names=SEG3, label_units=1000)),
-    ("level_rule", 504, BODY_Y, 1, BODY_H, rule()),
-    ("by_role", 532, BODY_Y, 724, BODY_H, table_visual(
+    ("by_role", 412, BODY_Y, 844, BODY_H, table_visual(
         [col("Postings", "role_family")] + [meas(m) for s in SEG3 for m in (f"{s} median salary (flagged)", f"{s} salary n")],
         "Median annual salary by role family",
         ["Role family", "Core AI median", "n", "Broad AI only median", "n ", "Not AI median", "n  "],
@@ -656,7 +726,7 @@ PAGES.append(("salary", "Salary Intelligence", header(
 ], "Salary note"), {}))
 
 # ---- Page 4: Career Opportunities — tall level mix, experience chart above the remote / eligibility pair
-ELIG = [("Worldwide (WW)", CORE, "#FFFFFF"), ("One country or region", BROAD, "#FFFFFF"), ("Not stated", NOTAI, NAVY)]
+ELIG = [("Worldwide (WW)", CORE, "#FFFFFF"), ("One country or region", BROAD, "#FFFFFF"), ("Not stated", NOTAI, INK)]
 PAGES.append(("career", "Career Opportunities", header(
     "Career Opportunities",
     "Entry-level openings, experience asked and remote work. Fully remote is not the same as eligible worldwide."
@@ -667,13 +737,12 @@ PAGES.append(("career", "Career Opportunities", header(
     ("Broad AI only remote share", "Broad AI only · fully remote"),
     ("Not AI remote share", "Not AI · fully remote"),
 ]) + [
-    ("levels", X0, BODY_Y, 400, BODY_H, bar("clusteredBarChart", ("Postings", "job_level"), [f"{s} % by level" for s in SEG3], C3,
+    ("levels", X0, BODY_Y, 316, BODY_H, bar("clusteredBarChart", ("Postings", "job_level"), [f"{s} % by level" for s in SEG3], C3,
                                             "Job level mix", "% of postings with a known job level", sort_category=True, names=SEG3)),
-    ("career_rule", 448, BODY_Y, 1, BODY_H, rule()),
-    ("years", 476, BODY_Y, 780, 168, bar("clusteredColumnChart", ("Postings", "years_band"), [f"{s} % by years" for s in SEG3], C3,
+    ("years", 352, BODY_Y, 480, 211, bar("clusteredColumnChart", ("Postings", "years_band"), [f"{s} % by years" for s in SEG3], C3,
                                          "Years of experience asked", "% of postings that state a years requirement",
                                          sort_category=True, names=SEG3)),
-    ("eligibility", 476, 388, 372, 224, {
+    ("eligibility", 352, BODY_Y + 223, 480, 211, {
         "visualType": "hundredPercentStackedBarChart",
         "query": {"queryState": {
             "Category": {"projections": [dict(proj(col("Postings", "work_model")), active=True)]},
@@ -686,12 +755,12 @@ PAGES.append(("career", "Career Opportunities", header(
                               + [{"properties": {"color": color(t)},
                                   "selector": series_value("Postings", "eligibility_scope", v)} for v, _, t in ELIG],
                     "legend": props(show=True, position="Top", fontSize=8.5, labelColor=color(INK2), showTitle=False),
-                    "categoryAxis": props(showAxisTitle=False, fontSize=9, labelColor=color(NAVY)),
+                    "categoryAxis": props(showAxisTitle=False, fontSize=9, labelColor=color(INK)),
                     "valueAxis": props(show=False, showAxisTitle=False, gridlineShow=False)},
-        "visualContainerObjects": flat({"title": title("Remote is not worldwide"),
+        "visualContainerObjects": panel({"title": title("Remote is not worldwide"),
                                         "subTitle": subtitle("Eligibility label by work model · AI-related postings")}),
         "drillFilterOtherVisuals": True}),
-    ("remote_country", 876, 388, 380, 224, bar("clusteredBarChart", ("Countries", "country_name"),
+    ("remote_country", 844, BODY_Y, 412, BODY_H, bar("clusteredBarChart", ("Countries", "country_name"),
                                                ["AI-related remote % (n≥30)", "Not AI remote % (same countries)"], [CORE, NOTAI],
                                                "Fully remote share by country", "Countries with ≥ 30 AI-related postings of known work model",
                                                sort_measure="AI-related remote % (n≥30)", names=["AI-related", "Not AI"])),
@@ -717,20 +786,20 @@ base_src = Path(r"C:\Program Files\WindowsApps\Microsoft.MicrosoftPowerBIDesktop
                 r"\bin\WebView2Resources\minerva\sharedresources\BaseThemes") / f"{BASE}.json"
 (RP / "StaticResources/SharedResources/BaseThemes").mkdir(parents=True, exist_ok=True)
 shutil.copy(base_src, RP / f"StaticResources/SharedResources/BaseThemes/{BASE}.json")
-THEME = "AIJobMarketCorporate.json"
+THEME = "AIJobMarketSalmonPaper.json"
 wjson(RP / f"StaticResources/RegisteredResources/{THEME}", {
-    "name": "AI Job Market Corporate",
-    "dataColors": [CORE, BROAD, NOTAI, NAVY, "#7FC4C7", "#8FA9D6", INK2, "#D9DFE6"],
-    "background": "#FFFFFF", "foreground": NAVY, "tableAccent": CORE,
+    "name": "AI Job Market Salmon Paper",
+    "dataColors": [CORE, BROAD, NOTAI, INK, "#5B8DBE", "#C26A85", INK2, "#E3D5C8"],
+    "background": PANEL, "foreground": INK, "tableAccent": CORE,
     "textClasses": {
-        "callout": {"fontSize": 20, "fontFace": "Segoe UI Semibold", "color": NAVY},
-        "title": {"fontSize": 10.5, "fontFace": "Segoe UI Semibold", "color": NAVY},
-        "header": {"fontSize": 10, "fontFace": "Segoe UI Semibold", "color": NAVY},
+        "callout": {"fontSize": 20, "fontFace": "Segoe UI Semibold", "color": INK},
+        "title": {"fontSize": 10.5, "fontFace": "Segoe UI Semibold", "color": INK},
+        "header": {"fontSize": 10, "fontFace": "Segoe UI Semibold", "color": INK},
         "label": {"fontSize": 9, "fontFace": "Segoe UI", "color": INK2},
     },
     "visualStyles": {
-        "page": {"*": {"background": [{"color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
-                       "outspace": [{"color": {"solid": {"color": "#FFFFFF"}}}]}},
+        "page": {"*": {"background": [{"color": {"solid": {"color": PAPER}}, "transparency": 0}],
+                       "outspace": [{"color": {"solid": {"color": PAPER}}}]}},
         "*": {"*": {"border": [{"show": False}], "dropShadow": [{"show": False}],
                     "background": [{"show": False}]}}},
 })
@@ -756,8 +825,12 @@ for pid, display, visuals, filters in PAGES:
     wjson(RP / f"definition/pages/{pid}/page.json", {
         "$schema": f"{S}/page/2.1.0/schema.json", "name": pid, "displayName": display,
         "displayOption": "FitToPage", "height": 720, "width": 1280,
-        "objects": {"background": props(color=color("#FFFFFF"), transparency=0)}})
-    for z, (vid, x, y, w, h, visual) in enumerate(visuals):
+        "objects": {"background": props(color=color(PAPER), transparency=0)}})
+    placed = sidebar(pid)
+    for vid, x, y, w, h, visual in visuals:
+        cx, cw = to_content(x, w)
+        placed.append((vid, cx, y, cw, h, visual))
+    for z, (vid, x, y, w, h, visual) in enumerate(placed):
         name = f"{pid}_{vid}"
         wjson(RP / f"definition/pages/{pid}/visuals/{name}/visual.json",
               container(name, x, y, w, h, z, visual, filters.get(vid)))

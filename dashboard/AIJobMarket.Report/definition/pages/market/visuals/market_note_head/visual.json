@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "market_note_head",
   "position": {
-    "x": 808,
-    "y": 628,
-    "z": 22000,
+    "x": 931,
+    "y": 632,
+    "z": 25000,
     "height": 18,
-    "width": 448,
-    "tabOrder": 22000
+    "width": 323,
+    "tabOrder": 25000
   },
   "visual": {
     "visualType": "textbox",
@@ -23,7 +23,7 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "9pt",
-                      "color": "#087F8C"
+                      "color": "#0F5499"
                     }
                   }
                 ]

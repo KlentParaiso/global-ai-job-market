@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "market_takeaways",
   "position": {
-    "x": 24,
-    "y": 628,
-    "z": 21000,
-    "height": 66,
-    "width": 760,
-    "tabOrder": 21000
+    "x": 226,
+    "y": 632,
+    "z": 23000,
+    "height": 78,
+    "width": 674,
+    "tabOrder": 23000
   },
   "visual": {
     "visualType": "textbox",
@@ -23,7 +23,7 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "9pt",
-                      "color": "#087F8C"
+                      "color": "#0F5499"
                     }
                   }
                 ]
@@ -34,8 +34,8 @@
                     "value": "–  1.6% of distinct postings are core AI (1,663); another 1.5% are broad AI only (1,551).",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "9pt",
-                      "color": "#182230"
+                      "fontSize": "8.5pt",
+                      "color": "#33302E"
                     }
                   }
                 ]
@@ -46,8 +46,8 @@
                     "value": "–  AI/ML engineering titles hold 35% of core AI; broad-AI-only roles sit mainly in sales, management and engineering.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "9pt",
-                      "color": "#182230"
+                      "fontSize": "8.5pt",
+                      "color": "#33302E"
                     }
                   }
                 ]
@@ -58,8 +58,8 @@
                     "value": "–  The US holds half of core AI postings with a known country; ten employers account for 19% of core AI postings.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "9pt",
-                      "color": "#182230"
+                      "fontSize": "8.5pt",
+                      "color": "#33302E"
                     }
                   }
                 ]

@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "skills_anchor",
   "position": {
-    "x": 856,
-    "y": 228,
-    "z": 19000,
+    "x": 922,
+    "y": 212,
+    "z": 22000,
     "height": 56,
-    "width": 400,
-    "tabOrder": 19000
+    "width": 330,
+    "tabOrder": 22000
   },
   "visual": {
     "visualType": "slicer",
@@ -89,7 +89,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#5B6573'"
+                      "Value": "'#66605C'"
                     }
                   }
                 }
@@ -120,7 +120,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#182230'"
+                      "Value": "'#33302E'"
                     }
                   }
                 }
@@ -160,7 +160,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#182230'"
+                      "Value": "'#33302E'"
                     }
                   }
                 }

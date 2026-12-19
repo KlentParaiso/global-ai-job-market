@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "skills_explorer_head",
   "position": {
-    "x": 856,
-    "y": 204,
-    "z": 18000,
+    "x": 922,
+    "y": 188,
+    "z": 21000,
     "height": 22,
-    "width": 400,
-    "tabOrder": 18000
+    "width": 330,
+    "tabOrder": 21000
   },
   "visual": {
     "visualType": "textbox",
@@ -23,7 +23,7 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "10.5pt",
-                      "color": "#182230"
+                      "color": "#33302E"
                     }
                   }
                 ]

@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "career_takeaways",
   "position": {
-    "x": 24,
-    "y": 628,
-    "z": 23000,
-    "height": 66,
-    "width": 760,
-    "tabOrder": 23000
+    "x": 226,
+    "y": 632,
+    "z": 24000,
+    "height": 78,
+    "width": 674,
+    "tabOrder": 24000
   },
   "visual": {
     "visualType": "textbox",
@@ -23,7 +23,7 @@
                     "textStyle": {
                       "fontFamily": "Segoe UI Semibold",
                       "fontSize": "9pt",
-                      "color": "#087F8C"
+                      "color": "#0F5499"
                     }
                   }
                 ]
@@ -34,8 +34,8 @@
                     "value": "–  7.7% of core AI postings with a known level are intern or entry-level, vs 28.4% of non-AI; 4% of those stating years ask 0–1.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "9pt",
-                      "color": "#182230"
+                      "fontSize": "8.5pt",
+                      "color": "#33302E"
                     }
                   }
                 ]
@@ -46,8 +46,8 @@
                     "value": "–  25% of core AI postings are fully remote vs 6% of non-AI (software & data engineering titles: AI-related 35% vs 15%).",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "9pt",
-                      "color": "#182230"
+                      "fontSize": "8.5pt",
+                      "color": "#33302E"
                     }
                   }
                 ]
@@ -58,8 +58,8 @@
                     "value": "–  'Worldwide (WW)' is an eligibility label, not a remote flag: it appears on on-site jobs; 75% of remote postings state none.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
-                      "fontSize": "9pt",
-                      "color": "#182230"
+                      "fontSize": "8.5pt",
+                      "color": "#33302E"
                     }
                   }
                 ]
