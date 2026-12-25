@@ -3,11 +3,11 @@
   "name": "skills_kpis",
   "position": {
     "x": 20,
-    "y": 113,
-    "z": 13000,
+    "y": 116,
+    "z": 14000,
     "width": 1240,
     "height": 62,
-    "tabOrder": 13000
+    "tabOrder": 14000
   },
   "visual": {
     "visualType": "cardVisual",

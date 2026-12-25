@@ -220,7 +220,7 @@ MEASURES += [(f"KPI · {m}", f"VAR v = [{m}]\nRETURN " + (KPI_FMT[k] if k == "n"
 
 
 def sample_line(measure: str, what: str) -> str:
-    return (f'VAR n = [{measure}] + 0\nRETURN "Job postings collected in June 2026 from employers\' hiring systems"\n'
+    return (f'VAR n = [{measure}] + 0\nRETURN "Job postings from employers\' hiring systems, June 2026"\n'
             f'    & IF ( n < 30, ". {what}: " & n & ", too few to compare", "" )')
 
 
@@ -234,8 +234,8 @@ def top_skill(seg: str, text: str) -> str:  # ALL also removes the chart's Top N
             f'    "Top skill in {text}: " & MAXX ( t, Skills[skill_name] ) & ", " & FORMAT ( MAXX ( t, [@p] ), "0%" ), "No {text} postings with skills in this selection" )')
 
 
-def other(measure: str, before: str = "") -> str:
-    return f'"{before}Not AI: " & IF ( ISBLANK ( [{measure}] ), "no data", FORMAT ( [{measure}], "0.0%" ) )'
+def other(measure: str, base: str) -> str:
+    return f'"Not AI: " & IF ( ISBLANK ( [{measure}] ), "no data", FORMAT ( [{measure}], "0.0%" ) ) & ". {base} only"'
 
 
 DISPLAY = {
@@ -244,20 +244,19 @@ DISPLAY = {
     "Context distinct": '"June 2026, possible duplicates left out"',
     "Context core": 'FORMAT ( [Core AI share] + 0, "0.0%" ) & " of distinct postings"',
     "Context broad": 'FORMAT ( [Broad AI only share] + 0, "0.0%" ) & " of distinct postings"',
-    "Context pay": 'VAR n = [Core AI salary n] + 0\nRETURN IF ( n < 30, "n = " & n & ", too few to compare", "Not AI: " & FORMAT ( [Not AI median salary], "$#,0" ) )',
-    "Context entry": other("Not AI entry-level share", "With interns. "),
+    "Context pay": 'VAR n = [Core AI salary n] + 0\nRETURN IF ( n < 30, "n = " & n & ", too few to compare", "Not AI: " & FORMAT ( [Not AI median salary], "$#,0" ) & ". Stated pay only" )',
+    "Context entry": other("Not AI entry-level share", "Known levels"),
     "Title roles":
         'VAR t = TOPN ( 1, ADDCOLUMNS ( VALUES ( Postings[role_family] ), "@n", [Core AI postings] ), [@n], DESC, Postings[role_family], ASC )\n'
         'RETURN IF ( [Core AI postings] > 0,\n'
         '    MAXX ( t, Postings[role_family] ) & ": " & FORMAT ( DIVIDE ( MAXX ( t, [@n] ), [Core AI postings] ), "0%" ) & " of core AI postings",\n'
         '    "No core AI postings in this selection" )',
     "Title countries":
-        'VAR known = CALCULATE ( [Core AI postings], KEEPFILTERS ( Countries[country_iso3] <> "UNK" ) )\n'
         'VAR t = TOPN ( 1, ADDCOLUMNS ( VALUES ( Countries[country_name] ), "@n", [Core AI postings (known country)] ), [@n], DESC, Countries[country_name], ASC )\n'
-        'RETURN IF ( known > 0, MAXX ( t, Countries[country_name] ) & ": " & FORMAT ( DIVIDE ( MAXX ( t, [@n] ), known ), "0%" ) & " of core AI postings",\n'
+        'RETURN IF ( MAXX ( t, [@n] ) > 0, MAXX ( t, Countries[country_name] ) & ": " & FORMAT ( DIVIDE ( MAXX ( t, [@n] ), [Core AI postings] ), "0%" ) & " of core AI postings",\n'
         '    "No core AI postings with a known country" )',
     "Subtitle countries":
-        'VAR u = [Core AI country unknown %]\nRETURN "Top 10 countries" & IF ( u > 0, ". " & FORMAT ( u, "0%" ) & " of postings state none", "" )',
+        'VAR u = [Core AI country unknown %]\nRETURN "Top 10 countries" & IF ( u > 0, ". " & FORMAT ( u, "0%" ) & " of core AI postings state no country", "" )',
     # the Top N filter of the chart also reaches its title, so these two remove it first
     "Title employers":
         'VAR total = CALCULATE ( [Core AI postings], REMOVEFILTERS ( Companies ) )\n'
@@ -268,9 +267,9 @@ DISPLAY = {
     # ---- skills
     "Sample skills":
         'VAR n = [Core AI postings with skills] + 0\nVAR c = [Core AI postings with anchor skill] + 0\n'
-        'RETURN "Job postings collected in June 2026 from employers\' hiring systems"\n'
+        'RETURN "Job postings from employers\' hiring systems, June 2026"\n'
         '    & SWITCH ( TRUE (), n < 30, ". Core AI postings with skills: " & n & ", too few to compare",\n'
-        '        c < 30, ". Postings that list " & [Selected anchor skill] & ": " & c & ", too few to compare", "" )',
+        '        c < 30, ". Postings that list the chosen skill: " & c & ", too few to compare", "" )',
     "Context core skills": 'FORMAT ( DIVIDE ( [Core AI postings with skills] + 0, [Core AI postings], 0 ), "0%" ) & " of core AI postings"',
     "Context broad skills": 'FORMAT ( DIVIDE ( [Broad AI only postings with skills] + 0, [Broad AI only postings], 0 ), "0%" ) & " of broad AI only postings"',
     "Context chosen skill": '"Chosen skill: " & [Selected anchor skill]',
@@ -305,20 +304,19 @@ DISPLAY = {
         '    "No role family has enough postings to compare" )',
     # ---- careers
     "Sample career": sample_line("Core AI postings", "Core AI postings"),
-    "Context years": other("Not AI 0-1 years share"),
-    "Context remote": other("Not AI remote share"),
+    "Context years": other("Not AI 0-1 years share", "Stated years"),
+    "Context remote": other("Not AI remote share", "Known work models"),
     "Context broad remote":
         '"of " & FORMAT ( CALCULATE ( [Broad AI only postings], Postings[work_model] <> "Unknown" ) + 0, "#,0" ) & " with a known work model"',
     "Context worldwide": '"of " & FORMAT ( CALCULATE ( [AI-related postings], Postings[work_model] = "Remote" ) + 0, "#,0" ) & " fully remote AI postings"',
     "Title levels":
         'VAR t = TOPN ( 1, ADDCOLUMNS ( VALUES ( Postings[job_level] ), "@p", CALCULATE ( [Core AI % by level] ) ), [@p], DESC, Postings[job_level], ASC )\n'
-        'RETURN IF ( MAXX ( t, [@p] ) > 0, "Most common level in core AI: " & MAXX ( t, Postings[job_level] ) & ", " & FORMAT ( MAXX ( t, [@p] ), "0%" ),\n'
+        'RETURN IF ( MAXX ( t, [@p] ) > 0, "Most common known level in core AI: " & MAXX ( t, Postings[job_level] ) & ", " & FORMAT ( MAXX ( t, [@p] ), "0%" ),\n'
         '    "No core AI postings with a known job level" )',
     "Title years":
         'VAR c = CALCULATE ( [Core AI % by years], Postings[years_band] = "5-9 years" ) + CALCULATE ( [Core AI % by years], Postings[years_band] = "10+ years" )\n'
-        'VAR o = CALCULATE ( [Not AI % by years], Postings[years_band] = "5-9 years" ) + CALCULATE ( [Not AI % by years], Postings[years_band] = "10+ years" )\n'
         'RETURN IF ( ISBLANK ( c ), "No core AI postings ask for 5 or more years",\n'
-        '    "5 or more years: " & FORMAT ( c, "0%" ) & " of core AI jobs, " & FORMAT ( o + 0, "0%" ) & " of others" )',
+        '    "Core AI jobs that state years: " & FORMAT ( c, "0%" ) & " ask for 5 or more" )',
     "Title worldwide":
         'VAR n = CALCULATE ( [AI-related postings], Postings[work_model] = "Remote" )\n'
         'VAR x = CALCULATE ( [AI-related postings], Postings[work_model] = "Remote", Postings[eligibility_scope] = "Not stated" )\n'
@@ -605,10 +603,10 @@ def frame(report, pages, active, question, sample, filters, kpis, notes):
         x += w + 12
     return out + [
         ("clear", R - 76, 74, 76, 24, button("Clear filters", {"type": "ClearAllSlicers"}, ACCENT, SEMI, "right")),
-        ("rule_kpis", L, 112, W, 1, rule(INK)),
-        ("kpis", L - 12, 113, W + 24, 62, cards([(m, n) for m, n, _ in kpis], 20, INK, SEMI, True)),
-        ("kpi_context", L - 12, 168, W + 24, 26, cards([(c, None) for *_, c in kpis], 9, INK2, REG)),
-        ("rule_body", L, 196, W, 1, rule()), ("rule_foot", L, 680, W, 1, rule()),
+        ("rule_kpis", L, 107, W, 1, rule(INK)),
+        ("kpi_context", L - 12, 168, W + 24, 26, cards([(c, None) for *_, c in kpis], 9, INK2, REG)),  # below the figures: its empty top would cover them
+        ("kpis", L - 12, 116, W + 24, 62, cards([(m, n) for m, n, _ in kpis], 20, INK, SEMI, True)),
+        ("rule_body", L, 199, W, 1, rule()), ("rule_foot", L, 680, W, 1, rule()),
         ("notes", L, 685, W, 32, textbox([(n, REG, 8, INK2) for n in notes]))]
 
 
@@ -657,7 +655,7 @@ def page(pid, question, kpis, visuals, notes, filters=None):
 
 
 page("market", "How much of the job market is AI work, and who is hiring?", [
-    ("Distinct postings", "Distinct job postings", "Context distinct"),
+    ("Distinct postings", "Distinct job postings (estimated)", "Context distinct"),
     ("Core AI postings", "Core AI postings", "Context core"),
     ("Broad AI only postings", "Broad AI only postings", "Context broad"),
     ("Core AI median salary", "Median core AI pay (US$ a year)", "Context pay"),
@@ -674,7 +672,7 @@ page("market", "How much of the job market is AI work, and who is hiring?", [
     ("employers", 918, 206, 330, 468, bars(
         EMPLOYER, ["Core AI postings"], meas("Title employers"), meas("Subtitle employers"),
         "Bar chart of the ten employers with the most core AI postings", sort="Core AI postings", gap=45, margin=50)),
-], [GROUPS + " Pay is the midpoint of the advertised range.", SOURCE],
+], [GROUPS + " Pay is the midpoint of the advertised range. Entry level includes interns.", SOURCE],
     {"employers": [topn(EMPLOYER, "Core AI postings", 10)]})
 
 page("skills", "Which skills do AI postings ask for?", [
@@ -757,7 +755,7 @@ page("career", "How open are AI jobs to newcomers and to remote work?", [
     ("rule_2", 852, 206, 1, 464, rule()),
     ("remote_country", 868, 206, 380, 468, bars(
         COUNTRY, ["AI-related remote % (n≥30)", "Not AI remote % (same countries)"], meas("Title remote countries"),
-        "% fully remote. Countries with 30 or more AI postings.",
+        "% fully remote where the work model is known. 30+ AI postings.",
         "Bar chart of the fully remote share by country for AI and other postings", (ACCENT, GREY), ["AI (core and broad)", "Not AI"],
         "AI-related remote % (n≥30)", gap=25)),
 ], ["Core AI: the title names AI, or the posting asks for AI-building skills. Broad AI only: the posting asks only for AI use or adjacent skills. "

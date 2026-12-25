@@ -538,7 +538,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'% fully remote. Countries with 30 or more AI postings.'"
+                  "Value": "'% fully remote where the work model is known. 30+ AI postings.'"
                 }
               }
             },

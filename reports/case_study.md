@@ -42,7 +42,7 @@ Career changers, training providers and career advisers need to know where AI jo
 |---|---|---|
 | 1 | **AI is a specialist niche in this snapshot.** | 1.6% of distinct postings are core AI (1,663) and another 1.5% are broad AI only (1,551). |
 | 2 | **Core AI is engineering work; AI-tool skills have spread into business roles.** | AI/ML engineering titles are 35% of core AI. Broad-AI-only postings sit in sales (23%), engineering (21%) and leadership (20%). |
-| 3 | **Demand is concentrated.** | The US holds 50% of core AI postings with a known country. Ten employers hold 19% of core AI postings (Google 92, Accenture 44). |
+| 3 | **Demand is concentrated.** | The US holds 50% of core AI postings with a known country (45% of all core AI postings). Ten employers hold 19% of core AI postings (Google 92, Accenture 44). |
 | 4 | **Python plus production skills, not modelling alone.** | Python appears in 46% of core AI postings that list skills, and Python + SQL is the top pair (13.6%). AWS, CI/CD, Kubernetes and MLOps each appear in 8–10%. |
 | 5 | **AI postings advertise much higher pay, even within the same level.** | Median advertised annual salary: core AI $177,350 (n=582), broad AI only $163,500 (n=574), not AI $100,000 (n=15,127). Mid level: $168,000 vs $97,500. 90% of usable salaries are from US postings (88% for core AI). |
 | 6 | **Entry-level AI openings are scarce.** | 7.7% of core AI postings with a known level are intern or entry-level, vs 28.4% of non-AI postings. Only 4% of those stating years ask for 0–1. |

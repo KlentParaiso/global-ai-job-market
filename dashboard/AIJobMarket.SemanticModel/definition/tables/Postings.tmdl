@@ -672,7 +672,7 @@ table Postings
 
 	measure 'Sample market' = ```
 			VAR n = [Core AI postings] + 0
-			RETURN "Job postings collected in June 2026 from employers' hiring systems"
+			RETURN "Job postings from employers' hiring systems, June 2026"
 			    & IF ( n < 30, ". Core AI postings: " & n & ", too few to compare", "" )
 			```
 		isHidden
@@ -702,14 +702,14 @@ table Postings
 
 	measure 'Context pay' = ```
 			VAR n = [Core AI salary n] + 0
-			RETURN IF ( n < 30, "n = " & n & ", too few to compare", "Not AI: " & FORMAT ( [Not AI median salary], "$#,0" ) )
+			RETURN IF ( n < 30, "n = " & n & ", too few to compare", "Not AI: " & FORMAT ( [Not AI median salary], "$#,0" ) & ". Stated pay only" )
 			```
 		isHidden
 		displayFolder: 9 Display
 		lineageTag: aa1906cb-d49b-5c54-bef6-27b63bc53435
 
 	measure 'Context entry' = ```
-			"With interns. Not AI: " & IF ( ISBLANK ( [Not AI entry-level share] ), "no data", FORMAT ( [Not AI entry-level share], "0.0%" ) )
+			"Not AI: " & IF ( ISBLANK ( [Not AI entry-level share] ), "no data", FORMAT ( [Not AI entry-level share], "0.0%" ) ) & ". Known levels only"
 			```
 		isHidden
 		displayFolder: 9 Display
@@ -726,9 +726,8 @@ table Postings
 		lineageTag: 6463fc3f-39a8-54f7-a16b-6403968e2ffd
 
 	measure 'Title countries' = ```
-			VAR known = CALCULATE ( [Core AI postings], KEEPFILTERS ( Countries[country_iso3] <> "UNK" ) )
 			VAR t = TOPN ( 1, ADDCOLUMNS ( VALUES ( Countries[country_name] ), "@n", [Core AI postings (known country)] ), [@n], DESC, Countries[country_name], ASC )
-			RETURN IF ( known > 0, MAXX ( t, Countries[country_name] ) & ": " & FORMAT ( DIVIDE ( MAXX ( t, [@n] ), known ), "0%" ) & " of core AI postings",
+			RETURN IF ( MAXX ( t, [@n] ) > 0, MAXX ( t, Countries[country_name] ) & ": " & FORMAT ( DIVIDE ( MAXX ( t, [@n] ), [Core AI postings] ), "0%" ) & " of core AI postings",
 			    "No core AI postings with a known country" )
 			```
 		isHidden
@@ -737,7 +736,7 @@ table Postings
 
 	measure 'Subtitle countries' = ```
 			VAR u = [Core AI country unknown %]
-			RETURN "Top 10 countries" & IF ( u > 0, ". " & FORMAT ( u, "0%" ) & " of postings state none", "" )
+			RETURN "Top 10 countries" & IF ( u > 0, ". " & FORMAT ( u, "0%" ) & " of core AI postings state no country", "" )
 			```
 		isHidden
 		displayFolder: 9 Display
@@ -762,9 +761,9 @@ table Postings
 	measure 'Sample skills' = ```
 			VAR n = [Core AI postings with skills] + 0
 			VAR c = [Core AI postings with anchor skill] + 0
-			RETURN "Job postings collected in June 2026 from employers' hiring systems"
+			RETURN "Job postings from employers' hiring systems, June 2026"
 			    & SWITCH ( TRUE (), n < 30, ". Core AI postings with skills: " & n & ", too few to compare",
-			        c < 30, ". Postings that list " & [Selected anchor skill] & ": " & c & ", too few to compare", "" )
+			        c < 30, ". Postings that list the chosen skill: " & c & ", too few to compare", "" )
 			```
 		isHidden
 		displayFolder: 9 Display
@@ -849,7 +848,7 @@ table Postings
 
 	measure 'Sample salary' = ```
 			VAR n = [Core AI salary n] + 0
-			RETURN "Job postings collected in June 2026 from employers' hiring systems"
+			RETURN "Job postings from employers' hiring systems, June 2026"
 			    & IF ( n < 30, ". Core AI postings with usable pay: " & n & ", too few to compare", "" )
 			```
 		isHidden
@@ -918,7 +917,7 @@ table Postings
 
 	measure 'Sample career' = ```
 			VAR n = [Core AI postings] + 0
-			RETURN "Job postings collected in June 2026 from employers' hiring systems"
+			RETURN "Job postings from employers' hiring systems, June 2026"
 			    & IF ( n < 30, ". Core AI postings: " & n & ", too few to compare", "" )
 			```
 		isHidden
@@ -926,14 +925,14 @@ table Postings
 		lineageTag: eb165ed1-0d91-5986-a975-cc7a102c14c5
 
 	measure 'Context years' = ```
-			"Not AI: " & IF ( ISBLANK ( [Not AI 0-1 years share] ), "no data", FORMAT ( [Not AI 0-1 years share], "0.0%" ) )
+			"Not AI: " & IF ( ISBLANK ( [Not AI 0-1 years share] ), "no data", FORMAT ( [Not AI 0-1 years share], "0.0%" ) ) & ". Stated years only"
 			```
 		isHidden
 		displayFolder: 9 Display
 		lineageTag: 741ff603-fe6e-5879-aea4-28ae51511af1
 
 	measure 'Context remote' = ```
-			"Not AI: " & IF ( ISBLANK ( [Not AI remote share] ), "no data", FORMAT ( [Not AI remote share], "0.0%" ) )
+			"Not AI: " & IF ( ISBLANK ( [Not AI remote share] ), "no data", FORMAT ( [Not AI remote share], "0.0%" ) ) & ". Known work models only"
 			```
 		isHidden
 		displayFolder: 9 Display
@@ -955,7 +954,7 @@ table Postings
 
 	measure 'Title levels' = ```
 			VAR t = TOPN ( 1, ADDCOLUMNS ( VALUES ( Postings[job_level] ), "@p", CALCULATE ( [Core AI % by level] ) ), [@p], DESC, Postings[job_level], ASC )
-			RETURN IF ( MAXX ( t, [@p] ) > 0, "Most common level in core AI: " & MAXX ( t, Postings[job_level] ) & ", " & FORMAT ( MAXX ( t, [@p] ), "0%" ),
+			RETURN IF ( MAXX ( t, [@p] ) > 0, "Most common known level in core AI: " & MAXX ( t, Postings[job_level] ) & ", " & FORMAT ( MAXX ( t, [@p] ), "0%" ),
 			    "No core AI postings with a known job level" )
 			```
 		isHidden
@@ -964,9 +963,8 @@ table Postings
 
 	measure 'Title years' = ```
 			VAR c = CALCULATE ( [Core AI % by years], Postings[years_band] = "5-9 years" ) + CALCULATE ( [Core AI % by years], Postings[years_band] = "10+ years" )
-			VAR o = CALCULATE ( [Not AI % by years], Postings[years_band] = "5-9 years" ) + CALCULATE ( [Not AI % by years], Postings[years_band] = "10+ years" )
 			RETURN IF ( ISBLANK ( c ), "No core AI postings ask for 5 or more years",
-			    "5 or more years: " & FORMAT ( c, "0%" ) & " of core AI jobs, " & FORMAT ( o + 0, "0%" ) & " of others" )
+			    "Core AI jobs that state years: " & FORMAT ( c, "0%" ) & " ask for 5 or more" )
 			```
 		isHidden
 		displayFolder: 9 Display

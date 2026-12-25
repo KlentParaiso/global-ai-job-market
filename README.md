@@ -35,7 +35,7 @@ This project keeps those two groups apart and answers four questions:
 **2. AI-tool skills appear in business roles.** Broad-AI-only postings sit mainly in sales (23%), engineering (21%) and leadership (20%), and ask for AI tools next to stakeholder and project management.
 *Implication:* applied AI skills add value inside existing business careers, not only in technical ones.
 
-**3. Demand is concentrated.** The US holds 50% of core AI postings with a known country. Ten employers hold 19% of core AI postings (Google 92, Accenture 44).
+**3. Demand is concentrated.** The US holds 50% of core AI postings with a known country (45% of all core AI postings). Ten employers hold 19% of core AI postings (Google 92, Accenture 44).
 *Implication:* a few markets and employers shape the picture, so country and employer shares reflect this collection's employer mix.
 
 **4. Python plus production skills.** Python is listed in 46% of core AI postings that list skills. Python + SQL is the top pair (13.6%), and AWS, CI/CD, Kubernetes and MLOps each appear in 8–10%.
