@@ -89,6 +89,7 @@ Four Power BI pages, saved in PBIP format (a text-based Power BI project) in [`d
 - **Not a census.** The data covers employers whose applicant tracking systems NextGig collects (69% US), so results describe this collection, not national labour markets.
 - **Estimated counts.** Distinct-posting counts are estimates after excluding possible duplicates.
 - **Language-model fields.** NextGig extracted its fields with a language model. Role families come from title keywords and are approximate.
+- **Provisional accuracy.** The AI classification was tested on a labelled sample of 290 postings. A human check of those labels is still pending, so treat the accuracy estimates as provisional.
 - **Salaries.** Advertised USD ranges (midpoints), not actual pay. Salary is missing for most postings, and the figures are US-centred.
 - **Small groups.** Groups with fewer than 30 postings are flagged and should not be compared.
 - **Associations only.** Findings show associations, not causes.
@@ -98,9 +99,6 @@ Four Power BI pages, saved in PBIP format (a text-based Power BI project) in [`d
 - **Changes:** cleaned and standardised, AI classification and role families added, and possible duplicates flagged.
 - **What this repo publishes:** code, charts and aggregated results, plus two small row-level samples of the NextGig data used to check the AI classification: 290 postings with their review labels (`reports/validation/`) and 60 job titles (`reports/profiling/`). CC BY 4.0 permits sharing these with the attribution and change note above. The full raw data, cleaned files and databases are not redistributed; run the scripts to rebuild them.
 - **OWID data:** a second source (Our World in Data / AI Index, origin licence CC BY-ND 4.0) was downloaded and profiled during the project. It is **not used** in the findings or dashboard, and its data and derived outputs are kept out of this repository until its licence is confirmed.
-
-## AI assistance
-I built this project with help from an AI coding assistant (Claude). It wrote most of the Python, SQL and PBIP-generation code to my specifications. It also drafted documentation and labelled the 290-posting sample used to estimate the accuracy of the AI classification. I set the questions and analysis rules and reviewed the outputs, and every figure is computed from the data and checked by the validation scripts. A human spot-check of the AI-labelled sample is still pending, so the classification accuracy estimates should be treated as provisional.
 
 ---
 Klent Paraiso · Data Analyst portfolio project

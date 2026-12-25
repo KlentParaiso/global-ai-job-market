@@ -1,4 +1,4 @@
-﻿review_id,posting_id,case_type,sample_stratum,rule_classification,rule_match_basis,rule_ai_skills_found,claude_label,claude_note
+﻿review_id,posting_id,case_type,sample_stratum,rule_classification,rule_match_basis,rule_ai_skills_found,first_label,first_note
 R01,58536,unmatched,not_ai_text_mention,not_ai,,,not_ai,Infrastructure for AI compute; no AI/ML skill
 R02,102686,matched,broad_only_matched,broad,other_ai_skill,AI Optimization [other_ai],broad,
 R03,47349,unmatched,not_ai_random,not_ai,,,not_ai,

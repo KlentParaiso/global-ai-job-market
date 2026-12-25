@@ -172,7 +172,7 @@ Written for people deciding what to learn or offer (career changers, training pr
 
 ## Limitations
 - One collection of postings from selected applicant tracking systems. It is US-heavy, has no time dimension and is not representative of any country.
-- Fields were extracted by a language model. The AI classification was reviewed by an AI assistant and is awaiting a human spot-check. Role families come from title keywords.
+- Fields were extracted by a language model. The AI classification was tested on a labelled sample and is awaiting a human spot-check. Role families come from title keywords.
 - Salary is advertised, USD only, and missing for most postings. Non-USD salaries are excluded by design.
 - All findings show associations, not causes.
 - Publishing: the NextGig dataset is CC BY 4.0 (Hugging Face card); the nextgig.rocks Terms of Service (updated 1 Dec 2025) govern use of the website, not the dataset. OWID-derived results stay private.

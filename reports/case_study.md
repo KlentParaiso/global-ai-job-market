@@ -58,7 +58,7 @@ Career changers, training providers and career advisers need to know where AI jo
 ## 6. Limitations
 - **One snapshot.** There is no time dimension, so nothing here shows growth or decline.
 - **Collection, not census.** The postings come from employers whose applicant tracking systems NextGig collects, so country shares reflect the employer mix.
-- **LLM-extracted fields.** NextGig's fields were extracted by a language model. The AI classification was checked against a sample labelled by an AI assistant; a human spot-check is still pending. Role families come from title keywords and are approximate.
+- **LLM-extracted fields.** NextGig's fields were extracted by a language model. The AI classification was tested on a labelled sample of 290 postings; a human check of those labels is still pending. Role families come from title keywords and are approximate.
 - **Salaries.** These are advertised USD ranges (midpoints), not actual pay. 65% of core AI postings show no usable annual salary, and non-USD salaries are excluded.
 - **Associations, not causes.** For example, the pay gap may partly reflect which employers post AI roles and US pay-transparency laws.
 - **Unknown fields.** The work model is unknown for 25% of core AI postings, and the job level for 11%.

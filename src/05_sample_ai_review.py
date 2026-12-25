@@ -1,7 +1,7 @@
 """
-Phase 2 - Step 3: Draw samples to check the AI classification by hand.
+Phase 2 - Step 3: Draw samples to check the AI classification.
 
-Writes reports/validation/ai_review_sample.csv. Each row is then labelled manually in
+Writes reports/validation/ai_review_sample.csv. Each row is then labelled in
 reports/validation/ai_review_labels.csv (columns: posting_id, label_core, label_broad, note),
 and 06_validate.py turns the labels into precision / miss-rate estimates.
 
@@ -60,7 +60,7 @@ for name, (pool, n) in strata.items():
 sample = pd.concat(frames)
 target = OUT / "ai_review_sample.csv"
 if target.exists() and "--force" not in sys.argv:
-    # The saved sample was labelled by hand (ai_review_labels.csv). Redrawing would break
+    # The saved sample is already labelled (ai_review_labels.csv). Redrawing would break
     # the link between labels and rows, so it is only overwritten on purpose.
     print("ai_review_sample.csv already exists and has been labelled - not overwritten. Use --force to redraw.")
     sys.exit(0)
