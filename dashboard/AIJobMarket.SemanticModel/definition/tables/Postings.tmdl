@@ -57,16 +57,6 @@ table Postings
 		displayFolder: 1 Demand
 		lineageTag: a753fe2e-94b8-5449-873a-f29bb931ffd5
 
-	measure 'Market note' = ```
-			VAR n = [Core AI postings]
-			RETURN "Sample: core AI n = " & FORMAT ( n, "#,0" ) & " · broad AI only n = " & FORMAT ( [Broad AI only postings], "#,0" )
-			    & " · core AI incl. possible duplicates = " & FORMAT ( [Core AI postings (incl. possible duplicates)], "#,0" )
-			    & ". Country unknown for " & FORMAT ( [Core AI country unknown %], "0%" ) & " of core AI postings."
-			    & IF ( n < 30, "  ⚠ Fewer than 30 core AI postings in this selection: treat all shares as indicative.", "" )
-			```
-		displayFolder: 1 Demand
-		lineageTag: 332bd6fc-1855-581f-9b34-abf60488b1e4
-
 	measure 'Skill listings' = ```
 			CALCULATE ( COUNTROWS ( PostingSkill ), Postings[is_possible_duplicate] = 0 )
 			```
@@ -123,28 +113,11 @@ table Postings
 		lineageTag: d1c3d95b-8093-5466-93a6-952616a4819a
 
 	measure 'Selected skill share' = ```
-			DIVIDE ( [Core AI postings with anchor skill], [Core AI postings with skills] )
+			DIVIDE ( [Core AI postings with anchor skill] + 0, [Core AI postings with skills] )
 			```
 		formatString: 0%
 		displayFolder: 2 Skills
 		lineageTag: 32909e30-6655-5bbc-8bd0-ddb7886df9b4
-
-	measure 'Combination title' = ```
-			"Skills listed with " & [Selected anchor skill]
-			```
-		displayFolder: 2 Skills
-		lineageTag: f0cace7d-4925-5af5-a7c2-af2d9688ee17
-
-	measure 'Skills note' = ```
-			VAR n = [Core AI postings with skills]
-			RETURN "Sample: core AI postings that list skills n = " & FORMAT ( n, "#,0" ) & " (" & FORMAT ( DIVIDE ( n, [Core AI postings] ), "0%" )
-			    & " of core AI postings) · broad AI only n = " & FORMAT ( [Broad AI only postings with skills], "#,0" )
-			    & ". Each skill is counted once per posting."
-			    & IF ( [Core AI postings with anchor skill] < 30, "  ⚠ The selected combination has fewer than 30 postings.", "" )
-			    & IF ( n < 30, "  ⚠ Fewer than 30 core AI postings with skills in this selection.", "" )
-			```
-		displayFolder: 2 Skills
-		lineageTag: 52a9ae32-4827-57d9-b828-dfb768c3c6cf
 
 	measure 'Annual salary postings' = ```
 			CALCULATE ( [Distinct postings], Postings[salary_status] = "valid_usd_annual", NOT ISBLANK ( Postings[salary_mid] ) )
@@ -161,19 +134,11 @@ table Postings
 		lineageTag: e49efd64-3b62-59ab-9cea-72f6bc8afaad
 
 	measure 'US share of annual salaries' = ```
-			DIVIDE ( CALCULATE ( [Annual salary postings], KEEPFILTERS ( Countries[country_iso3] = "USA" ) ), [Annual salary postings] )
+			DIVIDE ( CALCULATE ( [Annual salary postings], KEEPFILTERS ( Countries[country_iso3] = "USA" ) ) + 0, [Annual salary postings] )
 			```
 		formatString: 0%
 		displayFolder: 3 Salary
 		lineageTag: e4a84425-e4b2-5c5e-8df4-f31aeeca2ce5
-
-	measure 'Salary note' = ```
-			"Advertised USD annual ranges (midpoint), not actual pay; " & FORMAT ( [US share of annual salaries], "0%" )
-			    & " are US postings. Core AI n = " & FORMAT ( [Core AI salary n] + 0, "#,0" ) & " (" & FORMAT ( [Core AI salary coverage], "0%" )
-			    & " of core AI postings). Charts hide n < 30; ⚠ marks n < 30."
-			```
-		displayFolder: 3 Salary
-		lineageTag: f9d8e96b-5ad5-5d12-8f29-41a53e2a8197
 
 	measure 'AI-related postings (known work model)' = ```
 			IF ( SELECTEDVALUE ( Postings[work_model] ) <> "Unknown", [AI-related postings] )
@@ -185,7 +150,7 @@ table Postings
 	measure 'AI-related remote % (n≥30)' = ```
 			VAR known = CALCULATE ( [AI-related postings], Postings[work_model] <> "Unknown" )
 			RETURN IF ( known >= 30 && SELECTEDVALUE ( Countries[country_iso3] ) <> "UNK",
-			    DIVIDE ( CALCULATE ( [AI-related postings], Postings[work_model] = "Remote" ), known ) )
+			    DIVIDE ( CALCULATE ( [AI-related postings], Postings[work_model] = "Remote" ) + 0, known ) )
 			```
 		formatString: 0%
 		displayFolder: 4 Career
@@ -198,15 +163,22 @@ table Postings
 		displayFolder: 4 Career
 		lineageTag: 6ab7e540-d646-5b79-9c12-998098f0c010
 
-	measure 'Career note' = ```
-			VAR lvl = CALCULATE ( [Core AI postings], Postings[job_level] IN { "Intern", "Entry" } )
-			RETURN "Shares use postings where the field is known. Core AI: job level unknown for "
-			    & FORMAT ( DIVIDE ( CALCULATE ( [Core AI postings], Postings[job_level] = "Unknown" ), [Core AI postings] ), "0%" )
-			    & ", work model unknown for " & FORMAT ( DIVIDE ( CALCULATE ( [Core AI postings], Postings[work_model] = "Unknown" ), [Core AI postings] ), "0%" )
-			    & ". Entry-level core AI n = " & FORMAT ( lvl + 0, "#,0" ) & IF ( lvl < 30, "  ⚠ n < 30: indicative only.", "." )
+	measure 'Core AI postings (top 10 countries)' = ```
+			VAR t = TOPN ( 10, FILTER ( ALLSELECTED ( Countries[country_name] ), NOT ISBLANK ( [Core AI postings (known country)] ) ),
+			    [Core AI postings (known country)], DESC, Countries[country_name], ASC )
+			RETURN IF ( SELECTEDVALUE ( Countries[country_name] ) IN t, [Core AI postings (known country)] )
 			```
+		formatString: #,0
+		displayFolder: 1 Demand
+		lineageTag: d2e06745-0602-5c2a-9cca-9bc9a730740d
+
+	measure 'Remote AI open worldwide' = ```
+			VAR remote = CALCULATE ( [AI-related postings], Postings[work_model] = "Remote" )
+			RETURN DIVIDE ( CALCULATE ( [AI-related postings], Postings[work_model] = "Remote", Postings[eligibility_scope] = "Worldwide (WW)" ) + 0, remote )
+			```
+		formatString: 0.0%
 		displayFolder: 4 Career
-		lineageTag: 42c9c6b3-47b7-56bd-b9b1-d26518691870
+		lineageTag: ff04341d-92b7-54ae-b30d-e2f80d2acf83
 
 	measure 'Core AI postings' = ```
 			CALCULATE ( [Distinct postings], Postings[ai_category] = "Core AI" )
@@ -266,31 +238,38 @@ table Postings
 
 	measure 'Core AI median salary (flagged)' = ```
 			VAR n = [Core AI salary n]
-			RETURN IF ( n > 0, FORMAT ( [Core AI median salary], "$#,0" ) & IF ( n < 30, "  ⚠", "" ) )
+			RETURN IF ( n > 0, FORMAT ( [Core AI median salary], "$#,0" ) & IF ( n < 30, "*", "" ) )
 			```
 		displayFolder: 3 Salary
 		lineageTag: ed62645c-83f8-5cfe-b38a-92abf5eb63d6
 
 	measure 'Core AI salary coverage' = ```
-			DIVIDE ( [Core AI salary n], [Core AI postings] )
+			DIVIDE ( [Core AI salary n] + 0, [Core AI postings] )
 			```
 		formatString: 0%
 		displayFolder: 3 Salary
 		lineageTag: c7cb0ca8-7572-58ce-806e-9ed7ceac27bd
 
 	measure 'Core AI entry-level share' = ```
-			DIVIDE ( CALCULATE ( [Core AI postings], Postings[job_level] IN { "Intern", "Entry" } ), CALCULATE ( [Core AI postings], Postings[job_level] <> "Unknown" ) )
+			DIVIDE ( CALCULATE ( [Core AI postings], Postings[job_level] IN { "Intern", "Entry" } ) + 0, CALCULATE ( [Core AI postings], Postings[job_level] <> "Unknown" ) )
 			```
 		formatString: 0.0%
 		displayFolder: 4 Career
 		lineageTag: 094ca7e7-58e4-5a76-b587-25e84ca141e4
 
 	measure 'Core AI remote share' = ```
-			DIVIDE ( CALCULATE ( [Core AI postings], Postings[work_model] = "Remote" ), CALCULATE ( [Core AI postings], Postings[work_model] <> "Unknown" ) )
+			DIVIDE ( CALCULATE ( [Core AI postings], Postings[work_model] = "Remote" ) + 0, CALCULATE ( [Core AI postings], Postings[work_model] <> "Unknown" ) )
 			```
 		formatString: 0.0%
 		displayFolder: 4 Career
 		lineageTag: 5f02dc0f-9d65-59a3-bcb2-9a7285d731f0
+
+	measure 'Core AI 0-1 years share' = ```
+			DIVIDE ( CALCULATE ( [Core AI postings], Postings[years_band] = "0-1 years" ) + 0, CALCULATE ( [Core AI postings], Postings[years_band] <> "Unknown" ) )
+			```
+		formatString: 0.0%
+		displayFolder: 4 Career
+		lineageTag: 2560d924-a0eb-50eb-a814-da3fd37f2d79
 
 	measure 'Core AI % by level' = ```
 			IF ( SELECTEDVALUE ( Postings[job_level] ) <> "Unknown",
@@ -377,31 +356,38 @@ table Postings
 
 	measure 'Broad AI only median salary (flagged)' = ```
 			VAR n = [Broad AI only salary n]
-			RETURN IF ( n > 0, FORMAT ( [Broad AI only median salary], "$#,0" ) & IF ( n < 30, "  ⚠", "" ) )
+			RETURN IF ( n > 0, FORMAT ( [Broad AI only median salary], "$#,0" ) & IF ( n < 30, "*", "" ) )
 			```
 		displayFolder: 3 Salary
 		lineageTag: cadb7267-01f9-52af-b1e5-33d7d398491a
 
 	measure 'Broad AI only salary coverage' = ```
-			DIVIDE ( [Broad AI only salary n], [Broad AI only postings] )
+			DIVIDE ( [Broad AI only salary n] + 0, [Broad AI only postings] )
 			```
 		formatString: 0%
 		displayFolder: 3 Salary
 		lineageTag: 03cf91ac-9730-59d6-af1d-85352a46d2ce
 
 	measure 'Broad AI only entry-level share' = ```
-			DIVIDE ( CALCULATE ( [Broad AI only postings], Postings[job_level] IN { "Intern", "Entry" } ), CALCULATE ( [Broad AI only postings], Postings[job_level] <> "Unknown" ) )
+			DIVIDE ( CALCULATE ( [Broad AI only postings], Postings[job_level] IN { "Intern", "Entry" } ) + 0, CALCULATE ( [Broad AI only postings], Postings[job_level] <> "Unknown" ) )
 			```
 		formatString: 0.0%
 		displayFolder: 4 Career
 		lineageTag: 5758745d-4c0d-5366-9fb0-8eed3645544c
 
 	measure 'Broad AI only remote share' = ```
-			DIVIDE ( CALCULATE ( [Broad AI only postings], Postings[work_model] = "Remote" ), CALCULATE ( [Broad AI only postings], Postings[work_model] <> "Unknown" ) )
+			DIVIDE ( CALCULATE ( [Broad AI only postings], Postings[work_model] = "Remote" ) + 0, CALCULATE ( [Broad AI only postings], Postings[work_model] <> "Unknown" ) )
 			```
 		formatString: 0.0%
 		displayFolder: 4 Career
 		lineageTag: 92a90640-97fb-5149-aa99-d60ebe47d003
+
+	measure 'Broad AI only 0-1 years share' = ```
+			DIVIDE ( CALCULATE ( [Broad AI only postings], Postings[years_band] = "0-1 years" ) + 0, CALCULATE ( [Broad AI only postings], Postings[years_band] <> "Unknown" ) )
+			```
+		formatString: 0.0%
+		displayFolder: 4 Career
+		lineageTag: 15621960-0428-5205-bc1c-223193da4e63
 
 	measure 'Broad AI only % by level' = ```
 			IF ( SELECTEDVALUE ( Postings[job_level] ) <> "Unknown",
@@ -488,31 +474,38 @@ table Postings
 
 	measure 'Not AI median salary (flagged)' = ```
 			VAR n = [Not AI salary n]
-			RETURN IF ( n > 0, FORMAT ( [Not AI median salary], "$#,0" ) & IF ( n < 30, "  ⚠", "" ) )
+			RETURN IF ( n > 0, FORMAT ( [Not AI median salary], "$#,0" ) & IF ( n < 30, "*", "" ) )
 			```
 		displayFolder: 3 Salary
 		lineageTag: 7bff0a6a-0414-557c-9642-b8e3d64de7ff
 
 	measure 'Not AI salary coverage' = ```
-			DIVIDE ( [Not AI salary n], [Not AI postings] )
+			DIVIDE ( [Not AI salary n] + 0, [Not AI postings] )
 			```
 		formatString: 0%
 		displayFolder: 3 Salary
 		lineageTag: 0cafcb9c-01be-52b2-8c54-b4e973a351b4
 
 	measure 'Not AI entry-level share' = ```
-			DIVIDE ( CALCULATE ( [Not AI postings], Postings[job_level] IN { "Intern", "Entry" } ), CALCULATE ( [Not AI postings], Postings[job_level] <> "Unknown" ) )
+			DIVIDE ( CALCULATE ( [Not AI postings], Postings[job_level] IN { "Intern", "Entry" } ) + 0, CALCULATE ( [Not AI postings], Postings[job_level] <> "Unknown" ) )
 			```
 		formatString: 0.0%
 		displayFolder: 4 Career
 		lineageTag: dab58707-06b4-5918-8cb2-a5c3afe7b698
 
 	measure 'Not AI remote share' = ```
-			DIVIDE ( CALCULATE ( [Not AI postings], Postings[work_model] = "Remote" ), CALCULATE ( [Not AI postings], Postings[work_model] <> "Unknown" ) )
+			DIVIDE ( CALCULATE ( [Not AI postings], Postings[work_model] = "Remote" ) + 0, CALCULATE ( [Not AI postings], Postings[work_model] <> "Unknown" ) )
 			```
 		formatString: 0.0%
 		displayFolder: 4 Career
 		lineageTag: 8a37ecd8-0570-5a99-93f3-b80f61d8e551
+
+	measure 'Not AI 0-1 years share' = ```
+			DIVIDE ( CALCULATE ( [Not AI postings], Postings[years_band] = "0-1 years" ) + 0, CALCULATE ( [Not AI postings], Postings[years_band] <> "Unknown" ) )
+			```
+		formatString: 0.0%
+		displayFolder: 4 Career
+		lineageTag: dac4ff5a-11d5-5178-b374-9b4dcb867e11
 
 	measure 'Not AI % by level' = ```
 			IF ( SELECTEDVALUE ( Postings[job_level] ) <> "Unknown",
@@ -543,7 +536,7 @@ table Postings
 
 	measure 'KPI · Distinct postings' = ```
 			VAR v = [Distinct postings]
-			RETURN IF ( ISBLANK ( v ), "No data", FORMAT ( v, "#,0" ) )
+			RETURN FORMAT ( v + 0, "#,0" )
 			```
 		isHidden
 		displayFolder: 9 Display
@@ -551,39 +544,23 @@ table Postings
 
 	measure 'KPI · Core AI postings' = ```
 			VAR v = [Core AI postings]
-			RETURN IF ( ISBLANK ( v ), "No data", FORMAT ( v, "#,0" ) )
+			RETURN FORMAT ( v + 0, "#,0" )
 			```
 		isHidden
 		displayFolder: 9 Display
 		lineageTag: b21fb2c1-0e88-5a4e-a44e-183e1bc63024
 
-	measure 'KPI · Core AI share' = ```
-			VAR v = [Core AI share]
-			RETURN IF ( ISBLANK ( v ), "No data", FORMAT ( v, "0.0%" ) )
-			```
-		isHidden
-		displayFolder: 9 Display
-		lineageTag: ae725c8f-e743-5ae3-a9b6-f3878c1950cd
-
 	measure 'KPI · Broad AI only postings' = ```
 			VAR v = [Broad AI only postings]
-			RETURN IF ( ISBLANK ( v ), "No data", FORMAT ( v, "#,0" ) )
+			RETURN FORMAT ( v + 0, "#,0" )
 			```
 		isHidden
 		displayFolder: 9 Display
 		lineageTag: fa0d8993-29ce-5af5-8557-a0f464f398e7
 
-	measure 'KPI · Employers with core AI postings' = ```
-			VAR v = [Employers with core AI postings]
-			RETURN IF ( ISBLANK ( v ), "No data", FORMAT ( v, "#,0" ) )
-			```
-		isHidden
-		displayFolder: 9 Display
-		lineageTag: 0d7af2c3-50ba-5eeb-8e98-006ef652fb35
-
 	measure 'KPI · Core AI postings with skills' = ```
 			VAR v = [Core AI postings with skills]
-			RETURN IF ( ISBLANK ( v ), "No data", FORMAT ( v, "#,0" ) )
+			RETURN FORMAT ( v + 0, "#,0" )
 			```
 		isHidden
 		displayFolder: 9 Display
@@ -591,7 +568,7 @@ table Postings
 
 	measure 'KPI · Broad AI only postings with skills' = ```
 			VAR v = [Broad AI only postings with skills]
-			RETURN IF ( ISBLANK ( v ), "No data", FORMAT ( v, "#,0" ) )
+			RETURN FORMAT ( v + 0, "#,0" )
 			```
 		isHidden
 		displayFolder: 9 Display
@@ -599,7 +576,7 @@ table Postings
 
 	measure 'KPI · Core AI postings with anchor skill' = ```
 			VAR v = [Core AI postings with anchor skill]
-			RETURN IF ( ISBLANK ( v ), "No data", FORMAT ( v, "#,0" ) )
+			RETURN FORMAT ( v + 0, "#,0" )
 			```
 		isHidden
 		displayFolder: 9 Display
@@ -615,7 +592,7 @@ table Postings
 
 	measure 'KPI · Core AI median salary' = ```
 			VAR v = [Core AI median salary]
-			RETURN IF ( ISBLANK ( v ), "No data", "$" & FORMAT ( v / 1000, "#,0" ) & "K" )
+			RETURN IF ( ISBLANK ( v ), "No data", FORMAT ( v, "$#,0" ) )
 			```
 		isHidden
 		displayFolder: 9 Display
@@ -623,7 +600,7 @@ table Postings
 
 	measure 'KPI · Broad AI only median salary' = ```
 			VAR v = [Broad AI only median salary]
-			RETURN IF ( ISBLANK ( v ), "No data", "$" & FORMAT ( v / 1000, "#,0" ) & "K" )
+			RETURN IF ( ISBLANK ( v ), "No data", FORMAT ( v, "$#,0" ) )
 			```
 		isHidden
 		displayFolder: 9 Display
@@ -631,7 +608,7 @@ table Postings
 
 	measure 'KPI · Not AI median salary' = ```
 			VAR v = [Not AI median salary]
-			RETURN IF ( ISBLANK ( v ), "No data", "$" & FORMAT ( v / 1000, "#,0" ) & "K" )
+			RETURN IF ( ISBLANK ( v ), "No data", FORMAT ( v, "$#,0" ) )
 			```
 		isHidden
 		displayFolder: 9 Display
@@ -661,13 +638,13 @@ table Postings
 		displayFolder: 9 Display
 		lineageTag: 0cfa479f-a00c-5497-8b7d-900c6446aeea
 
-	measure 'KPI · Not AI entry-level share' = ```
-			VAR v = [Not AI entry-level share]
+	measure 'KPI · Core AI 0-1 years share' = ```
+			VAR v = [Core AI 0-1 years share]
 			RETURN IF ( ISBLANK ( v ), "No data", FORMAT ( v, "0.0%" ) )
 			```
 		isHidden
 		displayFolder: 9 Display
-		lineageTag: b4c2d65e-6a8a-5ace-a52d-31217eb464ec
+		lineageTag: 533629df-8a1f-5fb4-9470-b674226d1abf
 
 	measure 'KPI · Core AI remote share' = ```
 			VAR v = [Core AI remote share]
@@ -685,34 +662,335 @@ table Postings
 		displayFolder: 9 Display
 		lineageTag: 48ca91de-7f61-5dba-bc31-45cd23d73513
 
-	measure 'KPI · Not AI remote share' = ```
-			VAR v = [Not AI remote share]
+	measure 'KPI · Remote AI open worldwide' = ```
+			VAR v = [Remote AI open worldwide]
 			RETURN IF ( ISBLANK ( v ), "No data", FORMAT ( v, "0.0%" ) )
 			```
 		isHidden
 		displayFolder: 9 Display
-		lineageTag: fe07bb7b-a0bc-5f2f-9afb-74f114dbb2a9
+		lineageTag: 4616d526-a98d-5373-a2bf-b2f15ca7ed21
 
-	measure 'Core skills subtitle' = ```
-			"% of the " & FORMAT ( [Core AI postings with skills] + 0, "#,0" ) & " core AI postings that list at least one skill"
+	measure 'Sample market' = ```
+			VAR n = [Core AI postings] + 0
+			RETURN "Job postings collected in June 2026 from employers' hiring systems"
+			    & IF ( n < 30, ". Core AI postings: " & n & ", too few to compare", "" )
 			```
 		isHidden
 		displayFolder: 9 Display
-		lineageTag: 3bb0eaf1-854c-55f2-9d2c-c068b5d34054
+		lineageTag: 24b1089f-2f90-5f48-b628-4515455882f9
 
-	measure 'Broad skills subtitle' = ```
-			"% of the " & FORMAT ( [Broad AI only postings with skills] + 0, "#,0" ) & " broad-AI-only postings that list at least one skill"
+	measure 'Context distinct' = ```
+			"June 2026, possible duplicates left out"
 			```
 		isHidden
 		displayFolder: 9 Display
-		lineageTag: 90da4652-84a8-55ec-b91d-2c6838d382ad
+		lineageTag: e6c3b182-01e4-5ec4-bddd-854b1556aca6
 
-	measure 'Combination subtitle' = ```
-			"% of the " & FORMAT ( [Core AI postings with anchor skill] + 0, "#,0" ) & " core AI postings that list " & [Selected anchor skill]
+	measure 'Context core' = ```
+			FORMAT ( [Core AI share] + 0, "0.0%" ) & " of distinct postings"
 			```
 		isHidden
 		displayFolder: 9 Display
-		lineageTag: 3d9b0aad-06aa-5ae5-8816-bee759ea2b83
+		lineageTag: 0f153045-f0c1-5feb-9968-bda5eda5d232
+
+	measure 'Context broad' = ```
+			FORMAT ( [Broad AI only share] + 0, "0.0%" ) & " of distinct postings"
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 7d21638c-a48e-5da4-8490-ecb221fc0e5a
+
+	measure 'Context pay' = ```
+			VAR n = [Core AI salary n] + 0
+			RETURN IF ( n < 30, "n = " & n & ", too few to compare", "Not AI: " & FORMAT ( [Not AI median salary], "$#,0" ) )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: aa1906cb-d49b-5c54-bef6-27b63bc53435
+
+	measure 'Context entry' = ```
+			"With interns. Not AI: " & IF ( ISBLANK ( [Not AI entry-level share] ), "no data", FORMAT ( [Not AI entry-level share], "0.0%" ) )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 80997db9-f51a-5ac9-99f2-734b0c7dbaff
+
+	measure 'Title roles' = ```
+			VAR t = TOPN ( 1, ADDCOLUMNS ( VALUES ( Postings[role_family] ), "@n", [Core AI postings] ), [@n], DESC, Postings[role_family], ASC )
+			RETURN IF ( [Core AI postings] > 0,
+			    MAXX ( t, Postings[role_family] ) & ": " & FORMAT ( DIVIDE ( MAXX ( t, [@n] ), [Core AI postings] ), "0%" ) & " of core AI postings",
+			    "No core AI postings in this selection" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 6463fc3f-39a8-54f7-a16b-6403968e2ffd
+
+	measure 'Title countries' = ```
+			VAR known = CALCULATE ( [Core AI postings], KEEPFILTERS ( Countries[country_iso3] <> "UNK" ) )
+			VAR t = TOPN ( 1, ADDCOLUMNS ( VALUES ( Countries[country_name] ), "@n", [Core AI postings (known country)] ), [@n], DESC, Countries[country_name], ASC )
+			RETURN IF ( known > 0, MAXX ( t, Countries[country_name] ) & ": " & FORMAT ( DIVIDE ( MAXX ( t, [@n] ), known ), "0%" ) & " of core AI postings",
+			    "No core AI postings with a known country" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 2d1ddf2e-ebd0-55a6-b03e-59bfb8c4c506
+
+	measure 'Subtitle countries' = ```
+			VAR u = [Core AI country unknown %]
+			RETURN "Top 10 countries" & IF ( u > 0, ". " & FORMAT ( u, "0%" ) & " of postings state none", "" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 1da377cd-3310-5ce1-aa6f-bf36c11d125b
+
+	measure 'Title employers' = ```
+			VAR total = CALCULATE ( [Core AI postings], REMOVEFILTERS ( Companies ) )
+			VAR t = TOPN ( 10, CALCULATETABLE ( ADDCOLUMNS ( VALUES ( Companies[company_name] ), "@n", [Core AI postings] ), REMOVEFILTERS ( Companies ) ), [@n], DESC, Companies[company_name], ASC )
+			RETURN IF ( total > 0, "Top 10 employers: " & FORMAT ( DIVIDE ( SUMX ( t, [@n] ), total ), "0%" ) & " of core AI postings", "No employers with core AI postings" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: e28292c0-bdd6-5175-a84a-b13f83b563db
+
+	measure 'Subtitle employers' = ```
+			"Core AI postings. " & FORMAT ( CALCULATE ( [Employers with core AI postings], REMOVEFILTERS ( Companies ) ) + 0, "#,0" ) & " employers have at least one"
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 6a3ed6f5-5223-5a41-b3f5-47a9baa47f42
+
+	measure 'Sample skills' = ```
+			VAR n = [Core AI postings with skills] + 0
+			VAR c = [Core AI postings with anchor skill] + 0
+			RETURN "Job postings collected in June 2026 from employers' hiring systems"
+			    & SWITCH ( TRUE (), n < 30, ". Core AI postings with skills: " & n & ", too few to compare",
+			        c < 30, ". Postings that list " & [Selected anchor skill] & ": " & c & ", too few to compare", "" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: be111270-c038-5547-9a70-bac8cb3fb795
+
+	measure 'Context core skills' = ```
+			FORMAT ( DIVIDE ( [Core AI postings with skills] + 0, [Core AI postings], 0 ), "0%" ) & " of core AI postings"
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 57595e45-4e27-573c-ba61-09b86752b66f
+
+	measure 'Context broad skills' = ```
+			FORMAT ( DIVIDE ( [Broad AI only postings with skills] + 0, [Broad AI only postings], 0 ), "0%" ) & " of broad AI only postings"
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 9d230c95-c95b-5581-b98b-100b1872ee3c
+
+	measure 'Context chosen skill' = ```
+			"Chosen skill: " & [Selected anchor skill]
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 02384fe3-2e99-5383-bde5-3ef9c9049745
+
+	measure 'Context chosen share' = ```
+			"of core AI postings that list skills"
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: a9bc8f7d-0a42-504f-afd8-eee10c8f9ce6
+
+	measure 'Title core skills' = ```
+			VAR t = TOPN ( 1, ADDCOLUMNS ( ALL ( Skills[skill_name] ), "@p", [Core AI skill %] ), [@p], DESC, Skills[skill_name], ASC )
+			RETURN IF ( [Core AI postings with skills] > 0,
+			    "Top skill in core AI: " & MAXX ( t, Skills[skill_name] ) & ", " & FORMAT ( MAXX ( t, [@p] ), "0%" ), "No core AI postings with skills in this selection" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: a278bc27-c629-5b9b-9809-c1d82aae4bf5
+
+	measure 'Title broad skills' = ```
+			VAR t = TOPN ( 1, ADDCOLUMNS ( ALL ( Skills[skill_name] ), "@p", [Broad AI only skill %] ), [@p], DESC, Skills[skill_name], ASC )
+			RETURN IF ( [Broad AI only postings with skills] > 0,
+			    "Top skill in broad AI only: " & MAXX ( t, Skills[skill_name] ) & ", " & FORMAT ( MAXX ( t, [@p] ), "0%" ), "No broad AI only postings with skills in this selection" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 27d6ff14-7f67-5383-aebb-98d721d1f6b2
+
+	measure 'Subtitle core skills' = ```
+			"Top 15 skills, % of the " & FORMAT ( [Core AI postings with skills] + 0, "#,0" ) & " core AI postings that list skills"
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 0388ab9f-0b94-58b4-893b-e59ed29d0a20
+
+	measure 'Subtitle broad skills' = ```
+			"Top 15 skills, % of the " & FORMAT ( [Broad AI only postings with skills] + 0, "#,0" ) & " broad AI only postings that list skills"
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 57d4a8ed-85ca-5e1b-8a16-fbc4aca64584
+
+	measure 'Title combinations' = ```
+			VAR t = TOPN ( 1, FILTER ( ADDCOLUMNS ( ALL ( Skills[skill_name] ), "@p", CALCULATE ( [Co-listed %] ) ), [@p] > 0 ), [@p], DESC, Skills[skill_name], ASC )
+			RETURN IF ( COUNTROWS ( t ) > 0,
+			    FORMAT ( MAXX ( t, [@p] ), "0%" ) & " of postings that list " & [Selected anchor skill] & " also list " & MAXX ( t, Skills[skill_name] ),
+			    "No core AI postings list " & [Selected anchor skill] & " with another skill" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 3890b63f-ec0e-5670-afd5-f98510218f27
+
+	measure 'Subtitle combinations' = ```
+			"Top 12 skills, % of the " & FORMAT ( [Core AI postings with anchor skill] + 0, "#,0" ) & " core AI postings that list " & [Selected anchor skill]
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: c4b82f09-ce10-5b37-b9d5-5ac0cef14d99
+
+	measure 'Sample salary' = ```
+			VAR n = [Core AI salary n] + 0
+			RETURN "Job postings collected in June 2026 from employers' hiring systems"
+			    & IF ( n < 30, ". Core AI postings with usable pay: " & n & ", too few to compare", "" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: a7a8f052-cffb-5233-9f56-ce285a7aff79
+
+	measure 'Context core pay' = ```
+			VAR n = [Core AI salary n] + 0
+			RETURN IF ( n < 30, "n = " & n & ", too few to compare", FORMAT ( n, "#,0" ) & " postings with usable pay" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 38d512e1-513c-5281-85d7-a51252483c31
+
+	measure 'Context broad pay' = ```
+			VAR n = [Broad AI only salary n] + 0
+			RETURN IF ( n < 30, "n = " & n & ", too few to compare", FORMAT ( n, "#,0" ) & " postings with usable pay" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 945092e3-4a98-5159-91ea-7caf02bcf30f
+
+	measure 'Context other pay' = ```
+			VAR n = [Not AI salary n] + 0
+			RETURN IF ( n < 30, "n = " & n & ", too few to compare", FORMAT ( n, "#,0" ) & " postings with usable pay" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: de3af86d-33aa-5f6e-b997-ed270d97920f
+
+	measure 'Context coverage' = ```
+			FORMAT ( [Core AI salary n] + 0, "#,0" ) & " of " & FORMAT ( [Core AI postings] + 0, "#,0" ) & " postings"
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 26184916-7e55-5e16-a86f-6de1bc78dfe5
+
+	measure 'Context US share' = ```
+			"of " & FORMAT ( [Annual salary postings] + 0, "#,0" ) & " postings with usable pay"
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 8a3b0939-1450-5243-91df-89a731247be0
+
+	measure 'Title pay by level' = ```
+			VAR c = CALCULATE ( [Core AI median salary (n≥30)], Postings[job_level] = "Mid" )
+			VAR o = CALCULATE ( [Not AI median salary (n≥30)], Postings[job_level] = "Mid" )
+			RETURN IF ( c > 0 && o > 0, "Mid level: core AI " & FORMAT ( c, "$#,0" ) & ", other jobs " & FORMAT ( o, "$#,0" ),
+			    "Too few mid-level postings with usable pay to compare" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 5bfd2b48-b024-5fe6-861d-da66d9140459
+
+	measure 'Title pay by role' = ```
+			VAR r = FILTER ( ADDCOLUMNS ( VALUES ( Postings[role_family] ), "@c", IF ( [Core AI salary n] >= 30, [Core AI median salary] ),
+			    "@o", IF ( [Not AI salary n] >= 30, [Not AI median salary] ) ), [@c] > 0 && [@o] > 0 )
+			VAR n = COUNTROWS ( r )
+			VAR k = COUNTROWS ( FILTER ( r, [@c] > [@o] ) ) + 0
+			RETURN IF ( n > 0, "Core AI jobs advertise more in " & IF ( k = n, "all ", k & " of the " ) & n & " role families with enough postings",
+			    "No role family has enough postings to compare" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: b29ea8b4-d9ef-57cf-ba59-a6cab89af302
+
+	measure 'Sample career' = ```
+			VAR n = [Core AI postings] + 0
+			RETURN "Job postings collected in June 2026 from employers' hiring systems"
+			    & IF ( n < 30, ". Core AI postings: " & n & ", too few to compare", "" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: eb165ed1-0d91-5986-a975-cc7a102c14c5
+
+	measure 'Context years' = ```
+			"Not AI: " & IF ( ISBLANK ( [Not AI 0-1 years share] ), "no data", FORMAT ( [Not AI 0-1 years share], "0.0%" ) )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 741ff603-fe6e-5879-aea4-28ae51511af1
+
+	measure 'Context remote' = ```
+			"Not AI: " & IF ( ISBLANK ( [Not AI remote share] ), "no data", FORMAT ( [Not AI remote share], "0.0%" ) )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 2d0b6eee-dda7-5585-a5dd-68c51c7d0f11
+
+	measure 'Context broad remote' = ```
+			"of " & FORMAT ( CALCULATE ( [Broad AI only postings], Postings[work_model] <> "Unknown" ) + 0, "#,0" ) & " with a known work model"
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: f4d0055c-6f14-58ba-b4c0-d16d61c42e2b
+
+	measure 'Context worldwide' = ```
+			"of " & FORMAT ( CALCULATE ( [AI-related postings], Postings[work_model] = "Remote" ) + 0, "#,0" ) & " fully remote AI postings"
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: f6b1eacf-fea3-5c0f-92c9-4b8518d379b2
+
+	measure 'Title levels' = ```
+			VAR t = TOPN ( 1, ADDCOLUMNS ( VALUES ( Postings[job_level] ), "@p", CALCULATE ( [Core AI % by level] ) ), [@p], DESC, Postings[job_level], ASC )
+			RETURN IF ( MAXX ( t, [@p] ) > 0, "Most common level in core AI: " & MAXX ( t, Postings[job_level] ) & ", " & FORMAT ( MAXX ( t, [@p] ), "0%" ),
+			    "No core AI postings with a known job level" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 07304ca5-2357-5f62-9e02-cb297b438d62
+
+	measure 'Title years' = ```
+			VAR c = CALCULATE ( [Core AI % by years], Postings[years_band] = "5-9 years" ) + CALCULATE ( [Core AI % by years], Postings[years_band] = "10+ years" )
+			VAR o = CALCULATE ( [Not AI % by years], Postings[years_band] = "5-9 years" ) + CALCULATE ( [Not AI % by years], Postings[years_band] = "10+ years" )
+			RETURN IF ( ISBLANK ( c ), "No core AI postings ask for 5 or more years",
+			    "5 or more years: " & FORMAT ( c, "0%" ) & " of core AI jobs, " & FORMAT ( o + 0, "0%" ) & " of others" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 148611cc-b08e-5c08-8181-f3ad01751798
+
+	measure 'Title worldwide' = ```
+			VAR n = CALCULATE ( [AI-related postings], Postings[work_model] = "Remote" )
+			VAR x = CALCULATE ( [AI-related postings], Postings[work_model] = "Remote", Postings[eligibility_scope] = "Not stated" )
+			RETURN IF ( n > 0, FORMAT ( DIVIDE ( x + 0, n ), "0%" ) & " of remote AI postings do not say who can apply", "No fully remote AI postings in this selection" )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 2cb2fa80-cde8-5c26-a7fb-107b168790c9
+
+	measure 'Title remote countries' = ```
+			VAR k = FILTER ( ADDCOLUMNS ( VALUES ( Countries[country_name] ), "@p", [AI-related remote % (n≥30)] ), NOT ISBLANK ( [@p] ) )
+			VAR t = TOPN ( 1, k, [@p], DESC, Countries[country_name], ASC )
+			RETURN SWITCH ( COUNTROWS ( k ) + 0, 0, "No country has 30 or more AI postings here",
+			    1, MAXX ( t, Countries[country_name] ) & ": " & FORMAT ( MAXX ( t, [@p] ), "0%" ) & " of AI postings are fully remote",
+			    MAXX ( t, Countries[country_name] ) & " has the highest remote share in AI: " & FORMAT ( MAXX ( t, [@p] ), "0%" ) )
+			```
+		isHidden
+		displayFolder: 9 Display
+		lineageTag: 6778b18f-7817-54ad-a386-1bf579913fab
 
 	column posting_id
 		dataType: int64

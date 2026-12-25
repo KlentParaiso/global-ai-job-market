@@ -11,7 +11,7 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "AIJobMarketSalmonPaper.json",
+      "name": "AIJobMarketReport.json",
       "reportVersionAtImport": {
         "visual": "1.8.0",
         "report": "2.0.0",
@@ -37,8 +37,8 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "AIJobMarketSalmonPaper.json",
-          "path": "AIJobMarketSalmonPaper.json",
+          "name": "AIJobMarketReport.json",
+          "path": "AIJobMarketReport.json",
           "type": "CustomTheme"
         }
       ]

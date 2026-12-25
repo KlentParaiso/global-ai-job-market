@@ -5,7 +5,7 @@ This project measures how much of today's job market is AI work, which skills th
 
 **Tools:** Python (pandas), SQL (SQLite), Power BI (DAX, PBIP), Git
 
-![Market Overview dashboard page](dashboard/screenshots/1_market_overview.png)
+![Market page of the dashboard: AI postings by role family, country and employer](dashboard/screenshots/1_market_overview.png)
 
 ## Business problem and objectives
 Career changers, training providers and career advisers need to know where AI jobs are, what skills they require, what they pay and how accessible they are. Much public commentary mixes AI engineering roles with ordinary jobs that only mention AI tools, which inflates demand and blurs the skills picture.
@@ -62,11 +62,11 @@ These follow the [case study](reports/case_study.md#5-recommendations) and apply
 | Training providers and career advisers | Treat salary figures as US-centred and senior-weighted. Use level-specific medians, and don't quote entry-level AI pay from this data, because n < 30. | Finding 5 |
 
 ## Dashboard
-Four Power BI pages, saved in PBIP format (a text-based Power BI project) in [`dashboard/`](dashboard/): Market Overview, Skills Intelligence, Salary Intelligence and Career Opportunities. Each page has synced Country and Role family filters. Groups with fewer than 30 postings are hidden or marked ⚠. All 25 dashboard validation checks against SQL pass ([validation results](reports/validation/dashboard_validation_results.csv)).
+Four Power BI pages, saved in PBIP format (a text-based Power BI project) in [`dashboard/`](dashboard/): Market, Skills, Salary and Careers. Each page asks one question, and most chart titles state the result and update with the filters. The Country and Role family filters work on all pages. Groups with fewer than 30 postings are hidden, or marked with * or a note. All 25 dashboard validation checks against SQL pass ([validation results](reports/validation/dashboard_validation_results.csv)).
 
-| Skills Intelligence | Salary Intelligence | Career Opportunities |
+| Skills | Salary | Careers |
 |---|---|---|
-| ![Skills Intelligence page](dashboard/screenshots/2_skills_intelligence.png) | ![Salary Intelligence page](dashboard/screenshots/3_salary_intelligence.png) | ![Career Opportunities page](dashboard/screenshots/4_career_opportunities.png) |
+| ![Skills page: top skills in AI postings and skills listed together](dashboard/screenshots/2_skills_intelligence.png) | ![Salary page: advertised pay by job level and role family](dashboard/screenshots/3_salary_intelligence.png) | ![Careers page: job levels, years of experience and remote work](dashboard/screenshots/4_career_opportunities.png) |
 
 ## Methodology and technology
 - **Source data:** job postings that NextGig collected from employers' applicant tracking systems (ATS), the software companies use to publish jobs and manage applicants.

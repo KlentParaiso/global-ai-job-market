@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "skills_anchor",
   "position": {
-    "x": 922,
-    "y": 212,
+    "x": 843,
+    "y": 206,
     "z": 22000,
-    "height": 56,
-    "width": 330,
+    "width": 411,
+    "height": 50,
     "tabOrder": 22000
   },
   "visual": {
@@ -27,7 +27,9 @@
                 }
               },
               "queryRef": "AnchorSkill.anchor_skill",
-              "nativeQueryRef": "anchor_skill"
+              "nativeQueryRef": "anchor_skill",
+              "displayName": "Choose a skill to see what is listed with it (Python if none)",
+              "active": true
             }
           ]
         }
@@ -80,7 +82,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Pick a skill (default Python)'"
+                  "Value": "'Choose a skill to see what is listed with it (Python if none)'"
                 }
               }
             },
@@ -89,7 +91,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#66605C'"
+                      "Value": "'#59636F'"
                     }
                   }
                 }
@@ -98,7 +100,7 @@
             "textSize": {
               "expr": {
                 "Literal": {
-                  "Value": "9D"
+                  "Value": "8D"
                 }
               }
             },
@@ -120,7 +122,18 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#33302E'"
+                      "Value": "'#1B2430'"
+                    }
+                  }
+                }
+              }
+            },
+            "background": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F3F5F7'"
                     }
                   }
                 }
@@ -145,51 +158,6 @@
       ]
     },
     "visualContainerObjects": {
-      "title": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#33302E'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10.5D"
-                }
-              }
-            },
-            "fontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Segoe UI Semibold'"
-                }
-              }
-            },
-            "alignment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'left'"
-                }
-              }
-            }
-          }
-        }
-      ],
       "background": [
         {
           "properties": {
@@ -217,6 +185,19 @@
         }
       ],
       "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
         {
           "properties": {
             "show": {
@@ -257,6 +238,19 @@
               "expr": {
                 "Literal": {
                   "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Choose a skill to see what is listed with it (Python if none) filter'"
                 }
               }
             }
