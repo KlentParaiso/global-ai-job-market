@@ -1,44 +1,44 @@
 {
   "name": "AI Job Market Report",
   "dataColors": [
-    "#12436D",
-    "#4F93C0",
-    "#C9CED4",
+    "#2F2C28",
+    "#97691C",
+    "#CFCAC3",
     "#B3261E",
-    "#59636F",
-    "#8FB3CF",
-    "#1B2430",
-    "#D9DEE4"
+    "#625C55",
+    "#9A9081",
+    "#24211E",
+    "#DEDAD4"
   ],
   "background": "#FFFFFF",
-  "foreground": "#1B2430",
-  "tableAccent": "#D9DEE4",
-  "good": "#12436D",
-  "neutral": "#C9CED4",
+  "foreground": "#24211E",
+  "tableAccent": "#DEDAD4",
+  "good": "#2F2C28",
+  "neutral": "#CFCAC3",
   "bad": "#B3261E",
-  "maximum": "#12436D",
-  "center": "#4F93C0",
-  "minimum": "#DCE7EF",
+  "maximum": "#2F2C28",
+  "center": "#97691C",
+  "minimum": "#EDE8DF",
   "textClasses": {
     "callout": {
       "fontSize": 20,
       "fontFace": "Segoe UI Semibold",
-      "color": "#1B2430"
+      "color": "#24211E"
     },
     "title": {
       "fontSize": 11,
       "fontFace": "Segoe UI Semibold",
-      "color": "#1B2430"
+      "color": "#24211E"
     },
     "header": {
       "fontSize": 9,
       "fontFace": "Segoe UI Semibold",
-      "color": "#1B2430"
+      "color": "#24211E"
     },
     "label": {
       "fontSize": 9,
       "fontFace": "Segoe UI",
-      "color": "#59636F"
+      "color": "#625C55"
     }
   },
   "visualStyles": {
@@ -58,7 +58,7 @@
           {
             "color": {
               "solid": {
-                "color": "#F3F5F7"
+                "color": "#F5F3F0"
               }
             },
             "transparency": 0

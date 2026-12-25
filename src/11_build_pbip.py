@@ -401,9 +401,9 @@ write(SM / "definition/relationships.tmdl", "\n".join(
 S = "https://developer.microsoft.com/json-schemas/fabric/item/report/definition"
 E = "Postings"  # all measures live on the Postings table
 
-# ---- house style: white page, navy accent, hairline rules, chart titles that state the result
-INK, INK2, LINE, GRID, FILL = "#1B2430", "#59636F", "#D9DEE4", "#E8ECF0", "#F3F5F7"  # text, second text, rules, grid, filters
-ACCENT, MID, GREY, ALERT = "#12436D", "#4F93C0", "#C9CED4", "#B3261E"                # main, second group, context, weak results
+# ---- house style: white page, charcoal and bronze, hairline rules, chart titles that state the result
+INK, INK2, LINE, GRID, FILL = "#24211E", "#625C55", "#DEDAD4", "#EBE8E3", "#F5F3F0"  # text, second text, rules, grid, filters
+ACCENT, MID, GREY, ALERT = "#2F2C28", "#97691C", "#CFCAC3", "#B3261E"                # main, second group, context, weak results
 SEMI, REG = "Segoe UI Semibold", "Segoe UI"
 L, R, W = 32, 1248, 1216  # page margins and content width on the 1280 x 720 page
 D = {"id": "default"}
@@ -623,9 +623,9 @@ def write_page(folder, pid, display, visuals, filters):
 
 
 def theme(name):
-    return {"name": name, "dataColors": [ACCENT, MID, GREY, ALERT, INK2, "#8FB3CF", INK, LINE],
+    return {"name": name, "dataColors": [ACCENT, MID, GREY, ALERT, INK2, "#9A9081", INK, LINE],
             "background": "#FFFFFF", "foreground": INK, "tableAccent": LINE, "good": ACCENT, "neutral": GREY, "bad": ALERT,
-            "maximum": ACCENT, "center": MID, "minimum": "#DCE7EF",
+            "maximum": ACCENT, "center": MID, "minimum": "#EDE8DF",
             "textClasses": {"callout": {"fontSize": 20, "fontFace": SEMI, "color": INK}, "title": {"fontSize": 11, "fontFace": SEMI, "color": INK},
                             "header": {"fontSize": 9, "fontFace": SEMI, "color": INK}, "label": {"fontSize": 9, "fontFace": REG, "color": INK2}},
             "visualStyles": {
@@ -744,7 +744,7 @@ page("career", "How open are AI jobs to newcomers and to remote work?", [
         "objects": {  # "Not stated" is darker than the "Not AI" grey: white labels stay readable and the two meanings stay apart
             "dataPoint": [{"properties": {"fill": color(c)}, "selector": {"data": [{"scopeId": {"Comparison": {
                 "ComparisonKind": 0, "Left": ELIGIBILITY, "Right": {"Literal": {"Value": f"'{v}'"}}}}}]}}
-                for v, c in (("Worldwide (WW)", ACCENT), ("One country or region", MID), ("Not stated", "#6B7785"))],
+                for v, c in (("Worldwide (WW)", ACCENT), ("One country or region", MID), ("Not stated", "#5A544E"))],
             "labels": props(show=True, fontSize=9, labelPrecision=raw("0L"), color=color("#FFFFFF"), fontFamily=REG),
             "legend": props(show=True, position="Top", fontSize=9, labelColor=color(INK2), showTitle=False, fontFamily=REG),
             "categoryAxis": props(showAxisTitle=False, fontSize=9, labelColor=color(INK), fontFamily=REG, innerPadding=30),
