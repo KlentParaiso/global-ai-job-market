@@ -41,7 +41,7 @@ This project keeps those two groups apart and answers four questions:
 **4. Python plus production skills.** Python is listed in 46% of core AI postings that list skills. Python + SQL is the top pair (13.6%), and AWS, CI/CD, Kubernetes and MLOps each appear in 8–10%.
 *Implication:* employers want people who can put models into production, not only train them.
 
-**5. Higher advertised pay, even at the same level.** At mid level, core AI postings advertise a median of $168,000 vs $97,500 for non-AI postings. 90% of usable annual salaries come from US postings (88% for core AI).
+**5. Higher advertised pay, even at the same level.** At mid level, core AI postings advertise a median of $168,000 vs $97,500 for non-AI postings. 90% of usable annual salaries come from US postings (87% for core AI).
 *Implication:* the premium is large, but the figures are US-centred advertised ranges, not actual pay.
 
 **6. Few entry-level openings.** 7.7% of core AI postings with a known level are intern or entry-level, vs 28.4% of non-AI postings. Only 4% of core AI postings that state years of experience ask for 0–1 years.

@@ -113,7 +113,7 @@ Deployment skills (AWS, CI/CD, Kubernetes, MLOps) appear about as often as model
 | Broad AI only | **$163,500** | 574 | $167,500 |
 | Not AI | **$100,000** | 15,127 | $100,000 |
 
-90% of all usable annual salaries in the snapshot come from US postings (88% for core AI, 85% for broad AI only). The gap is still there within the same role family and level:
+90% of all usable annual salaries in the snapshot come from US postings (87% for core AI, 85% for broad AI only). The gap is still there within the same role family and level:
 
 | Within the same… | Core AI | Not AI |
 |---|---|---|

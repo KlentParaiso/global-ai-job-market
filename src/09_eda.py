@@ -57,7 +57,7 @@ R["duplicate_comparison"] = R["duplicate_comparison"].merge(med, on=["population
 s = R.pop("salary_rows")
 s["segment"] = s.ai_category
 R["salary_by_role"] = median_table(s, ["role_family", "segment"])
-# Sensitivity: ~88% of valid annual salaries are US postings; US-only medians for comparison
+# Sensitivity: ~90% of valid annual salaries are US postings; US-only medians for comparison
 R["salary_us_only"] = median_table(s[s.country_iso3 == "USA"], ["segment"]).merge(
     median_table(s, ["segment"])[["segment", "n", "median"]].rename(columns={"n": "n_all", "median": "median_all"}))
 
@@ -181,7 +181,7 @@ for seg, col in SEG_COLOR.items():
 a2.scatter([], [], color="white", edgecolor=INK2, s=34, label="Hollow = fewer than 30 postings")
 a2.legend(frameon=False, loc="upper left", bbox_to_anchor=(-0.05, -0.13), ncol=2, fontsize=8)
 finish(fig, "fig4_salary", "AI postings advertise higher pay within the same role family and level",
-       "Valid USD annual salary ranges (midpoint), all countries; 88% are US postings. Advertised ranges, not actual pay.",
+       "Valid USD annual salary ranges (midpoint), all countries; 90% are US postings. Advertised ranges, not actual pay.",
        SOURCE + " Groups with fewer than 5 postings are not plotted.", note_y=-0.12)
 
 # 5. Entry-level and remote availability, overall and within software & data engineering
